@@ -6,7 +6,7 @@
   },
   "id": "rueditor.localization",
   "name": "Russian GD",
-  "version": "v0.4.30",
+  "version": "v0.4.31",
   "early-load": true,
   "developer": "VeurGMD",
   "description": "Русификатор Geometry Dash: меню, диалоги, редактор, текстуры и шрифты, а также перевод названий и комментариев по кнопке RU.",

@@ -4,6 +4,8 @@
 #include <Geode/modify/CCTextureCache.hpp>
 #include <Geode/modify/CCSpriteFrameCache.hpp>
 #include <Geode/modify/MenuLayer.hpp>
+#include <Geode/modify/SecretRewardsLayer.hpp>
+#include <Geode/modify/GJShopLayer.hpp>
 #include <Geode/modify/FriendsProfilePage.hpp>
 #include <Geode/modify/LevelEditorLayer.hpp>
 #include <Geode/modify/LevelSettingsLayer.hpp>
@@ -345,14 +347,14 @@ void installOverrides() {
     if(additions.empty()&&!changed)return;
     std::sort(additions.begin(),additions.end());
     if(old.isOk()){
-        auto backup=base->getConfigDir()/"extra-ru.before-0.4.30.tsv";
+        auto backup=base->getConfigDir()/"extra-ru.before-0.4.31.tsv";
         if(!backup.exists()&&utils::file::writeString(backup,original).isErr()){
             log::warn("RuEditor: could not back up overrides; leaving intact");return;
         }
     }
-    merged+="# Russian GD 0.4.30 defaults (personal entries preserved)\n";
+    merged+="# Russian GD 0.4.31 defaults (personal entries preserved)\n";
     for(auto const& [key,value]:additions)merged+=key+'\t'+value+'\n';
-    auto temp=base->getConfigDir()/"extra-ru.0.4.30.tmp";
+    auto temp=base->getConfigDir()/"extra-ru.0.4.31.tmp";
     if(utils::file::writeString(temp,merged).isErr()||asp::fs::rename(temp,path).isErr()){
         log::warn("RuEditor: could not install additional translations");return;
     }
@@ -600,13 +602,16 @@ void bindEditorControls() {
     bind("GJ_GameSheet04", controls04);
 }
 
+bool sameSheetSize(CCTexture2D* a, CCTexture2D* b) {
+    return a->getPixelsWide() == b->getPixelsWide() && a->getPixelsHigh() == b->getPixelsHigh();
+}
+
 // Android can register a plist with an already decoded APK texture, bypassing
 // both filename redirects. Preserve the native plist and all frame geometry.
 CCTexture2D* sheetTexture(std::string const& path, CCTexture2D* original) {
     auto localized = CCTextureCache::get()->addImage(path.c_str(), true);
     if (!localized || localized == original) return original;
-    if (original->getPixelsWide() != localized->getPixelsWide() ||
-        original->getPixelsHigh() != localized->getPixelsHigh()) {
+    if (!sameSheetSize(original, localized)) {
         log::warn("Russian GD: keeping the native atlas, size differs for {}", path);
         return original;
     }
@@ -634,7 +639,39 @@ void bindInterfaceAtlases() {
     bindAtlas("GJ_LaunchSheet.png", "GJ_logo_001.png");
     bindAtlas("GJ_GameSheet03.png", "GJ_newBtn_001.png");
     bindAtlas("GJ_GameSheet04.png", "GJ_createBtn_001.png");
-    bindAtlas("TreasureRoomSheet.png", "treasureRoomLabel_001.png");
+}
+
+// The splash exists before TexturesLoaded; shops and treasure pages load
+// their own sheets afterwards. A sprite retains its original texture even
+// when the cached frame changes. Repair both once, at screen construction.
+template<class... Names>
+void bindScreenArt(CCNode* layer, char const* filename, Names... names) {
+    auto path = imagePath(filename);
+    if (!path) return;
+    auto cache = CCSpriteFrameCache::get()->m_pSpriteFrames;
+    std::array frames{static_cast<CCSpriteFrame*>(cache->objectForKey(names))...};
+    auto russian = CCTextureCache::get()->addImage(path->c_str(), true);
+    if (!russian) return;
+    for (auto& frame : frames) {
+        if (!frame) continue;
+        auto texture = frame->getTexture();
+        if (texture == russian) continue;
+        if (texture && sameSheetSize(texture, russian)) frame->setTexture(russian);
+        else frame = nullptr;
+    }
+    visitTree(layer, [&](CCNode* node) {
+        auto sprite = as<CCSprite>(node);
+        if (!sprite || sprite->getBatchNode()) return;
+        auto texture = sprite->getTexture();
+        if (!texture || texture == russian || !sameSheetSize(texture, russian)) return;
+        for (auto frame : frames) {
+            if (frame && sprite->getTextureRect().equals(frame->getRect()) &&
+                sprite->isTextureRectRotated() == frame->isRotated()) {
+                sprite->setTexture(russian);
+                break;
+            }
+        }
+    });
 }
 // Only the measured body may scroll; neither heading nor actions belong to it.
 struct TextLayout {
@@ -1750,6 +1787,7 @@ class $modify(RUStartup, LoadingLayer) {
     bool init(bool refresh) {
         if (!LoadingLayer::init(refresh)) return false;
         if (!setting("enabled")) return true;
+        bindScreenArt(this, "GJ_LaunchSheet.png", "GJ_logo_001.png", "RobTopLogoBig_001.png");
         float width = std::min(494.f, CCDirector::get()->getWinSize().width - 48.f);
         translateLabel(m_caption, width, .66f);
         if (auto text = areaTranslation(m_textArea); !text.empty()) {
@@ -1822,6 +1860,37 @@ class $modify(RUMenuAtlases, MenuLayer) {
         // The menu constructs its buttons before TexturesLoaded is sent.
         if (!texturesReady) bindInterfaceAtlases();
         return MenuLayer::init();
+    }
+};
+
+class $modify(RUTreasureArt, SecretRewardsLayer) {
+    bool init(bool fromShop) {
+        if (!SecretRewardsLayer::init(fromShop)) return false;
+        bindScreenArt(this, "TreasureRoomSheet.png", "treasureRoomLabel_001.png",
+                      "tier1label_001.png", "tier2label_001.png");
+        return true;
+    }
+};
+
+class $modify(RUShopArt, GJShopLayer) {
+    bool init(ShopType type) {
+        if (!GJShopLayer::init(type)) return false;
+        switch (type) {
+            case ShopType::Normal:
+            case ShopType::Secret:
+            case ShopType::Community:
+                bindScreenArt(this, "GJ_ShopSheet01.png", "shopSign_001.png",
+                              "shopSign2_001.png", "shopSign3_001.png");
+                break;
+            case ShopType::Mechanic:
+                bindScreenArt(this, "GJ_ShopSheet02.png", "shopSign4_001.png");
+                break;
+            case ShopType::Diamond:
+                bindScreenArt(this, "GJ_ShopSheet03.png", "shopSign5_001.png");
+                break;
+            case ShopType::Paths: break;
+        }
+        return true;
     }
 };
 
