@@ -6,13 +6,18 @@
   },
   "id": "rueditor.localization",
   "name": "Russian GD",
-  "version": "v0.4.29",
+  "version": "v0.4.30",
   "early-load": true,
   "developer": "VeurGMD",
   "description": "Русификатор Geometry Dash: меню, диалоги, редактор, текстуры и шрифты, а также перевод названий и комментариев по кнопке RU.",
   "tags": ["interface", "editor", "utility", "universal"],
   "links": {
-    "community": "https://t.me/VeurGMD"
+    "community": "https://t.me/VeurGMD",
+    "source": "https://github.com/zagiteil-afk/Russian-GD"
+  },
+  "issues": {
+    "info": "Сообщить об ошибке перевода или интерфейса",
+    "url": "https://github.com/zagiteil-afk/Russian-GD/issues"
   },
   "resources": {
     "files": [

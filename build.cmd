@@ -12,6 +12,9 @@ if not exist "%ANDROID_NDK_ROOT%\build\cmake\android.toolchain.cmake" (
 if not exist "%GEODE_SDK%\bin\6.1.0\Geode.lib" (
     geode sdk install-binaries || exit /b 1
 )
+if not exist "%GEODE_SDK%\bin\6.1.0\Geode.android32.so" (
+    geode sdk install-binaries -p android32 -v 6.1.0 || exit /b 1
+)
 if not exist "%GEODE_SDK%\bin\6.1.0\Geode.android64.so" (
     geode sdk install-binaries -p android64 || exit /b 1
 )
@@ -33,8 +36,16 @@ cmake -S . -B build/Windows-x64 -G Ninja -DCMAKE_BUILD_TYPE=Release || exit /b 1
 cmake --build build/Windows-x64 --target RuEditor || exit /b 1
 endlocal
 
-cmake -S . -B build/Android-ARM64 -G Ninja -DCMAKE_BUILD_TYPE=Release ^
+call :android Android-ARM64 arm64-v8a || exit /b 1
+call :android Android-ARM32 armeabi-v7a || exit /b 1
+python assemble.py --win build/Windows-x64/rueditor.localization.dll ^
+    --android32 build/Android-ARM32/rueditor.localization.android32.so ^
+    --android64 build/Android-ARM64/rueditor.localization.android64.so || exit /b 1
+exit /b 0
+
+:android
+cmake -S . -B build/%1 -G Ninja -DCMAKE_BUILD_TYPE=Release ^
     "-DCMAKE_TOOLCHAIN_FILE=%ANDROID_NDK_ROOT%/build/cmake/android.toolchain.cmake" ^
-    -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=23 -DANDROID_STL=c++_shared || exit /b 1
-cmake --build build/Android-ARM64 --target RuEditor || exit /b 1
-python assemble.py --win build/Windows-x64/rueditor.localization.dll --android build/Android-ARM64/rueditor.localization.android64.so || exit /b 1
+    -DANDROID_ABI=%2 -DANDROID_PLATFORM=23 -DANDROID_STL=c++_shared || exit /b 1
+cmake --build build/%1 --target RuEditor || exit /b 1
+exit /b 0
