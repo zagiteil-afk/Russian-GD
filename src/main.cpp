@@ -2,6 +2,9 @@
 #include <Geode/Bindings.hpp>
 #include <Geode/modify/CCFileUtils.hpp>
 #include <Geode/modify/CCTextureCache.hpp>
+#include <Geode/modify/CCSpriteFrameCache.hpp>
+#include <Geode/modify/MenuLayer.hpp>
+#include <Geode/modify/FriendsProfilePage.hpp>
 #include <Geode/modify/LevelEditorLayer.hpp>
 #include <Geode/modify/LevelSettingsLayer.hpp>
 #include <Geode/modify/GJColorSetupLayer.hpp>
@@ -342,14 +345,14 @@ void installOverrides() {
     if(additions.empty()&&!changed)return;
     std::sort(additions.begin(),additions.end());
     if(old.isOk()){
-        auto backup=base->getConfigDir()/"extra-ru.before-0.4.29.tsv";
+        auto backup=base->getConfigDir()/"extra-ru.before-0.4.30.tsv";
         if(!backup.exists()&&utils::file::writeString(backup,original).isErr()){
             log::warn("RuEditor: could not back up overrides; leaving intact");return;
         }
     }
-    merged+="# Russian GD 0.4.29 defaults (personal entries preserved)\n";
+    merged+="# Russian GD 0.4.30 defaults (personal entries preserved)\n";
     for(auto const& [key,value]:additions)merged+=key+'\t'+value+'\n';
-    auto temp=base->getConfigDir()/"extra-ru.0.4.29.tmp";
+    auto temp=base->getConfigDir()/"extra-ru.0.4.30.tmp";
     if(utils::file::writeString(temp,merged).isErr()||asp::fs::rename(temp,path).isErr()){
         log::warn("RuEditor: could not install additional translations");return;
     }
@@ -503,9 +506,9 @@ bool sameFolder(std::string_view folder, std::string_view expected) {
     return folder == expected;
 #endif
 }
-std::string const* imagePath(std::string_view file) {
-    if ((!usePack && !useEditorPack) || !file.ends_with(".png")) return nullptr;
-    file.remove_suffix(4);
+std::string const* imagePath(std::string_view file, std::string_view extension = ".png") {
+    if ((!usePack && !useEditorPack) || !file.ends_with(extension)) return nullptr;
+    file.remove_suffix(extension.size());
     auto slash = file.find_last_of("/\\");
     auto folder = slash == file.npos ? std::string_view{} : file.substr(0, slash);
     if (slash != file.npos) file.remove_prefix(slash + 1);
@@ -515,9 +518,10 @@ std::string const* imagePath(std::string_view file) {
     if (originalLogo && file == "GJ_LaunchSheet") return nullptr;
     auto found = packImages.find(file);
     if (found == packImages.end() || !(found->second.editor ? useEditorPack : usePack)) return nullptr;
-    if (!folder.empty() && !sameFolder(folder, "Resources") && !sameFolder(folder, stockDirectory)) {
-        return nullptr;
-    }
+    while (folder.ends_with('/') || folder.ends_with('\\')) folder.remove_suffix(1);
+    if (folder.starts_with("./")) folder.remove_prefix(2);
+    if (!folder.empty() && !sameFolder(folder, "Resources") && !sameFolder(folder, stockDirectory) &&
+        folder != "assets" && folder != "/assets") return nullptr;
     if (quality == -1) {
         auto factor = CCDirector::get()->getContentScaleFactor();
         quality = factor >= 3.f ? 2 : factor >= 1.5f ? 1 : 0;
@@ -596,28 +600,41 @@ void bindEditorControls() {
     bind("GJ_GameSheet04", controls04);
 }
 
-// A loader may register vanilla frames before the editor opens, independently
-// of the texture cache. Repair the association before GD creates its batches
-// and deserializes existing objects. This never scans the level or its UI.
-void bindEditorAtlas() {
-    if (!useEditorPack) return;
-    auto path = imagePath("GJ_GameSheet02.png");
+// Android can register a plist with an already decoded APK texture, bypassing
+// both filename redirects. Preserve the native plist and all frame geometry.
+CCTexture2D* sheetTexture(std::string const& path, CCTexture2D* original) {
+    auto localized = CCTextureCache::get()->addImage(path.c_str(), true);
+    if (!localized || localized == original) return original;
+    if (original->getPixelsWide() != localized->getPixelsWide() ||
+        original->getPixelsHigh() != localized->getPixelsHigh()) {
+        log::warn("Russian GD: keeping the native atlas, size differs for {}", path);
+        return original;
+    }
+    return localized;
+}
+
+// On reload some frames can already be in the cache. Use an actual frame
+// from this sheet as the anchor; never ask Geode to create a missing sprite.
+void bindAtlas(char const* filename, char const* anchor) {
+    auto path = imagePath(filename);
     if (!path) return;
-    auto frames = CCSpriteFrameCache::get();
-    auto sample = frames->spriteFrameByName("edit_eMoveComBtn_001.png");
+    auto frames = CCSpriteFrameCache::get()->m_pSpriteFrames;
+    auto sample = static_cast<CCSpriteFrame*>(frames->objectForKey(anchor));
     if (!sample) return;
     auto current = sample->getTexture();
-    auto russian = CCTextureCache::get()->addImage(path->c_str(), true);
-    if (!russian || !current || current == russian) return;
-    if (current->getPixelsWide() != russian->getPixelsWide() ||
-        current->getPixelsHigh() != russian->getPixelsHigh()) {
-        log::warn("RuEditor: editor atlas has a different layout; keeping its frames");
-        return;
+    if (!current) return;
+    auto russian = sheetTexture(*path, current);
+    if (current == russian) return;
+    for (auto [key, frame] : CCDictionaryExt<std::string_view, CCSpriteFrame*>(frames)) {
+        if (!key.contains('/') && frame->getTexture() == current) frame->setTexture(russian);
     }
-    for (auto [key, frame] : CCDictionaryExt<std::string_view, CCSpriteFrame*>(frames->m_pSpriteFrames)) {
-        if (key.starts_with("edit_") && frame->getTexture() == current)
-            frame->setTexture(russian);
-    }
+}
+
+void bindInterfaceAtlases() {
+    bindAtlas("GJ_LaunchSheet.png", "GJ_logo_001.png");
+    bindAtlas("GJ_GameSheet03.png", "GJ_newBtn_001.png");
+    bindAtlas("GJ_GameSheet04.png", "GJ_createBtn_001.png");
+    bindAtlas("TreasureRoomSheet.png", "treasureRoomLabel_001.png");
 }
 // Only the measured body may scroll; neither heading nor actions belong to it.
 struct TextLayout {
@@ -1770,9 +1787,47 @@ class $modify(RUTextureCache, CCTextureCache) {
     }
 };
 
+// Geode keys hooks by method name within each $modify, not by signature.
+// Keep the three entry points separate or only one overload gets installed.
+class $modify(RUSheetRegistration, CCSpriteFrameCache) {
+    void addSpriteFramesWithFile(char const* plist, CCTexture2D* texture) {
+        if (plist && texture) {
+            if (auto path = imagePath(plist, ".plist")) texture = sheetTexture(*path, texture);
+        }
+        CCSpriteFrameCache::addSpriteFramesWithFile(plist, texture);
+    }
+};
+
+class $modify(RUSheetFile, CCSpriteFrameCache) {
+    void addSpriteFramesWithFile(char const* plist, char const* filename) {
+        if (filename) {
+            if (auto path = imagePath(filename)) filename = path->c_str();
+        }
+        CCSpriteFrameCache::addSpriteFramesWithFile(plist, filename);
+    }
+};
+
+class $modify(RUSheetPlist, CCSpriteFrameCache) {
+    void addSpriteFramesWithFile(char const* plist) {
+        if (auto path = plist ? imagePath(plist, ".plist") : nullptr) {
+            if (auto texture = CCTextureCache::get()->addImage(path->c_str(), true))
+                return CCSpriteFrameCache::addSpriteFramesWithFile(plist, texture);
+        }
+        CCSpriteFrameCache::addSpriteFramesWithFile(plist);
+    }
+};
+
+class $modify(RUMenuAtlases, MenuLayer) {
+    bool init() {
+        // The menu constructs its buttons before TexturesLoaded is sent.
+        if (!texturesReady) bindInterfaceAtlases();
+        return MenuLayer::init();
+    }
+};
+
 class $modify(RUOpenEditor, LevelEditorLayer) {
     bool init(GJGameLevel* level, bool noUI) {
-        bindEditorAtlas();
+        bindAtlas("GJ_GameSheet02.png", "edit_eMoveComBtn_001.png");
         return LevelEditorLayer::init(level, noUI);
     }
 };
@@ -2081,6 +2136,7 @@ $on_game(TexturesLoaded) {
     if (auto font = FNTConfigLoadFile(kEditorFont)) atlases[2] = cache->addImage(font->m_sAtlasName.c_str(), false);
     FNTConfigLoadFile(kGold);
     FNTConfigLoadFile(kPlain);
+    bindInterfaceAtlases();
     bindEditorControls();
     texturesReady = true;
     if (std::exchange(reopenOptions, false)) {
@@ -2191,8 +2247,17 @@ class $modify(RULevelCell, LevelCell) {
             }
         } else {
             levelLength(as<CCLabelBMFont>(m_mainLayer->getChildByID("length-label")), level, 42.f);
-            translateLabel(as<CCLabelBMFont>(m_mainLayer->getChildByID("info-label")), 73.f, .36f);
-            patchLabels(getChildByIDRecursive("view-button"));
+            auto view = getChildByIDRecursive("view-button");
+            auto info = as<CCLabelBMFont>(m_mainLayer->getChildByID("info-label"));
+            if (info) {
+                float room = 73.f;
+                if (auto button = view ? view : m_button) {
+                    float gap = rectIn(button, m_mainLayer).getMinX() - rectIn(info, m_mainLayer).getMinX() - 3.f;
+                    if (gap > 0) room = std::min(room, gap);
+                }
+                translateLabel(info, room, .36f);
+            }
+            patchLabels(view);
         }
         if (m_button) patchLabels(m_button);
     }
@@ -2475,10 +2540,31 @@ class $modify(RUCommentForm, ShareCommentLayer) {
 };
 
 class $modify(RUListStatus, PagedListPopup) {
+    void show() {
+        PagedListPopup::show();
+        // FriendsProfilePage creates its own title, not m_titleLabel.
+        if (setting("enabled") && as<FriendsProfilePage>(this))
+            translateLabel(as<CCLabelBMFont>(getChildByIDRecursive("title-label")), m_popupWidth - 80.f, .75f);
+    }
     void showStatus(char const* status) {
         PagedListPopup::showStatus(status);
         if (setting("enabled") && m_statusLabel)
             translateLabel(m_statusLabel, 260.f, m_statusLabel->getScale());
+    }
+};
+
+class $modify(RUFriends, FriendsProfilePage) {
+    void updateCountLabel() {
+        FriendsProfilePage::updateCountLabel();
+        if (setting("enabled")) translateLabel(m_totalFriends, 205.f, .55f);
+    }
+    void getUserListFinished(CCArray* scores, UserListType type) {
+        FriendsProfilePage::getUserListFinished(scores, type);
+        if (!setting("enabled")) return;
+        // A successful request can rebuild the heading and inline the count
+        // update. Do not translate player names or any of the mounted rows.
+        translateLabel(as<CCLabelBMFont>(getChildByIDRecursive("title-label")), m_popupWidth - 80.f, .75f);
+        translateLabel(m_totalFriends, 205.f, .55f);
     }
 };
 
@@ -3153,6 +3239,18 @@ class $modify(RUWorld, CCLayer) {
     }
 };
 class $modify(RUVault, CCLabelBMFont) {
+    void setCString(char const* text) {
+        // GDDP fills its status asynchronously. Preserve the real response
+        // code and JSON flag; this is not a successful load or a retry.
+        if (text && *text == 'S' && std::string_view(text).starts_with("Something went wrong...\n(Code: ") &&
+            setting("enabled") && Loader::get()->isModLoaded("minemaker0430.gddp_integration")) {
+            if (auto value = lookup(text); !value.empty()) {
+                setFntFile(kEditorFont);
+                return CCLabelBMFont::setCString(value.c_str());
+            }
+        }
+        CCLabelBMFont::setCString(text);
+    }
     void setString(char const* text) {
         // Progress callbacks can rewrite the summary after the widget updates.
         // Match only the actual metadata label, never a song or level title.

@@ -4,7 +4,7 @@
 
 Русификатор Geometry Dash от **VeurGMD**. Переводит меню, диалоги, достижения, редактор уровней и подсказки к триггерам. Русские текстуры и кириллические шрифты входят в мод.
 
-**Geometry Dash 2.2091** · **Geode 6.1.0** · Windows x64 и Android ARM64
+**Geometry Dash 2.2091** · **Geode 6.1.0** · Windows x64 и Android ARMv7 / ARM64
 
 | Поиск уровней | Настройки редактора |
 | --- | --- |
@@ -15,7 +15,7 @@
 Установи [Geode](https://geode-sdk.org/) для своей версии игры. В разделе **Releases** нужен файл `rueditor.localization.geode`, а не архив исходников GitHub.
 
 - **Windows x64:** закрой игру, помести файл в `Geometry Dash/geode/mods/` вместо предыдущей версии и запусти игру.
-- **Android ARM64:** выбери импорт локального мода в Geode, укажи файл `.geode` без распаковки и перезапусти игру. Подойдёт универсальная сборка или вариант только для Android. Установи один из них.
+- **Android:** с версии 0.4.30 оба пакета содержат библиотеки для 32- и 64-битной игры. Импортируй один файл `.geode` в Geode без распаковки и перезапусти игру. Если раньше появлялась ошибка `android32.so`, замени старую версию, не оставляя два экземпляра мода.
 
 Не подключай одновременно старый GD Rus Pack в Texture Loader: он перекрывает текстуры мода. Если установлен отдельный `rueditor.localization-fixes`, убери его из папки `mods`. Настройки и личный словарь удалять не нужно.
 
@@ -43,8 +43,8 @@ build.cmd
 
 | Файл | Назначение |
 | --- | --- |
-| `dist/rueditor.localization.geode` | Windows x64 + Android ARM64, универсальный файл для Geode Index |
-| `dist/Android-ARM64/rueditor.localization.geode` | Отдельный импорт на Android ARM64 |
+| `dist/rueditor.localization.geode` | Windows x64 + Android ARMv7 / ARM64, универсальный файл для Geode Index |
+| `dist/Android/rueditor.localization.geode` | Импорт на Android ARMv7 / ARM64 без библиотеки Windows |
 
 В GitHub Actions запусти **Build Russian GD**. Архив **Russian-GD** содержит те же два пакета со ссылками на исходники и Issues текущего репозитория. Workflow не публикует релизы и не отправляет мод на модерацию. Для [подачи в Geode](https://docs.geode-sdk.org/mods/publishing/) приложи универсальный `.geode` к релизу и укажи прямую ссылку на него. Тег релиза должен совпадать с `version` из `mod.json`. Уже опубликованный файл не заменяй: для обновления создай новую версию.
 

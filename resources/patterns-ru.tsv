@@ -236,6 +236,12 @@ This <cg>{s}</c> can be <cl>unlocked</c> in update <cy>2.21</c>.	Открыть 
 This <cg>{s}</c> is <cl>unlocked</c> by default.	Ты получаешь <cg>{a}</c> <cl>с самого начала</c>.
 Time: {s}	Время: {s}
 To: {s}	Кому: {s}
+Something went wrong... (Code: {n}, JSON Error: true)	Ошибка загрузки\nКод: {n}, ошибка JSON: да
+Something went wrong... (Code: {n}, JSON Error: false)	Ошибка загрузки\nКод: {n}, ошибка JSON: нет
+Total friends: {n}	Всего друзей: {n}
+Total blocked: {n}	Всего заблокировано: {n}
+Total following: {n}	Всего подписок: {n}
+Total muted: {n}	Всего заглушено: {n}
 Total: {n}	Всего: {n}
 Unlock <cy>{n}</c> more <cg>{s}</c>, and you can collect this bonus.	Открой ещё <cy>{n}</c> <cg>{s}</c>, и сможешь забрать бонус.
 Unlock this {s} level for <cy>{n}</c> <cj>{s}</c>? {s}	Открыть {r} за <cy>{n}</c> <cj>{r}</c>?\n{s}
@@ -308,6 +314,8 @@ v{n} {n} players {n} spots	Вер. {n}   Игроков: {n}   Точек: {n}
 {n} second ago	{n} сек. назад
 {n} seconds ago	{n} сек. назад
 {n} to {n} of {n}	{n}–{n} из {n}
+{n} week ago	{n} нед. назад
+{n} weeks ago	{n} нед. назад
 {n} year ago	{n} г. назад
 {n} years ago	{n} г. назад
 {n}-{n} of {n}	{n}-{n} из {n}
