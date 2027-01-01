@@ -1,0 +1,318 @@
+# Только подписи редактора. Подробные названия остаются в справке.
+activate group	Вкл.\nгруппу
+add	Сложить
+aim mode	Навести
+alpha	Альфа
+animate	Анимация
+att	Попытки
+bg	Фон
+blending	Смешивать
+bulge	Изгиб
+cam	Камера
+center	Центр
+centerid	ID центра
+claim touch	Захват\nнажатия
+clamprgb	Лимит RGB
+copy	Копия
+copy color	Взять цвет
+custom objects	Свои объекты
+dead z	Зона покоя
+dead zone	Зона покоя
+deadz	Зона покоя
+deadzone	Зона покоя
+de ap	Не менять\nродителя
+default	Сброс
+dir	Напр.
+disable	Откл.
+disable gridsnap	Без сетки
+disable p1 controls	Откл. управление И1
+disable p2 controls	Откл. управление И2
+dist2	Дист. 2
+dist3	Дист. 3
+dont reset	Без\nсброса
+dont slide	Без\nзаноса
+dont zoom	Без зума
+dual	Двойной
+dual mode	Дуал
+dualdir	В обе\nстороны
+duration	Время
+dynamic block	Подвижный\nблок
+ease out	Плавный\nконец
+easeout	Плавный\nконец
+easing out	Плавный\nконец
+easing2	Плавность 2
+editrgb	Правка RGB
+emptyonly	Пустые
+exit instant	Выйти\nсразу
+exit only	На выходе
+exit static	Отпустить\nкамеру
+fade	Спад
+fade time	Переход
+falloff	Спад
+dampening	Спад
+damping	Спад
+fade in time	Вход
+fade out duration	Затухание
+fade out time	Выход
+fadetime	Переход
+falseid	ID нет
+flip	Отразить
+flipped	Обратная
+follow ease	Плавность\nслежения
+forceid	ID силы
+from opacity	Альфа в начале
+from you	от тебя
+hide mg	Скрыть средний план
+hide p1	Скрыть игрока 1
+hide p2	Скрыть игрока 2
+hold	Держать
+hold mode	Удержание
+ignore disabled	Без\nнеактивных
+ignore time warp	Без смены\nтемпа
+ignore timewarp	Без смены\nтемпа
+ignore x	Без X
+ignore y	Без Y
+init	Старт
+inner	Внутри
+instant camera	Камера\nсразу
+instant offset	Сдвинуть\nсразу
+intensity	Сила
+invert	Инверсия
+isunique	Уник.
+item	Предмет
+item id	ID предм.
+itemid	ID предм.
+kerning	Интервал
+larger	Больше
+length	Длина
+load prep	Из\nкэша
+lock obj rotation	Фикс. угол\nобъекта
+lock x	Фикс. X
+lock y	Фикс. Y
+main only	Только\nбаза
+match rot	Тот же\nугол
+maxcolxoff	Макс. сдвиг X
+maxcolyoff	Макс. сдвиг Y
+maxsize	Предел
+maxslicexoff	Макс. сдвиг X
+maxx id	Макс. X ID
+maxy id	Макс. Y ID
+mg	СП
+min interval	Интервал
+mindist	Мин. дист.
+minint	Интервал
+mininterval	Интервал
+minx id	Мин. X ID
+miny id	Мин. Y ID
+mod	Коэф.
+mod x	Коэф. X
+mod y	Коэф. Y
+mod1	Коэф. 1
+mod2	Коэф. 2
+mode last	Последний
+modifier	Коэф.
+move only	Только\nсдвиг
+movedist	Дальность
+movex	Сдвиг X
+movey	Сдвиг Y
+na	—
+newid	Новый ID
+next free	Новый ID
+no preview	Без\nпросмотра
+no sfx	Без звука
+obj	Объект
+objects workshop	Мастерская\nобъектов
+offset	Сдвиг
+offsety	Сдвиг Y
+on death trigger	При гибели
+only move	Только\nсдвиг
+only x	По X
+only y	По Y
+opacity	Альфа
+outer	Снаружи
+p-col 1	Цвет И1
+p-col 2	Цвет И2
+p1 only	Только И1
+p2 only	Только И2
+padding	Отступ
+percent	Процент
+pitch	Тон
+pitch +-	Тон ±
+player 1 only	Только И1
+player 2 only	Только И2
+player color 1	Цвет 1\nигрока
+player color 2	Цвет 2\nигрока
+pre load	Загрузить\nзаранее
+prep	В кэш
+preview disable	Без\nпросмотра
+preview opacity	Видимость\nпри тесте
+range	Радиус
+redirect dash	Направить\nрывок
+redirect force	Направить\nсилу
+relative	Относит.
+relative to	Относит.
+reset remap	Сброс\nзамены
+resume	Дальше
+reverb	Эхо
+reversed	Наоборот
+rfade	Затухание
+rgboff	Сдвиг RGB
+rotate deadz	Зона покоя
+rotate easing	Плавность
+save offset	Оставить\nсдвиг
+scalex	Масштаб X
+scaley	Масштаб Y
+screen offx	Сдвиг X
+screen offy	Сдвиг Y
+sec only	Только\nдетали
+segmenth	Высота
+set	Задать
+setup mg	Средний план
+silent	Тихо
+smaller	Меньше
+smooth ease	Плавно
+snap grid	По сетке
+snap to grid	По сетке
+snap360	Шаг 360°
+speed +-	Скорость ±
+state off	Выкл.
+state on	Вкл.
+static force	Фикс.\nсила
+stop jump	Стоп\nпрыжок
+stop loop	Стоп\nцикл
+stop move	Стоп\nдвиж.
+stop rot	Стоп\nповорот
+stop slide	Стоп\nзанос
+stoptime	Конец
+streak additive	Сложение цветов следа
+time	Время
+timemod	Темп
+timeoff	Задержка
+timerid	ID таймера
+tint	Цвет
+tint %	Цвет %
+tint percent	Цвет %
+to opacity	Альфа в конце
+toggle	Сменить
+toggle off	Выкл.
+toggle on	Вкл.
+tol+-	Допуск ±
+trueid	ID да
+tweenrgb	Плавно RGB
+unique id	Уник. ID
+unique remap	Своя\nзамена ID
+up	Вверх
+down	Вниз
+use e id	По ID\nэффекта
+use eid	По ID\nэффекта
+use x	По X
+use y	По Y
+uselum	Учесть\nяркость
+velmodx	Скор. X
+volfar	Вдали
+volmed	В центре
+volnear	Вблизи
+wavew	Ширина
+x mod	Коэф. X
+x only	По X
+xref	Опора X
+y mod	Коэф. Y
+y only	По Y
+yref	Опора Y
+• my objects	Мои объекты
+direction mode	По курсу
+target direction mode	По курсу
+enter only	На входе
+no audio	Тихо
+ignore group parent	Без группы\nродителя
+shake strength	Сила тряски
+setup shockwave	Ударная волна
+setup shockline	Ударная линия
+setup grayscale	Чёрно-белый фильтр
+setup timewarp	Ход времени
+setup time warp	Ход времени
+setup adv follow	Точное слежение
+setup adv. follow	Точное слежение
+setup advanced follow	Точное слежение
+setup move command	Движение
+setup rotate command	Вращение
+setup follow command	Слежение
+setup scale command	Масштаб
+setup move trigger	Движение
+setup rotate trigger	Вращение
+setup follow trigger	Слежение
+setup camera offset	Сдвиг камеры
+setup camera rotate	Поворот камеры
+setup static camera	Фиксация камеры
+setup camera mode	Режим камеры
+setup zoom	Зум
+setup teleport	Телепорт
+setup opacity	Прозрачность
+setup animate	Анимация
+setup sfx	Звук
+setup edit sfx	Правка звука
+setup song	Музыка
+song trigger	Музыка
+setup song trigger	Музыка
+setup camera rotation	Поворот камеры
+setup shader	Шейдер
+setup shader trigger	Шейдер
+setup pulse	Пульс
+setup pulse trigger	Пульс
+setup pulse command	Пульс
+setup stop trigger	Остановка
+stop trigger	Остановка
+setup color trigger	Цвет
+setup sfx trigger	Звук
+sfx trigger	Звук
+setup edit song	Правка музыки
+setup area move	Движение в зоне
+setup area rotate	Вращение в зоне
+setup area scale	Масштаб в зоне
+setup area fade	Прозрачность в зоне
+setup area tint	Цвет в зоне
+setup area stop	Стоп в зоне
+setup stop	Остановка
+setup touch	Касание
+setup count	Счёт
+setup toggle	Переключение
+setup spawn	Запуск
+setup timer	Таймер
+setup options	Параметры
+setup sequence	Очередь
+setup item edit	Изменение предмета
+setup item compare	Сравнение предметов
+setup collision	Столкновение
+setup pickup	Подбор
+object options	Параметры объекта
+config 2	Доп. параметры
+enter channel	Канал входа
+dont fade	Без\nзатухания
+dont enter	Без эффекта\nвхода
+no effects	Без\nэффектов
+group parent	Родитель\nгруппы
+area parent	Родитель\nзоны
+dont boosty	Без толчка\nпо Y
+dont boostx	Без толчка\nпо X
+high detail	Высокая\nдетализация
+notouch	Без касания
+passable	Проходимый
+nonstickx	Не липнет\nпо X
+nonsticky	Не липнет\nпо Y
+extrasticky	Усилить\nприлипание
+extended collision	Расширенный\nхитбокс
+iceblock	Лёд
+gripslope	Сцепление\nна склоне
+noglow	Без свечения
+noparticle	Без частиц
+scalestick	Липнет при\nмасштабе
+no audio scale	Без пульса\nв такт
+unlink dual gravity	Раздельная\nгравитация
+boost slide	Усилить\nскольжение
+hsv	Оттенок
+edit hsv	Оттенок
+mod front	Спереди
+modfront	Спереди
+modback	Сзади
+mod back	Сзади
+bk	Сзади
