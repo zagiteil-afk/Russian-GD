@@ -1,0 +1,3076 @@
+# RuEditor 0.4.18: интерфейс, настройки, игровые термины
+tap to jump over the spikes	Нажми, чтобы перепрыгнуть шипы
+tap the screen to jump over the spikes	Нажми на экран, чтобы перепрыгнуть шипы
+tap while touching a ring to jump mid air	Нажми при касании сферы, чтобы прыгнуть в воздухе
+touch while touching a ring to jump mid air	Нажми при касании сферы, чтобы прыгнуть в воздухе
+num	Число
+type to search keybinds	Введи название команды
+no matching keybinds	Команды не найдены
+the safe	Мой сейф
+top lists	Топ списков
+1. find a song on newgrounds.com	1. Найди трек на Newgrounds.com
+auto-backup	Резервные копии
+col1	Цвет 1
+col2	Цвет 2
+glow	Свечение
+contact	Связь
+links	Ссылки
+privacy	Приватность
+tos	Условия
+tools	Инструменты
+mods	Моды
+current song:	Сейчас играет:
+no songs loaded!	Нет загруженных треков
+featured artists	Избранные музыканты
+new!	Новое!
+orb finder	Поиск сфер
+orb collector	Сборщик сфер
+orb master	Мастер сфер
+coin finder	Поиск монет
+coin collector	Коллекционер
+coin master	Мастер монет
+star finder	Звездочёт
+star collector	Сборщик звёзд
+star master	Мастер звёзд
+pan editor in brush	Сдвиг поля с кистью
+editor physics	Физика в редакторе
+toggle physics	Вкл. или выкл. физику
+play/pause	Пуск / пауза
+next song	Следующий трек
+allium drawing tool	Кисть Allium
+are you sure you want to quit?	Точно выйти?
+(event)	(Событие)
+(friends only)	(Только для друзей)
+(high)	(много)
+(message removed)	(сообщение удалено)
+(missing)	(нет файла)
+(no description provided)	(Нет описания)
+(no new songs)	(новых треков нет)
+(no new sounds)	(нет новых звуков)
+(read-only)	(Только чтение)
+(unlisted)	(Только по ID)
++ add sound	+ Добавить звук
+- settings	— Настройки
+- since	— с
+- top:	— чаще всего:
+-- area --	-- Область --
+-- audio --	-- Звук --
+-- perf --	-- Производительность --
+... and the chicken said	...а курица и говорит:
+...and there are spikes	...а ещё там шипы
+...no ending	...конца нет
+...or use the force	...или призови Силу
+...or what the password is	...или какой тут пароль
+...unless he's already here	...если только он уже не здесь
+1 day	1 день
+1 hour	1 час
+1 month	1 месяц
+1 week	1 неделя
+1 year	1 год
+12 hours	12 часов
+2 weeks	2 недели
+2-player mode	Режим на двоих
+2. save the song id	2. Сохрани ID трека
+3 days	3 дня
+3 hours	3 часа
+3 months	3 месяца
+3. enter the id in the search box	3. Введи ID в строку поиска
+50% of the time, you crash, everytime.	В 50% случаев ты разбиваешься каждый раз.
+6 hours	6 часов
+6 months	6 месяцев
+[optional message]	[Сообщение по желанию]
+a demon guards it. find him.	Его охраняет демон. Найди его.
+a for effort	За старание — пять
+a head	Голова
+a key, you must have.	Ключ тебе нужен, юный друг.
+a key... my kingdom for a key...	Ключ... Полцарства за ключ...
+a level rewards stars if it is rated by robtop. for unrated levels, the difficulty face is set by community votes on each level's page. this is also how demon difficulties are decided. usernames are gold for registered users and green for unregistered users. a song is blue if it is official and pink if it is custom.	Звёзды дают за уровни, которые оценил RobTop. Если оценки ещё нет, игроки выбирают сложность голосованием на странице уровня. Так же определяют сложность демонов. Имена зарегистрированных игроков выделены золотым, остальных — зелёным. Названия официальных песен выделены синим, пользовательских — розовым.
+a member	участник
+a moderator	модератор
+about	Об игре
+about gd	Об игре
+about us	О нас
+accel rad	Радиальное ускор.
+accel tan	Касательное ускор.
+acceleration:	Ускорение:
+accelrad	Радиальное ускор.
+acceltan	Касательное ускор.
+accepting friend request...	Принимаем заявку в друзья...
+accessibility	Спецвозможности
+account	Аккаунт
+account has been disabled	Аккаунт отключён
+account help	Помощь с аккаунтом
+account needed	Нужен аккаунт
+account review	Проверка аккаунта
+accounts	Аккаунты
+acid gauntlet	Гаунтлет «Кислота»
+action	Действие
+action failed	Не удалось выполнить действие
+actioned	Меры приняты
+activate on touch	Активация при касании
+activates other triggers simultaneously regardless of x position. these triggers need to use group id and have spawn trigger enabled. preview disable disables activation while not playtesting in editor. spawn ordered spawns the triggers in order from left to right. use remapping (page 2) to copy a spawn setup to another group.	Активирует другие триггеры одновременно независимо от позиции X. У них должен быть ID группы и включён параметр Триггер запуска. Без предпросмотра отключает активацию вне тестирования в редакторе. По порядку запускает триггеры слева направо. Используйте переназначение (страница 2), чтобы скопировать настройки запуска в другую группу.
+active:	Активно:
+ad spam	РЕКЛАМНЫЙ СПАМ
+add assigns up to 10 groups to the selected object(s).	Кнопка «Добавить» позволяет включить выбранные объекты в группы (до 10 на объект).
+add comment	Комментировать
+add member	Добавить участника
+add members	Добавить участников
+add note	Добавить заметку
+add remap	Добавить замену ID
+add to folder	Добавить в папку
+added to editor	Добавлено в редактор
+added to level list	Добавлено в список уровней
+adding bugs, hold on.	Добавляем баги, погоди.
+additive	Сложение
+additive blending	Сложение цветов
+adds: anyone	Добавляют: все
+adds: owner only	Добавляет: владелец
+advanced	Ещё
+advanced follow	Расширенное следование
+advanced random	Взвешенный выбор
+advanced random trigger	Расширенный триггер случайности
+advanced search	Фильтры
+advanced video options	Доп. настройки графики
+advisor: rate demon	Советник: оценить демона
+advisor: suggest	Советник: предложить
+after a mental breakdown	И всего-то один нервный срыв
+align x	Выровнять по X
+align y	Выровнять по Y
+all bans applied.	Все запреты введены.
+all bans lifted	Все блокировки сняты
+all bans removed.	Все запреты сняты.
+all death markers	Все метки смертей
+all files (*.*)	Все файлы (*.*)
+all sfx downloaded	Все звуки скачаны
+all sfx folders will be saved with this level	Все папки со звуками сохранятся вместе с уровнем
+allow	Разрешить
+allow collide	Разрешить столкновения
+allow flip x	Разрешить отражение по X
+allow flip y	Разрешить отражение по Y
+allow friend requests from	Кто может присылать заявки в друзья
+allow multi	Многократный запуск
+allow multi-rotation	Разрешить несколько вращений
+allow rotation	Разрешить поворот
+allow static-rotate	Поворот статичных объектов
+allowing trending...	Разрешаем показ в трендах...
+almost there	Уже почти
+almost...	Почти...
+already closed	Уже закрыто
+already linked to different account	Уже есть привязка к другому аккаунту
+already linked to different steam account	Уже есть привязка к другому аккаунту Steam
+already up to date	Всё уже обновлено
+already used by	Уже назначено на:
+alternates between toggling on and off for each click by default.	По умолчанию каждое нажатие поочерёдно включает и выключает группу.
+always	Всегда
+always limit controls	Управление с одной стороны
+an advisor	советник
+anchor snap	Привязка к якорю
+anchor snap:	Привязка к якорю:
+animates certain objects. can also be used to activate animate on trigger objects.	Анимирует определённые объекты. Также запускает анимацию триггерных объектов.
+animates certain objects. can also be used to activate animate on trigger objects. the animation id specifies the animation: big beast: 0: bite, 1: attack01, 2: attack01_end, 3: idle01 bat: 0: idle01, 1: idle02, 2: idle03, 3: attack01, 4: attack02, 5: attack02_end, 6: sleep, 7: sleep_loop, 8: sleep_end, 9: attack02_loop spikeball: 0: idle01, 1: idle02, 2: toattack01, 3: attack01, 4: attack02, 5: toattack03, 6: attack03, 7: idle03, 8: fromattack03	Анимирует определённые объекты. Также запускает анимацию триггерных объектов. ID анимации определяет нужную анимацию: Большой зверь: 0: укус, 1: атака 01, 2: конец атаки 01, 3: покой 01 Летучая мышь: 0: покой 01, 1: покой 02, 2: покой 03, 3: атака 01, 4: атака 02, 5: конец атаки 02, 6: сон, 7: цикл сна, 8: конец сна, 9: цикл атаки 02 Шипастый шар: 0: покой 01, 1: покой 02, 2: переход к атаке 01, 3: атака 01, 4: атака 02, 5: переход к атаке 03, 6: атака 03, 7: покой 03, 8: выход из атаки 03
+animates certain objects. can also be used to activate animate on trigger objects. the animation id specifies the animation: big beast: 0: bite, 1: attack01, 2: attack01_end, 3: idle01 bat: 0: idle01, 1: idle02, 2: idle03, 3: attack01, 4: attack02, 5: attack02_end, 6: sleep, 7: sleep_loop, 8: sleep_end, 9: attack02_loop spikeball: 0: idle01, 1: idle02, 2: toattack01, 3: attack01, 4: attack02, 5: toattack03, 6: attack03, 7: idle03, 8: fromattack03.	Анимирует определённые объекты. Также запускает анимацию триггерных объектов. ID анимации определяет нужную анимацию: Большой зверь: 0: укус, 1: атака 01, 2: конец атаки 01, 3: покой 01 Летучая мышь: 0: покой 01, 1: покой 02, 2: покой 03, 3: атака 01, 4: атака 02, 5: конец атаки 02, 6: сон, 7: цикл сна, 8: конец сна, 9: цикл атаки 02 Шипастый шар: 0: покой 01, 1: покой 02, 2: переход к атаке 01, 3: атака 01, 4: атака 02, 5: переход к атаке 03, 6: атака 03, 7: покой 03, 8: выход из атаки 03
+animation duration	Время анимации
+anyone can add	Добавлять могут все
+applied	Применено
+applies a temporary color effect to a group or channel. set which using target type. if set to group, you can toggle between main and detail colors. color mode tints the target to the selected color. hsv mode modifies the base color's hue, saturation, and brightness values. exclusive disables all other pulses using the same id when activated (not visible in editor).	Временно применяет цветовой эффект к группе или каналу. Выбор задаётся параметром Тип цели. Для группы можно выбрать основной цвет или цвет деталей. Режим цвета окрашивает цель в выбранный цвет. Режим HSV изменяет оттенок, насыщенность и яркость базового цвета. Исключительный отключает остальные импульсы с тем же ID при активации (в редакторе не отображается).
+apply creator controls	Применить управление автора
+apply filters	Применить фильтры
+applying all bans...	Вводим все запреты...
+applying comment ban...	Запрещаем комментарии...
+applying message ban...	Запрещаем сообщения...
+applying trending ban...	Запрещаем показ в трендах...
+applying upload ban...	Запрещаем публикации...
+are you sure?	Точно?
+area anim	Изменение зоны
+area anim trigger	Изменение зоны
+area animation trigger	Изменение зоны
+area effect id names	Имена ID эффектов области
+area fade	Затухание в зоне
+area fade trigger	Затухание зоны
+area move	Движение в зоне
+area move trigger	Движение зоны
+area rotate	Поворот в зоне
+area rotate trigger	Поворот зоны
+area scale	Масштаб в зоне
+area scale trigger	Масштаб зоны
+area stop	Остановка в зоне
+area stop trigger	Остановка зоны
+area tint	Окраска в зоне
+area tint trigger	Цвет зоны
+area transform trigger	Триггер трансформации области
+artist name	Имя исполнителя
+at the end of the day, it is night.	В конце концов, в конце дня наступает ночь.
+attempt 1	Попытка 1
+attempt progress	Прогресс по попыткам
+attempt:	Попытка:
+attempts:	Попытки:
+audio	Звук
+audio fix 01	Звук: режим 1
+audio group	Аудиогруппа
+audio on death	Звук при смерти
+audio visualizer	Визуализатор звука
+author	от
+author:	от
+auto	Авто
+auto backup	Автокопирование
+auto backup options	Настройки автокопирования
+auto backup settings	Настройки автокопирования
+auto checkpoints	Авточекпоинты
+auto layer	Авто слой
+auto-backup options	Настройки автокопий
+auto-backup.	Автоматическая резервная копия.
+auto-backups	Автокопии
+auto-checkpoints	Авточекпоинты
+auto-load comments	Автозагрузка комментариев
+auto-pause	Автопауза
+auto-retry	Автоповтор
+auto-save	Автосохр.
+auto-save settings	Настройки автосохранения
+auto-save.	Автосохранение.
+auto-scroll to cluster	Автопрокрутка к скоплению меток
+back	Назад
+back in	Замах в начале
+back inout	Замах и перелёт
+back out	Перелёт в конце
+backup directory (default):	Папка для копий (по умолчанию):
+backup directory (missing, using default):	Папка для копий не найдена. Используется стандартная:
+backup directory:	Папка для резервных копий:
+backup interval	Интервал между копиями
+backup saves	Резервные копии
+ball switch	Смена гравитации шара
+ban all	Запретить всё
+ban reason	Причина блокировки
+banned	Блокировка
+bat: 0: idle01, 1: idle02, 2: idle03, 3: attack01, 4: attack02, 5: attack02_end, 6: sleep, 7: sleep_loop, 8: sleep_end, 9: attack02_loop	Летучая мышь: 0: покой 01, 1: покой 02, 2: покой 03, 3: атака 01, 4: атака 02, 5: конец атаки 02, 6: сон, 7: цикл сна, 8: конец сна, 9: цикл атаки 02
+best	Рекорд
+best %	РЕКОРД, %
+best points:	Рекорд по очкам:
+big beast: 0: bite, 1: attack01, 2: attack01_end, 3: idle01	Большой зверь: 0: укус, 1: атака 01, 2: конец атаки 01, 3: покой 01
+big brain moment	Вот это ты голова
+bindings exported.	Привязки экспортированы.
+bk	Зад.
+block id names	Имена ID блоков
+blocka id	ID блока A
+blockb id	ID блока B
+bonus gauntlet	Гаунтлет «Бонус»
+bonus levels	Бонусные уровни
+bonus:	Бонус:
+boost slide	Усилить скольжение
+bounce in	Отскок в начале
+bounce in out	Отскок с двух сторон
+bounce in/out	Отскок с двух сторон
+bounce out	Отскок в конце
+boy that's cap	Брат, ну ты и заливаешь
+bpm finder	Определение BPM
+bpm guide	Разметка по BPM
+bpm lines:	Линии BPM:
+breakangle:	Угол тормож.:
+breakforce:	Сила тормож.:
+breaking physics...	Ломаем физику...
+breaksteer speedlimit:	Лимит скорости при тормож.:
+brightness +/-	Яркость ±
+brightness absolute	Абсолютная яркость
+brightness:	Яркость:
+brightness: mixed	Яркость: разная
+browse sound packs	Обзор наборов звуков
+browser	Обзор
+brutal	Жёстко
+bubbles	Реплики
+build helper	Помощник редактора
+build page switch	Смена страницы строительства
+build stats	Статистика постройки
+build tab switch	Смена вкладки строительства
+build your own levels using the level editor	Создавай свои уровни в редакторе
+bulk delete	Массовое удаление
+button rows	Рядов кнопок
+button rows:	Рядов кнопок:
+buttons per row	Кнопок в ряду
+buttons per row:	Кнопок в ряду:
+buy item	Купить предмет
+by	от
+by:	от
+calculating chance of success	Вычисляем шансы на успех
+camera zoom mode	Режим масштаба камеры
+cancel friend request	Отозвать заявку в друзья
+cancel invite	Отменить приглашение
+cancel request	Отменить запрос
+cannot delete	Нельзя удалить
+cannot use this email	Этот адрес почты нельзя использовать
+case	ДЕЛО
+case actioned	По делу приняты меры
+case closed	Дело закрыто
+case closed,	Дело закрыто,
+case dismissed	Дело отклонено
+case note (optional)	Заметка к делу (необязательно)
+castle gauntlet	Гаунтлет «Замок»
+casual	Обычный
+categories (optional):	Категории (необязательно):
+ccw/cw	Против/по час.
+ccw/cw to force rotation in a direction.	Против/по часовой — принудительное направление вращения.
+censored	С цензурой
+center cross	Крест в центре
+center cross:	Крест в центре:
+center effect	Эффект по центру
+center gid	ID центра
+center group id	ID группы центра
+center group id specifies a target object to use as the center. if none is set, all objects use their own center.	ID центральной группы задаёт объект — центр масштабирования. Если он не задан, каждый объект использует свой центр.
+center on selection	В центр выделения
+centerid:	ID центра:
+ch sets the channel of the object(s).	Параметр CH задаёт канал для выбранных объектов.
+challenge accepted	Вызов принят
+chamber of time	Комната времени
+chance %:	Шанс %:
+chance gauntlet	Гаунтлет «Шанс»
+change background	Сменить фон
+change bg speed	Скорость фона
+change channel	Сменить канал
+change custom songs location	Сменить папку для песен
+change ground	Сменить землю
+change mg speed	Скорость среднего плана
+change middleground	Сменить средний план
+change speed	Изменить скорость
+change the attributes of a color channel. each color channel is separated by a color id, which goes up to 999. this color channel can then be set in specific objects. copy color inherits color from another channel.	Изменяет параметры цветового канала. Каждый цветовой канал имеет свой ID цвета до 999. Затем этот канал можно назначить конкретным объектам. Копировать цвет наследует цвет из другого канала.
+change volume	Изменить громкость
+channel only	Только канал
+channel order	Порядок каналов
+channel:	Канал:
+chaos gauntlet	Гаунтлет «Хаос»
+cheating	Читы
+cheating / hacking	Читы / Взлом
+checking membership...	Проверяем доступ...
+checkpoint	Чекпоинт
+checkpoint respawn	Возрождение на чекпоинте
+checkpoints	Чекпоинты
+checkpoints, pls	Чекпоинты, плиз
+chompo yt	Chompo на YouTube
+christmas gauntlet	Гаунтлет «Рождество»
+chromatic	Цветовая аберрация
+chromatic glitch	Цветовой сбой
+cid:	ID цвета:
+cinema gauntlet	Гаунтлет «Кино»
+claim	Забрать
+claim touch	Перехват нажатия
+clear all	Очистить всё
+clear all bindings	Снять все привязки
+clear data	Удалить данные
+clear failed	Не удалось очистить
+clear favorites	Очистить избранное
+clear fetched	Удалить загруженные
+clear guidelines	Удалить направляющие
+clear local	Удалить локальные
+clear markers	Удалить метки
+clear messages	Очистить переписку
+clear plat. saves	Сброс прогресса
+clear platformer saves	Удалить сохранения платформеров
+clear progress	Сбросить прогресс
+cleared	очищено
+clears	удалит
+click	Клик
+click / space to jump over the spikes	Кликни или нажми пробел, чтобы перепрыгнуть шипы
+click between steps	Нажатия между шагами
+click faster	Жми быстрее
+click on steps	Нажатия на каждом шаге
+click while touching a ring to jump mid air	Нажми при касании сферы, чтобы прыгнуть в воздухе
+clicks	Нажатия
+clicks (best att.)	Нажатия в лучшей попытке
+clone	Копировать
+clone level	Копировать уровень
+clone list	Скопировать список
+clone sound pack	Копировать набор звуков
+close loop	Замкнуть цикл
+close loop returns to the first keyframe after the last.	Замкнуть цикл возвращает к первому кадру после последнего.
+collabs	Соавторы
+collect	Собрать
+collected diamonds:	Собрано алмазов:
+collected list rewards:	Получено наград за списки:
+collected moons:	Собрано лун:
+collected secret coins:	Собрано секретных монет:
+collected stars:	Собрано звёзд:
+collected user coins:	Собрано пользовательских монет:
+collecting scrap metal	Собираем металлолом
+collision block setup	Настройка блока столкновений
+collision end	Конец столкновения
+collision start	Начало столкновения
+collision state	Состояние столкновения
+collisions	Столкновения
+color channel	Цветовой канал
+color channel:	Канал цвета:
+color channels	Цветовые каналы
+color filter	Фильтр по цвету
+color id	ID цвета
+color mode	Режим цвета
+colorize	Окрасить
+coming soon!	Скоро!
+comment	Комментарий
+comment ban	Запрет комментариев
+comment ban applied.	Комментарии запрещены.
+comment ban removed.	Запрет на комментарии снят.
+comment delete failed. please try again later.	Не удалось удалить комментарий. Попробуй позже.
+comment flagged as spam	Комментарий помечен как спам
+comment history	История комментариев
+comment rules	Правила комментариев
+comment unban	Разрешить комментарии
+comment upload failed. please try again later.	Не удалось отправить комментарий. Попробуй позже.
+common	Обычно
+community credits	Благодарности сообществу
+community shop	Магазин сообщества
+complete the	Пройди
+complete the path of	Заверши патч
+completed	Пройдено
+completed daily levels:	Пройдено уровней дня:
+completed demon levels:	Пройдено демонов:
+completed gauntlets:	Пройдено гаунтлетов:
+completed insane levels:	Пройдено уровней «Инсейн»:
+completed levels:	Пройдено уровней:
+completed map packs:	Пройдено маппаков:
+completed online levels:	Пройдено онлайн-уровней:
+completed:	Пройдено:
+completion:	Прохождение:
+config has no data.	Настройки пусты.
+configure value	Задать значение
+confirm allow	Подтвердить разрешение
+confirm ban	Подтвердить блокировку
+confirm block	Подтвердить блокировку
+confirm email	Повтори адрес почты
+confirm exit	Спрашивать при выходе
+confirm mute	Скрыть из очереди?
+confirm password	Повтори пароль
+confirm password:	Повтори пароль:
+confirm report	Подтвердить жалобу
+confirm unban	Подтвердить разблокировку
+confirm unmute	Вернуть в очередь?
+connect with ncs	NCS в соцсетях
+contact robtop support for more info	За подробностями обратись в поддержку RobTop
+content deleted	материал удалён
+content removed	Материал удалён
+control id names	Имена ID управления
+control slots	Слоты управления
+controlid	ID управления
+controlid:	ID управления:
+controller	Геймпад
+controller 1	Геймпад 1
+controller 2	Геймпад 2
+controls	Управление
+conversation	Чат
+conversation deleted	Чат удалён
+conversation locked	Чат заблокирован
+conversation muted	Уведомления чата отключены
+conversation pinned	Чат закреплён
+conversation unlocked	Чат разблокирован
+conversation unmuted	Уведомления чата включены
+conversation unpinned	Чат откреплён
+conversations deleted	Чаты удалены
+cool, now beat it with your eyes closed	Круто, а теперь пройди с закрытыми глазами
+copied to clipboard	Скопировано в буфер обмена
+copy	Копировать
+copy + color	Копировать с цветом
+copy channel id	ID исходного канала
+copy color	Копировать цвет
+copy color channel	Копировать цветовой канал
+copy color id	Копировать ID цвета
+copy object	Копировать объект
+copy opacity	Копировать прозрачность
+copy password	Пароль для копирования
+copy settings	Копировать настройки
+copy values	Копировать значения
+cosmos gauntlet	Гаунтлет «Мироздание»
+could not load news.	Не удалось загрузить новости.
+could not reach the server. try again later.	Не удалось связаться с сервером. Попробуй позже.
+could not read this backup.	Не удалось прочитать эту резервную копию.
+could not write the file.	Не удалось записать файл.
+counter label	Надпись счётчика
+counting to 1337	Считаем до 1337
+create all	Создать всё
+create blocks	Создать блоки
+create extras	Создать доп. объекты
+create gradient	Создать градиент
+create gradient failed.	Не удалось создать градиент.
+create loop	Создать цикл
+create mode	Режим создания
+create particle effect	Создать эффект частиц
+create start pos	Задать точку старта
+create startpos	Создать точку старта
+created	Аккаунт создан
+created:	Создан:
+creator controls applied	Управление автора применено
+creator controls updated	Управление автора обновлено
+creator:	от
+credits	Авторы
+crushed	В лепёшку
+crystal gauntlet	Гаунтлет «Кристалл»
+current sounds replaced with this pack.	Звуки из набора заменили прежние.
+cursed gauntlet	Гаунтлет «Проклятие»
+curve strength	Кривизна
+curve uses cubic interpolation to the next keyframe.	Кривая использует кубическую интерполяцию до следующего кадра.
+custom controller controls	Свои кнопки геймпада
+custom folder name	Своё название папки
+custom keyboard controls	Свои клавиши
+custom orb	Свой орб
+custom song selection	Выбор своего трека
+custom...	Введи токен...
+custom:	Свой токен:
+cyborg gauntlet	Гаунтлет «Киборг»
+daily	Уровень дня
+daily!	Уровень дня!
+danger	Опасность
+dash start	Начало рывка
+dash stop	Конец рывка
+data restored	Данные восстановлены
+dead z	Мёртвая зона
+dead zone	Мёртвая зона
+dead, you are	Мёртв ты
+deadz	Мёртвая зона
+death data cleared	Данные о смертях удалены
+death distribution	Распределение смертей
+death effect	Эффект гибели
+death gauntlet	Гаунтлет «Смерть»
+death history	История смертей
+death list	Список смертей
+death marker (any)	Метка смерти (любая)
+death marker (global)	Метка смерти (глобальная)
+death marker (local)	Метка смерти (локальная)
+death marker label (fire)	Подпись метки смерти (огонь)
+death marker label (global)	Подпись метки смерти (глобальная)
+death marker label (local)	Подпись метки смерти (локальная)
+death marker label (star)	Подпись метки смерти (звезда)
+death marker labels	Подписи меток смертей
+death markers cleared	Метки смерти удалены
+death stats	Смерти
+death tracker	Учёт смертей
+death tracker options	Настройки учёта смертей
+deaths	СМЕРТИ
+decrease boost slide	Меньше скольжения
+decrease grid size	Уменьшение шага сетки
+default mini icon	Стандартная мини-иконка
+defaults loaded	Настройки по умолчанию восстановлены
+degrees/s:	Градусов/с:
+degrees/second	°/с
+delete all	Удалить всё
+delete all comments	Удалить все комментарии
+delete all of	Удалить все такие
+delete backup	Удалить копию
+delete backups	Удалить копии
+delete checkpoint	Удалить чекпоинт
+delete comment	Удалить комментарий
+delete comments	Удалить комментарии
+delete content	Удалить материалы
+delete failed	Не удалось удалить
+delete filters	Фильтры удаления
+delete list	Удалить список
+delete many	Удаление нескольких объектов
+delete one	Удаление объекта
+delete posts	Удалить записи
+delete selected type	Удалить объекты выбранного типа
+delete sfx	Удалить звук
+delete sound pack	Удалить набор звуков
+delete start pos	Удалить точку старта
+delete startpos	Удалить точку старта
+delete template	Удалить шаблон
+deleted	Удалено
+deleted 1 comment	Удалён 1 комментарий
+deleted 1 item	Удалён 1 материал
+deleting comments...	Удаление комментариев...
+deleting message...	Удаление сообщения...
+deleting messages...	Удаляем сообщения...
+deleting posts...	Удаление записей...
+deleting requests...	Удаляем заявки...
+demon gauntlet	Гаунтлет «Демон»
+demon key	Ключ демона
+denied	Отказано
+describe this group chat	Опиши групповой чат
+describe this sound pack	Опиши этот набор звуков
+description	Описание
+description is too long.	Описание слишком длинное.
+description updated	Описание обновлено
+deselect	Снять выделение
+deselect all	Снятие выделения
+destroy block	Разрушение блока
+detail hsv	HSV деталей
+details	Подробности
+diamond shards	Осколки алмазов
+diamond shopkeeper	Торговец алмазами
+diamonds	Алмазы
+difficulty: hard	Сложность: хард
+difficulty: hard demon	Сложность: хард демон
+difficulty: harder	Сложность: хардер
+difficulty: medium demon	Сложность: медиум демон
+direct messages	Личные сообщения
+direct messages:	Личные сообщения:
+direction mode	Режим направления
+directory not found	Папка не найдена
+disable	Выключить
+disable account comments	Отключить комментарии в профиле
+disable all	Отключить всё
+disable anchor snap	Без привязки опорной точки
+disable anim	Без анимации
+disable animshine	Без блеска анимации
+disable auto checkpoints	Без авточекпоинтов
+disable auto creator control	Без автовызова панели автора
+disable auto creator controls	Без раскладки автора
+disable auto-save platformer	Без автосохранения в платформерах
+disable cbs	Отключить CBS
+disable checkpoints	Без чекпоинтов
+disable comments	Отключить комментарии
+disable delayed loop	Без паузы перед повтором
+disable editor shake	Без тряски в редакторе
+disable explosion shake	Без тряски при гибели
+disable gravity effect	Без эффекта смены гравитации
+disable gridsnap	Без привязки к сетке
+disable high detail	Без высокой детализации
+disable high detail alert	Не предупреждать о детализации
+disable high object alert	Не предупреждать о числе объектов
+disable level saving	Не сохранять уровни
+disable markers	Отключить метки
+disable messaging	Отключить общение
+disable objects alert	Не предупреждать о числе объектов
+disable orb scale	Не менять размер сфер
+disable p2 controls	Откл. управление игроком 2
+disable paste state groups	Вставка состояния без групп
+disable pinch	Без жестов двумя пальцами
+disable player hitbox	Скрыть хитбокс игрока
+disable player trail	Скрыть след игрока
+disable portal guide	Без меток порталов
+disable posts	Отключить записи
+disable practice music	Без музыки в тренировке
+disable shader anti-aliasing	Без сглаживания шейдеров
+disable shake	Без тряски
+disable song alert	Без оповещений о треках
+disable sound	Без звука
+disable thumbstick	Отключить стик
+disable trigger orb scale	Не менять размер сфер-триггеров
+disable wave trail	Скрыть след волны
+disable zoom label	Скрыть масштаб
+disabled by parental controls	Отключено родительским контролем
+disables anti-aliasing on shader effects.	Отключает сглаживание шейдерных эффектов.
+disables extra indicators on portals.	Убирает дополнительные метки на порталах.
+disables shake effects.	Отключает все эффекты тряски экрана.
+disables the scaling effect on all orbs.	Отключает эффект изменения размера у всех сфер.
+discord gauntlet	Гаунтлет «Discord»
+discord username...	Имя пользователя Discord...
+dismiss	Отклонить
+dismiss failed	Не удалось отклонить
+dismiss reports	Отклонить жалобы
+dismissed	Отклонено:
+dist = time between each keyframe is distance / keyframes.	По расстоянию — интервал зависит от расстояния между кадрами.
+distance:	Расстояние:
+distribute x	Распределить по X
+distribute y	Распределить по Y
+div by value x	Делить на X
+div by value x/y	Делить на X/Y
+div by value x/y divides the current scale by the values.	Делить на X/Y делит текущий масштаб на указанные значения.
+div by value y	Делить на Y
+do it again i wasn't looking	давай ещё раз, я не смотрел
+do not...	Не надо…
+do or do not. there is no try	Делай или не делай. Не надо пытаться
+does not do anything... well, nothing useful.	Ничего не делает… Во всяком случае, ничего полезного.
+don't enter	Без эффекта входа
+don't forget to thank the bus driver	Не забудь поблагодарить водителя автобуса
+don't quit your day job	С работы пока не увольняйся
+dont be sad	Не грусти
+dont boostx	Без разгона по X
+dont boosty	Без разгона по Y
+dont dash. open inside.	Не делай рывок. Открой изнутри.
+dont delete	Не удалять
+dont enter	Без эффекта входа
+dont override	Не заменять
+dont reset	Не сбрасывать
+dont slide	Без скольжения
+dont zoom	Не менять масштаб
+doom gauntlet	Гаунтлет «Гибель»
+down press	Нажать «Вниз»
+down release	Отпустить «Вниз»
+download canceled.	Загрузка отменена.
+download complete.	Загрузка завершена.
+download failed. please try again later.	Не удалось скачать. Попробуй ещё раз позже.
+download failed. please try later.	Не удалось скачать. Попробуй позже.
+download sfx	Скачать звуки
+download soundtrack	Скачать саундтрек
+download the soundtrack	Скачать саундтрек
+download used sfx	Скачать звуки уровня
+downloaded songs	Скачанные треки
+downloading...	Загрузка…
+dr. click	Доктор Клик
+dragon gauntlet	Гаунтлет «Дракон»
+draw trigger boxes	Хитбоксы касаний
+drawing pretty pictures	Рисуем красивые картинки
+draws the hitbox for touch triggered objects.	Показывает хитбоксы объектов, которые срабатывают при касании.
+drop object	Отпускание объекта
+drop object (snapped)	Отпускание с привязкой
+drop the beat	ДАВАЙ БИТ
+dual mode blocks player 2's clicks.	Двойной режим блокирует нажатия второго игрока.
+duality	Двойственность
+duality gauntlet	Гаунтлет «Двойственность»
+duplicate	Дублирование
+duration	Длительность
+duration is time before next keyframe.	Длительность — время до следующего ключевого кадра.
+duration lines	Линии времени
+duration specifies how long the scaling lasts.	Длительность задаёт время масштабирования.
+duration:	Длительность:
+dynamic level height	Автовысота уровня
+dynamic mode	Динамика
+dynamic rotation	Динамическое вращение
+ease rate	Степень плавности
+ease rate:	Сила сглаживания:
+easing duration	Время перехода
+easing rate	Степень плавности
+easy	Легко
+edit advfollow object	Настройка расширенного следования
+edit animation settings	Параметры анимации
+edit camera settings	Настройки камеры
+edit custom controls	Своё управление на уровне
+edit global controls	Общее управление
+edit global reverb	Общая реверберация
+edit keybind	Сменить клавиши
+edit object	Изменить объект
+edit pickup	Настройка подбора
+edit respawn time	Изменить время возрождения
+edit rotate action	Настройка вращения
+edit settings	Изменить настройки
+edit sfx trigger	Настройка триггера звука
+edit song trigger	Настройка триггера музыки
+edit velocity	Изменить скорость
+edited	Изменён
+editor	Редактор
+editor build stats	Статистика постройки
+editor guide	Руководство по редактору
+editor l1 and l2 places the object(s) on an editor layer.	Параметры L1 и L2 задают слои редактора для выбранных объектов.
+editor layer	Слой редактора
+editor pause	Пауза в редакторе
+editor settings	Настройки редактора
+editor sfx	Звуки редактора
+editor ui	Интерфейс редактора
+effect lines	Линии активации
+effect lines:	Линии эффектов:
+effectid	ID эффекта
+effectid:	ID эффекта:
+ehehehehehe...	Эхехехехе...
+eid	ID эффекта
+el pollo ardiente...	Огненная курица...
+email is already in use	Этот адрес почты уже занят
+emails do not match	Адреса почты не совпадают
+emission	Испускание частиц
+emission rate	Частиц в секунду
+empty	Пусто
+empty string.	Пустая строка.
+emptyonly	Только пустые
+enable	Включить
+enable 2.2 changes	Включить изменения 2.2
+enable auto backup	Включить автокопирование
+enable auto save	Включить автосохранение
+enable cbs	Включить CBS
+enable impulse fix	Исправить импульс
+enable link	Включить связь
+enable music	Включить музыку
+enable platformer saves	Сохранения в платформере
+enable player squeeze	Гибель при сдавливании
+enable quick checkpoints	Быстрые чекпоинты
+enables extra indicators on orbs.	Показывает дополнительные метки на сферах.
+end a	A в конце
+end b	B в конце
+end boost	Импульс в конце
+end g	G в конце
+end opacity	Прозрачность в конце
+end r	R в конце
+end radius	Радиус в конце
+end rgb var sync	Связать разброс RGB в конце
+end size	Размер в конце
+end size var	Разброс размера в конце
+end spin	Вращение в конце
+end time	Время окончания
+end trigger	Триггер завершения
+end_a	A в конце
+end_b	B в конце
+end_g	G в конце
+end_r	R в конце
+endrad	Радиус в конце
+endrgb var sync	Связать разброс RGB в конце
+endrot	Поворот в конце
+endsize	Размер в конце
+endspin	Вращение в конце
+enter a level id, then fetch.	Введи ID уровня и нажми «Загрузить».
+enter a level, user or id...	Уровень, игрок или ID…
+enter a list or id	Введи название списка или ID
+enter a name	Введи название
+enter a song id	ID песни
+enter a valid id	Введи корректный ID
+enter a valid level id.	Введи верный ID уровня.
+enter at least 2 characters	Введи хотя бы 2 символа
+enter channel id names	Имена ID каналов входа
+enter channel:	Введи канал:
+enter effect trigger	Триггер эффекта входа
+enter only	Только вход
+enter password	Введи пароль
+enter song id	ID песни
+even = time between each keyframe is duration / keyframes.	Равномерно — время между кадрами равно длительности, делённой на число кадров.
+event levels	События
+event link	Привязка к событию
+events are pretty random	События — штука непредсказуемая
+everyone sees this name	Это название увидят все
+exclusive	Эксклюзив
+exit	Выйти
+exit instant	Мгновенный выход
+exit level	Выйти из уровня
+exit only	Только выход
+exit static	Снять фиксацию камеры
+exponential in out	Эксп. переход
+exponential in/out	Эксп. переход
+export failed	Ошибка экспорта
+export failed.	Не удалось экспортировать уровень.
+export keybinds	Экспорт назначений клавиш
+export sfx folders	Экспорт папок звуков
+exported	Экспортировано
+extended collision	Расширенные столкновения
+extra	Ещё
+extra has more advanced options.	Кнопка «Ещё» открывает дополнительные настройки.
+extra id	Доп. ID
+extra id2	Доп. ID 2
+extra id2:	Доп. ID 2:
+extra id:	Доп. ID:
+extra ldm	Усиленный LDM
+extrasticky	Липкость+
+f in the chat	F в чат
+faces	Лица
+fade enter effect	Появление: прозрачность
+fade in	Появление
+fade in duration	Время нарастания
+fade in:	Нарастание:
+fade out	Исчезновение
+fade out duration	Время затухания
+fade out:	Затухание:
+fade time:	Время перехода:
+fade volume	Плавная смена громкости
+fadetime:	Время затухания:
+failed	Ошибка
+failed to apply sound pack.	Не удалось применить набор звуков.
+failed to export level.	Не удалось экспортировать уровень.
+failed to export levels.	Не удалось экспортировать уровни.
+failed to fetch levels	Не удалось загрузить уровни
+failed to fetch sfx info.	Не удалось получить сведения о звуке.
+failed to fetch song info.	Не удалось получить сведения о треке.
+failed to load history.	Не удалось загрузить историю.
+failed to load info	Не удалось загрузить данные
+failed to load members	Не удалось загрузить список участников
+failed to load messages.	Не удалось загрузить сообщения.
+failed to load reports.	Не удалось загрузить жалобы.
+failed to load the filter log.	Не удалось загрузить журнал фильтра.
+failed to load the queue.	Не удалось загрузить очередь.
+failed to overwrite.	Не удалось перезаписать набор.
+failed. please try again later.	Не удалось. Попробуй позже.
+fake spikes are fake	Фальшивые шипы ненастоящие
+fall high	Падение с большой высоты
+fall low	Падение с малой высоты
+fall med	Падение со средней высоты
+fall speed high	Высокая скорость падения
+fall speed low	Малая скорость падения
+fall speed med	Средняя скорость падения
+fall vhigh	Падение с огромной высоты
+false group	Группа при «нет»
+false group id	ID группы при «нет»
+false id	ID при «нет»
+fantasy gauntlet	Гаунтлет «Фантазия»
+far color	Цвет вдали
+far distance	Дальняя граница
+far opacity	Прозрачность вдали
+far scale	Масштаб вдали
+far value	Значение вдали
+far x	X вдали
+far y	Y вдали
+fast menu	Быстрое меню
+fast practice reset	Быстрый перезапуск в тренировке
+faster reset	Быстрый повтор
+favorite	В избранное
+favorite levels	Избранные уровни
+favorite lists	Избранные списки
+feather landing	Невесомое приземление
+featured	Рекомендованные
+featured levels	Лучшее
+featured lists	Рекомендованные списки
+feel the pain	Почувствуй боль
+fetch	Загрузить
+fetch failed.	Не удалось загрузить данные.
+fetched death data cleared.	Загруженные данные о смертях удалены.
+fetching the chest, tap it again in a moment.	Загружаем сундук. Нажми на него ещё раз через пару секунд.
+fetching...	Загрузка...
+filter by name or id	Фильтр по имени или ID
+filter group id	Фильтр по ID группы
+filter limit reached	Достигнут лимит фильтра
+find	Найти
+find level	Найти уровень
+find next	Найти следующее
+find previous	Найти предыдущее
+find template	Найти шаблон
+find users	Найти игроков
+fire gauntlet	Гаунтлет «Огонь»
+fix	Коррекция
+fix gravity bug	Исправить гравитацию
+fix negative scale	Исправить отрицательный масштаб
+fix radius collision	Исправить столкновения с кругами
+fix robot jump	Исправить прыжок робота
+fixing bugs, hold on.	Исправляем баги, погоди.
+flagged	НА ПРОВЕРКУ
+flip 2-player controls	Поменять стороны для двух игроков
+flip gravity	Сменить гравитацию
+flip pause button	Перенести паузу
+flips the location of the pause button.	Переносит кнопку паузы на другую сторону экрана.
+fluked	Вот это флук
+folder name	Название папки
+follow	Следить
+follow ease:	Плавность слежения:
+follow gid	ID слежения
+follow gid:	ID ведомой гр.:
+follow group	Группа слежения
+follow group id	ID группы слежения
+follow object	Следовать за объектом
+follow player	Следовать за игроком
+follow player x	За игроком по X
+follow player x mode	Слежение за игроком по X
+follow player y	За игроком по Y
+follow player y mode	Слежение за игроком по Y
+follow player y trigger	За игроком по Y
+follow rotation	Повторять поворот
+follow scale	Повторять масштаб
+follow trigger	Слежение
+follow x	Слежение по X
+follow y	Слежение по Y
+follow:	Следование:
+following	Подписки
+footer	Подвал
+force gauntlet	Гаунтлет «Сила»
+force smooth fix	Всегда сглаживать рывки
+forest gauntlet	Гаунтлет «Лес»
+forget about this one.	Об этом лучше забудь.
+forgot password	Не помнишь пароль?
+forgot username	Не помнишь имя?
+fps	FPS
+free	Подарки
+free copy	Копирование без пароля
+free event is free	Бесплатное событие — бесплатно
+free mode	Свободный режим
+free move	Свободно
+frequency:	Частота:
+friction p	Трение при движении
+friction r	Трение при вращении
+friction s	Трение при смене размера
+friction:	Трение:
+frictionp	Трение при движении
+frictionr	Трение при вращении
+frictions	Трение при смене размера
+friend accepts	Принятые заявки в друзья
+friend rates	Оценки уровней друзей
+friend removed	Игрок удалён из друзей
+friend request sent	Заявка в друзья отправлена
+friend requests:	Заявки в друзья:
+friend uploads	Новые уровни друзей
+from opacity	Нач. непрозрачность
+from:	От кого:
+full reset	Полный сброс
+full rotations	Полные обороты
+full runs	С начала уровня
+full screen	На весь экран
+future gauntlet	Гаунтлет «Будущее»
+galaxy gauntlet	Гаунтлет «Галактика»
+game over	Игра окончена
+game play	Геймплей
+game settings	Настройки игры
+game type	Тип игры
+game type:	Тип игры:
+gameplay	Игра
+gameplay offset	Сдвиг геймплея
+gameplay settings	Настройки геймплея
+gathering pixels...	Собираем пиксели...
+gauntlet	Гаунтлет
+gauntlet acid	Гаунтлет «Кислота»
+gauntlet bonus	Гаунтлет «Бонус»
+gauntlet castle	Гаунтлет «Замок»
+gauntlet chance	Гаунтлет «Шанс»
+gauntlet chaos	Гаунтлет «Хаос»
+gauntlet christmas	Гаунтлет «Рождество»
+gauntlet cinema	Гаунтлет «Кино»
+gauntlet complete!	Гаунтлет пройден!
+gauntlet completed!	Гаунтлет пройден!
+gauntlet cosmos	Гаунтлет «Мироздание»
+gauntlet crystal	Гаунтлет «Кристалл»
+gauntlet cursed	Гаунтлет «Проклятие»
+gauntlet cyborg	Гаунтлет «Киборг»
+gauntlet death	Гаунтлет «Смерть»
+gauntlet demon	Гаунтлет «Демон»
+gauntlet discord	Гаунтлет «Discord»
+gauntlet doom	Гаунтлет «Гибель»
+gauntlet dragon	Гаунтлет «Дракон»
+gauntlet duality	Гаунтлет «Двойственность»
+gauntlet fantasy	Гаунтлет «Фантазия»
+gauntlet fire	Гаунтлет «Огонь»
+gauntlet force	Гаунтлет «Сила»
+gauntlet forest	Гаунтлет «Лес»
+gauntlet future	Гаунтлет «Будущее»
+gauntlet galaxy	Гаунтлет «Галактика»
+gauntlet gem	Гаунтлет «Самоцвет»
+gauntlet ghost	Гаунтлет «Призрак»
+gauntlet grave	Гаунтлет «Могила»
+gauntlet halloween	Гаунтлет «Хэллоуин»
+gauntlet haunted	Гаунтлет «Привидения»
+gauntlet ice	Гаунтлет «Лёд»
+gauntlet inferno	Гаунтлет «Пекло»
+gauntlet info	О гаунтлете
+gauntlet lava	Гаунтлет «Лава»
+gauntlet love	Гаунтлет «Любовь»
+gauntlet magic	Гаунтлет «Магия»
+gauntlet monster	Гаунтлет «Монстр»
+gauntlet mystery	Гаунтлет «Тайна»
+gauntlet ncs	Гаунтлет «NCS I»
+gauntlet ncs 1	Гаунтлет «NCS I»
+gauntlet ncs 2	Гаунтлет «NCS II»
+gauntlet ncs i	Гаунтлет «NCS I»
+gauntlet ncs ii	Гаунтлет «NCS II»
+gauntlet ncs2	Гаунтлет «NCS II»
+gauntlet paradox	Гаунтлет «Парадокс»
+gauntlet poison	Гаунтлет «Яд»
+gauntlet portal	Гаунтлет «Портал»
+gauntlet potion	Гаунтлет «Зелье»
+gauntlet power	Гаунтлет «Мощь»
+gauntlet random	Гаунтлет «Случайность»
+gauntlet rewards	Награды гаунтлета
+gauntlet rune	Гаунтлет «Руна»
+gauntlet select	Выбор гаунтлета
+gauntlet shadow	Гаунтлет «Тень»
+gauntlet snake	Гаунтлет «Змея»
+gauntlet space	Гаунтлет «Космос»
+gauntlet spider	Гаунтлет «Паук»
+gauntlet spike	Гаунтлет «Шипы»
+gauntlet split	Гаунтлет «Раскол»
+gauntlet spooky	Гаунтлет «Жуть»
+gauntlet strange	Гаунтлет «Странности»
+gauntlet surprise	Гаунтлет «Сюрприз»
+gauntlet temple	Гаунтлет «Храм»
+gauntlet time	Гаунтлет «Время»
+gauntlet toxic	Гаунтлет «Токсины»
+gauntlet treasure	Гаунтлет «Сокровища»
+gauntlet universe	Гаунтлет «Вселенная»
+gauntlet utopia	Гаунтлет «Утопия»
+gauntlet water	Гаунтлет «Вода»
+gauntlet witch	Гаунтлет «Ведьма»
+gauntlet world	Гаунтлет «Мир»
+gauntlets	Гаунтлеты
+gd help featured	RobTop оценил и рекомендовал эти уровни. По оформлению значка сложности видно, насколько ему понравился уровень. Категории по возрастанию оценки: рекомендованные, эпические, легендарные и мифические.
+gd help levels	Звёзды дают за уровни, которые оценил RobTop. Если оценки ещё нет, игроки выбирают сложность голосованием на странице уровня. Так же определяют сложность демонов. Имена зарегистрированных игроков выделены золотым, остальных — зелёным. Названия официальных песен выделены синим, пользовательских — розовым.
+gd help top lists	RobTop оценил эти списки и назначил за каждый награду. Размер награды зависит от списка. Для списков доступна только категория «Рекомендованные». Очки автора за них не начисляют.
+gd keybind files (*.gdkb)	Файлы клавиш GD (*.gdkb)
+gd level files (*.gdlvl)	Файлы уровней GD (*.gdlvl)
+gd sfx folder files (*.gdsfx)	Файлы папок звуков GD (*.gdsfx)
+gem gauntlet	Гаунтлет «Самоцвет»
+geometry dash'nt	Geometry Не Dash
+get it	Скачать
+get ready for big fail	Готовься к грандиозному провалу
+ghost gauntlet	Гаунтлет «Призрак»
+give up	Сдавайся
+global controls applied	Общие настройки управления применены
+global death markers	Глобальные метки смертей
+global markers	Глобальные метки
+go again	Давай ещё
+go home	Иди домой
+go to	Перейти
+go to base layer	На основной слой
+go to folder	Перейти в папку
+go to free layer	На свободный слой
+go to session	Перейти к сессии
+gradient id names	Имена ID градиентов
+gradients:	Градиенты:
+grave gauntlet	Гаунтлет «Могила»
+gravity orb	Орб гравитации
+gravity trigger	Триггер гравитации
+gravity x	Гравитация X
+gravity y	Гравитация Y
+gravity:	Гравитация:
+grayscale	Оттенки серого
+grayscale amount	Обесцвечивание
+green orb	Зелёный орб
+grid on top	Сетка поверх
+grid size +1	Шаг сетки +1
+grid size -1	Шаг сетки -1
+grid size: +1	Размер сетки: +1
+grid size: -1	Размер сетки: -1
+grid size: cycle down	Сетка: предыдущий размер
+grid size: cycle up	Сетка: следующий размер
+grid size: toggle	Сетка: вкл./выкл. свой размер
+gridsize: off	Сетка: выкл.
+grip slope	Сцепление со склоном
+gripslope	Сцепл. на склоне
+group chat created	Групповой чат создан
+group chat removed	Групповой чат удалён
+group chats	Групповые чаты
+group desc	Описание группы
+group down	Предыдущая группа
+group id 1:	ID группы 1:
+group id 2:	ID группы 2:
+group id filter	Фильтр по ID группы
+group id names	Имена ID групп
+group id:	ID группы:
+group invite	Приглашение в группу
+group invites:	Приглашения в группы:
+group objects	Сгруппировать объекты
+group sticky	Склеить объекты
+group up	Следующая группа
+groupid	ID группы
+groupid filter	Фильтр по ID группы
+groupid needs to contain a group parent.	ID группы должен содержать родительский объект группы.
+groupid needs to contain a group parent. duration is time before next keyframe. x360 lets you do full rotations before next keyframe. ccw/cw to force rotation in a direction. spawngid lets you spawn a group at the keyframe. prox will spawn the group when close to the keyframe. curve uses cubic interpolation to the next keyframe. close loop returns to the first keyframe after the last. preview art lets you preview the group id instead of an icon. ref only will only be used as an inbetween frame. even = time between each keyframe is duration / keyframes. dist = time between each keyframe is distance / keyframes	ID группы должен содержать родительский объект группы. Длительность — время до следующего ключевого кадра. x360 позволяет выполнить полные обороты до следующего кадра. Против/по часовой — принудительное направление вращения. ID запуска запускает группу в ключевом кадре. Близость запускает группу при приближении к кадру. Кривая использует кубическую интерполяцию до следующего кадра. Замкнуть цикл возвращает к первому кадру после последнего. Предпросмотр показывает объекты группы вместо значка. Только опорный используется лишь как промежуточный кадр. Равномерно — время между кадрами равно длительности, делённой на число кадров. По расстоянию — интервал зависит от расстояния между кадрами.
+groupid needs to contain a group parent. duration is time before next keyframe. x360 lets you do full rotations before next keyframe. ccw/cw to force rotation in a direction. spawngid lets you spawn a group at the keyframe. prox will spawn the group when close to the keyframe. curve uses cubic interpolation to the next keyframe. close loop returns to the first keyframe after the last. preview art lets you preview the group id instead of an icon. ref only will only be used as an inbetween frame. even = time between each keyframe is duration / keyframes. dist = time between each keyframe is distance / keyframes.	ID группы должен содержать родительский объект группы. Длительность — время до следующего ключевого кадра. x360 позволяет выполнить полные обороты до следующего кадра. Против/по часовой — принудительное направление вращения. ID запуска запускает группу в ключевом кадре. Близость запускает группу при приближении к кадру. Кривая использует кубическую интерполяцию до следующего кадра. Замкнуть цикл возвращает к первому кадру после последнего. Предпросмотр показывает объекты группы вместо значка. Только опорный используется лишь как промежуточный кадр. Равномерно — время между кадрами равно длительности, делённой на число кадров. По расстоянию — интервал зависит от расстояния между кадрами.
+groupid offset	Сдвиг ID групп
+guideline creator	Создание направляющих
+guidelines	Направляющие
+guidelines cleared	Направляющие удалены
+guidelines saved	Направляющие сохранены
+halloween	Хэллоуин
+halloween gauntlet	Гаунтлет «Хэллоуин»
+hands	Руки
+hang in there	Держись
+harassment	Травля
+harassment / hate	Травля / Разжигание ненависти
+hard	Хард
+hard demon	Хард демон
+hard edges	Чёткие края
+hard landing	Жёсткое приземление
+harddemon	Хард демон
+harder	Хардер
+harder demon	Хардер демон
+harder than fnf	Сложнее, чем FNF
+haunted gauntlet	Гаунтлет «Привидения»
+he protec	он защищат
+hehe...	Хе-хе...
+help	Справка
+here be dragons...	Здесь водятся драконы...
+hey, over here...	Эй, я здесь...
+hide attempts	Скрыть попытки
+hide background	Скрыть фон
+hide center cross	Скрыть крестик в центре
+hide invisible objects	Скрыть невидимые объекты
+hide labels	Скрыть подписи
+hide mod buttons	Скрыть кнопки модератора
+hide p1	Скрыть игрока 1
+hide p2	Скрыть игрока 2
+hide particle icons	Скрыть значки частиц
+hide path	Скрыть траекторию
+hide playtest text	Скрыть надпись о тестировании
+hide practice buttons	Скрыть кнопки чекпоинтов
+hide trajectory	Скрыть траекторию
+hide ui	Скрыть интерфейс
+hides account posts and blocks posting them.	Скрывает записи в профиле и запрещает их публиковать.
+hides all death markers.	Скрывает все метки смерти.
+hides background in editor.	Скрывает фон в редакторе.
+hides grid during playtesting.	Скрывает сетку во время тестирования.
+hides level comments and blocks posting them.	Скрывает комментарии к уровням и запрещает их оставлять.
+hides the attempt counter when playing levels.	Скрывает счётчик попыток во время игры.
+hides the count and rate labels.	Скрывает подписи с числом и процентом смертей.
+hides the player path from playtesting.	Скрывает траекторию игрока, оставшуюся после тестирования.
+hides the trail in wave mode.	Скрывает след в режиме волны.
+hides the zoom label when zooming.	При изменении масштаба его значение не показывается.
+hiding rocket launcher	Прячем ракетницу
+hiding secret vault	Прячем тайное хранилище
+hiding secrets	Прячем секреты
+high	Высокое
+high objects	Много объектов
+hint: unlike group id, control id can be remapped.	Подсказка: в отличие от ID группы, ID управления можно переназначать.
+history	История
+hitbox on death	Хитбоксы при гибели
+hitbox trail	След хитбокса
+hitbox trail highlight	Выделить след хитбокса
+hitbox trail on death	След хитбокса при гибели
+hmmmmmmmmmmm	Хммммммммммм
+hold down to keep jumping	Зажми кнопку, чтобы прыгать без остановки
+hold mode toggles on and off for holding and releasing instead of clicking.	Режим удержания переключает при удержании и отпускании, а не при отдельных нажатиях.
+hold on, reading the manual	Секунду, читаю инструкцию
+hold swipe	Удержание свайпа
+hold time	Время удержания
+hold to swipe	Свайп удержанием
+hold:	Удержание:
+homing ball	Самонавод. шар
+homing missile	Самонавод. ракета
+hope the big guy doesn't wake up...	Надеюсь, здоровяк не проснётся...
+how to play	Как играть
+how to use	Инструкция
+hsv mode	Режим HSV
+hue: mixed	Оттенок: разный
+huhu yo	ху-ху, йо
+hype	Поддержка
+hype points	Очки поддержки
+hyped	Хайп
+hyped levels	Поддержанные уровни
+hyped!	Уровень поддержан!
+i accept	Принимаю
+i am batman	Я Бэтмен
+i am not not impressed	Не могу сказать, что не впечатлён
+i am porfesional progarmer	Я прафисеональный праграммист
+i am speechless...	У меня нет слов...
+i blame 240fps	Виноваты 240 FPS
+i can't believe you've done this	Не верю, что ты это сделал
+i can't find anything	Ничего не могу найти
+i can't let you in.	Я не могу тебя впустить.
+i cant hear the music.	Я музыку не слышу.
+i don't know how this works...	Я не знаю, как это работает...
+i don't think it's coming	Что-то я сомневаюсь, что мы дождёмся
+i don't understand why you keep clicking...	Не пойму, чего ты всё кликаешь...
+i guess you don't like rules...	Видно, правила тебе не по душе...
+i have been expecting you.	Я ждал тебя.
+i have the highground	Я стою выше тебя
+i like that part	Люблю этот момент
+i like ya cut g	Классная стрижка, братан
+i never had a customer before.	Ты мой первый покупатель.
+i wonder what's next	Интересно, что дальше
+i'm gonna need you to stop doing that.	Я попрошу тебя больше так не делать.
+i'm in the middle of a job. come back later.	Я сейчас занят. Зайди попозже.
+i'm something of a programmer myself.	Я и сам в некотором роде программист.
+ice block	Ледяной блок
+ice gauntlet	Гаунтлет «Лёд»
+icon updated	Иконка обновлена
+icon:	Иконка:
+id: na	ID: нет
+if anyone asks i didn't let you in.	Если кто спросит, я тебя не пускал.
+if at first you don't succeed, try, try again...	Не вышло с первого раза? Пробуй ещё и ещё...
+if you only want to stop certain triggers within a group, use control id.	Чтобы остановить отдельные триггеры в группе, используйте ID управления.
+ignore	Игнорировать
+ignore collision	Игнорировать столкновения
+ignore corners	Не учитывать углы
+ignore damage:	Без урона:
+ignore disabled	Игнор. отключённые
+ignore duration	Не учитывать длительность
+ignore gparent	Игнор. родителя гр.
+ignore linked	Игнор. связанные
+ignore time offset	Не учитывать сдвиг времени
+ignore time warp	Игнорировать искажение времени
+ignore timewarp	Игнорировать искажение времени
+ignore volume test	Не учитывать проверку громкости
+ignored	Игнорируемые
+ignored requests	Игнорируемые заявки
+ignoring request...	Игнорируем заявку...
+ignoring requests...	Переносим заявки в игнор...
+impersonation	Выдача себя за другого
+import failed	Не удалось импортировать
+import keybinds	Импорт назначений клавиш
+import levels	Импорт уровней
+import sfx	Импорт звуков
+import sfx folders	Импорт папок звуков
+impressive...	Впечатляет...
+in the oven	Пока в духовке
+inappropriate	Неприемлемое содержание
+inappropriate content	Недопустимый контент
+increase draw capacity	Увеличить буфер отрисовки
+increase grid size	Увеличение шага сетки
+increase local levels per page	Больше уровней на странице
+increase max undo	Увеличить лимит отмен
+increase maximum levels	Больше сохранённых уровней
+increase scale	Расширить пределы масштаба
+increase undo/redo	Больше шагов отмены и повтора
+inf	Бесконечно
+inf.	Бесконечно
+inferno gauntlet	Гаунтлет «Пекло»
+init	Инициализация
+insert coin	Вставь монету
+insert comment	Введи комментарий
+insert list name	Введи название списка
+insert text	Вставить текст
+instant camera	Мгновенный сдвиг камеры
+instant collision	Мгновенное столкновение
+instant count trigger	Мгновенный счётчик
+instant offset	Мгновенный сдвиг
+intensity:	Интенсивность:
+interpolate	Интерполировать
+interval (min):	Интервал (мин):
+interval:	Интервал:
+invalid characters	Недопустимые символы
+invalid config	Неверная конфигурация
+invalid or corrupt share string.	Неверный или повреждённый код обмена.
+invert	Инвертировать
+invert color	Инвертировать цвет
+invite cancelled	Приглашение отменено
+invited	Приглашён
+invited users join when they accept.	Приглашённые игроки войдут в чат, когда примут приглашение.
+invites	Приглашения
+it also functions as a spawn trigger.	Также работает как триггер запуска.
+it cannot be done.	Это невозможно.
+it is only game...	Это всего лишь игра...
+it's a secret...	Это секрет...
+it's about time...	Давно пора...
+it's all in the timing	Главное — поймать момент
+it's best if you stop doing that.	Лучше тебе так больше не делать.
+it's cooking	Уже готовится
+it's you again. i can smell it.	Опять ты. По запаху узнаю.
+item edit trigger	Триггер изменения предмета
+item id names	Имена ID предметов
+itemid1	ID предмета 1
+itemid2	ID предмета 2
+joined	Регистрация:
+joined group chat	Ты вошёл в групповой чат
+jump cube, jump	Прыгай, кубик, прыгай
+jump p1	Прыжок (И1)
+jump p2	Прыжок (И2)
+jump press	Нажать «Прыжок»
+jump push	Нажатие «Прыжок»
+jump release	Отпустить «Прыжок»
+just now	Только что
+just, stop.	Ну всё, хватит.
+keep between attempts	Сохранять между попытками
+keep between sessions	Сохранять между сеансами
+kerning:	Кернинг:
+key bindings	Назначение клавиш
+keybind settings	Настройка клавиш
+keybinds	Управление
+keyframe animation	Анимация по ключевым кадрам
+keyframe count	Число ключевых кадров
+keyframe trigger	Триггер ключевого кадра
+keys	Ключи
+kick member	Исключить участника
+kinda sloppy but ok u win	так себе, но ладно, победа твоя
+last action:	Последнее действие:
+last update	Последнее обновление
+latest	К последним
+lava gauntlet	Гаунтлет «Лава»
+layer locking	Блокировка слоёв
+leaderboard	Рейтинг
+leaderboard moderator	Модератор таблиц лидеров
+leaderboards	Рейтинг
+leave	Выйти
+leave conversation	Выйти из чата
+leave failed	Не удалось выйти
+leave group chat	Выйти из группового чата
+left align	По левому краю
+left conversation	Ты вышел из чата
+left group chat	Ты вышел из группового чата
+left press	Нажать «Влево»
+left push	Нажатие «Влево»
+left release	Отпустить «Влево»
+legacy	Классика
+legacy hsv	Старый HSV
+legacy move menu	Старое меню перемещения
+legacy options	Совместимость
+legacy pause progress	Старые шкалы на паузе
+length	Длительность
+length: long	Длительность: долгий
+length: medium	Длительность: медиум
+length: plat.	Тип: платформер
+length: platformer	Тип: платформер
+length: short	Длительность: короткий
+length: tiny	Длительность: очень короткий
+length: xl	Уровень: очень длинный
+less than 1 minute ago	Меньше минуты назад
+let me check the manual.	Дай-ка я в инструкцию загляну.
+let me cook	Дай мне поколдовать
+letter spacing	Межбуквенный интервал
+level already uploaded	Уровень уже загружен
+level audio	Аудио уровня
+level comments	Комментарии к уровню
+level complete	Уровень пройден
+level complete!	Уровень пройден!
+level completed!	Уровень пройден!
+level delete failed, please try again later.	Не удалось удалить уровень. Попробуй позже.
+level deleted	Уровень удалён
+level download failed, please try again later.	Не удалось скачать уровень. Попробуй позже.
+level exported.	Уровень экспортирован.
+level has been updated to the latest version.	Уровень обновлён до последней версии.
+level id:	ID уровня:
+level info	Об уровне
+level is up to date.	У тебя последняя версия уровня.
+level length	Длительность
+level lists	Списки уровней
+level options	Настройки уровня
+level order	Порядок уровней
+level saved.	Уровень сохранён.
+level update failed, please try again later.	Не удалось обновить уровень. Попробуй позже.
+levelid:	ID уровня:
+levels on this list have been rated and featured by robtop. the extra visual around the difficulty face indicates how much he likes a specific level. in order of increasing quality: featured, epic, legendary, and mythic.	RobTop оценил и рекомендовал эти уровни. По оформлению значка сложности видно, насколько ему понравился уровень. Категории по возрастанию оценки: рекомендованные, эпические, легендарные и мифические.
+liaf uoy	ларгиорп ыт
+light bg	Светлый фон
+lighter	Светлее
+like	Нравится
+liked	Понравившиеся
+liked/disliked levels:	Лайков и дизлайков на уровнях:
+limit reached	Лимит достигнут
+limited labels	Меньше подписей
+line color	Цвет линии
+line:	Линия:
+lineopacity	Непрозрачность линии
+linestrength:	Сила линии:
+linethickness:	Толщина линии:
+link controls	Связь объектов
+link mode	Режим связывания
+link mode:	Режим связи:
+list delete failed, please try again later.	Не удалось удалить список. Попробуй позже.
+list deleted	Список удалён
+list has no data.	В списке нет данных.
+list not found	Список не найден
+list not found.	Список не найден.
+list rewards	Награды за список
+listen here you little...	Слушай сюда, мелкий...
+listen to the music to help time your jumps	Слушай музыку, чтобы вовремя прыгать
+lists	Списки
+live practice markers	Все метки в тренировке
+live trace in	Трассировка: вход
+live trace in:	Начало следа в реальном времени:
+live trace out	Трассировка: выход
+load	Загрузить
+load comments	Комментарии
+load earlier	Загрузить ранние
+load newer	Загрузить новые
+load pos 0	Загрузить позицию 0
+load pos 1	Загрузить позицию 1
+load pos 2	Загрузить позицию 2
+load pos 3	Загрузить позицию 3
+load pos 4	Загрузить позицию 4
+load pos 5	Загрузить позицию 5
+load pos 6	Загрузить позицию 6
+load pos 7	Загрузить позицию 7
+load pos 8	Загрузить позицию 8
+load pos 9	Загрузить позицию 9
+load position	Загрузка позиции
+load prep	Загрузить заготовку
+load save	Продолжить
+load sound pack	Загрузить набор звуков
+loading awesome soundtracks...	Загружаем отличную музыку...
+loading done. just waiting.	Всё загрузилось. Просто ждём.
+loading news...	Загружаем новости...
+loading rage cannon	Заряжаем пушку ярости
+loading shape jumper	Загружаем Shape Jumper
+loading the loading screen	Загружаем экран загрузки
+loading the progressbar	Загружаем полосу загрузки
+loading will be finished... soon	Загрузка закончится... скоро
+loading...	Загрузка...
+loads comments automatically.	Загружает комментарии автоматически.
+local death data cleared.	Локальные данные о смертях удалены.
+local death markers	Локальные метки смертей
+local markers	Локальные метки
+local markers:	Локальные метки:
+local scores reset.	Локальные результаты сброшены.
+lock conversation	Заблокировать чат
+lock current layer	Заблокировать текущий слой
+lock cursor in game	Удерживать курсор в окне игры
+lock cursor in-game	Закрепить курсор в игре
+lock layer	Заблокировать слой
+lock obj rotation	Зафиксировать угол объекта
+lock to p1	Привязать к игроку 1
+lock to p2	Привязать к игроку 2
+lock x	Закрепить X
+lock y	Закрепить Y
+locked. moderator view.	Чат заблокирован. Просмотр модератором.
+locking username...	Запрещаем смену имени...
+locks and hides cursor during gameplay.	Во время игры курсор скрыт и не двигается.
+login required	Требуется вход
+login success	Вход выполнен
+lol is lol backwards	лол наоборот тоже лол
+long	Долгий
+longer	Дольше
+looking for pixels	Ищем пиксели
+loop animation	Зациклить анимацию
+lost gauntlet	Затерянный гаунтлет
+lost gauntlets	Затерянные гаунтлеты
+love gauntlet	Гаунтлет «Любовь»
+low	Низкое
+low detail	Низкая детализация
+low detail mode	Меньше деталей
+made by robtroll	Сделано RobTroll
+magic gauntlet	Гаунтлет «Магия»
+main color	Основной цвет
+main menu	Главное меню
+maintime	Осн. время
+make a group of objects follow a target object. target group id is the group of objects that follow the object using follow group id. make sure that this group only contains one object or has a group id parent.	Группа объектов следует за целевым объектом. ID целевой группы — группа объектов, следующая за объектом с ID группы слежения. Убедитесь, что в этой группе только один объект или имеется родитель группы.
+makes a group of objects follow an object. you can also follow the player using p1 and p2 or the center of the screen using c. check the other pages for more settings. you can also use presets under pre. this is an advanced trigger. view the editor guide for more details.	Группа объектов следует за объектом. Также можно следовать за игроком с помощью P1 и P2 или за центром экрана с помощью C. Другие настройки находятся на соседних страницах. Готовые варианты — в разделе Pre. Это расширенный триггер. Подробности — в руководстве редактора.
+makes transitions between menu pages faster.	Ускоряет переходы между страницами меню.
+malformed	Неверный формат
+mana orbs	Сферы маны
+manage	Управление
+manual level order	Порядок уровней вручную
+map pack	Маппак
+map pack complete!	Маппак пройден!
+map pack completed!	Маппак пройден!
+map packs	Маппаки
+map packs completed	Пройдено маппаков
+mark all as read	Отметить всё как прочитанное
+marked as read	Отмечено как прочитанное
+marker labels:	Подписи меток:
+master emblem	Эмблема мастера
+match rot	Повторить поворот
+match: all	Совпадение: все
+match: any	Совпадение: любое
+material:	Материал:
+max coins	Лимит монет
+max custom objects	Лимит своих объектов
+max duration	Макс. длительность
+max limit	Достигнут лимит
+max objects	Лимит объектов
+max particles	Лимит частиц
+max per level (0 = unlimited):	Лимит на уровень (0 — без ограничений):
+max speed:	Макс. скорость:
+maxcolxoff:	Макс. сдвиг столбца по X:
+maxcolyoff:	Макс. сдвиг столбца по Y:
+maxforce:	Макс. сила:
+maximum limit exceeded	Превышен лимит
+maxrange:	Макс. дальн.:
+maxslicexoff:	Макс. сдвиг полосы по X:
+maxspeed:	Макс. скорость:
+mechanic shop	Лавка Механика
+medium	Медиум
+medium demon	Медиум демон
+mediumdemon	Медиум демон
+member	Участник
+member added	Участник добавлен
+member limit reached	Достигнут лимит участников
+member removed	Участник исключён
+members	Участники
+merge	Объединить
+merge sound pack	Объединить звуки
+message	сообщение
+message ban	Запрет сообщений
+message ban applied.	Сообщения запрещены.
+message ban removed.	Запрет на сообщения снят.
+message deleted	Сообщение удалено
+message is too long.	Сообщение слишком длинное.
+message removed	Сообщение удалено
+message request	Запрос на переписку
+message request pending.	Запрос на переписку ждёт ответа.
+message request sent	Запрос на переписку отправлен
+message unban	Разрешить сообщения
+messages between you and this user are blocked.	Переписка с этим игроком заблокирована.
+messages cleared	Переписка очищена
+messages off	Сообщения отключены
+messages removed	Сообщения удалены
+messaging rules	Правила общения
+min interval	Мин. интервал
+minforce:	Мин. сила:
+minimum 8 characters	Минимум 8 символов
+minint	Мин. интервал
+mininterval:	Мин. интервал:
+mirror mode	Зеркальный режим
+mixed	Разные
+mod back	Мод. зад.
+mod comment	Комментарий модератора
+mod front	Мод. перед.
+mod room	Комната модераторов
+modback	Мод. зад.
+mode (any)	Режим (любой)
+mode last	Режим: последний
+mode loop	Режим: цикл
+mode stop	Режим: стоп
+mode:	Режим:
+mode: create	Режим: создание
+mode: delete	Режим: удаление
+mode: edit	Режим: правка
+mode: view	Режим: просмотр
+moderation queue	Очередь на проверку
+moderator	Модератор
+moderator view	Режим модератора
+moderator view.	Просмотр модератором.
+modfront	Мод. перед.
+modifier	Модификатор
+modifier:	Модификатор:
+monitor	Монитор
+monster gauntlet	Гаунтлет «Монстр»
+month	Месяц
+more	Ещё
+more comments	Больше комментариев
+more options	Ещё настройки
+more results	Ещё результаты
+more video options	Доп. настройки экрана
+more:	Ещё:
+most relaxing game ever made	Самая расслабляющая игра всех времён
+motion blur	Размытие в движении
+move (any)	Сдвиг (любой)
+move amount	Величина сдвига
+move big (5)	Большой сдвиг (5)
+move custom	Сдвиг на свой шаг
+move down	Сдвинуть вниз
+move down 1/2	Вниз на 1/2
+move down 1/4	Вниз на 1/4
+move down big	На большой шаг вниз
+move down custom	Вниз на свой шаг
+move down selected	Вниз на выбранный шаг
+move down small	Чуть вниз
+move down tiny	На микрошаг вниз
+move enter effect	Появление: сдвиг
+move increment	Шаг сдвига
+move left	Сдвинуть влево
+move left 1/2	Влево на 1/2
+move left 1/4	Влево на 1/4
+move left big	На большой шаг влево
+move left custom	Влево на свой шаг
+move left p1	Влево (И1)
+move left p2	Влево (И2)
+move left selected	Влево на выбранный шаг
+move left small	Чуть влево
+move left tiny	На микрошаг влево
+move normal (1)	Обычный сдвиг (1)
+move right	Сдвинуть вправо
+move right 1/2	Вправо на 1/2
+move right 1/4	Вправо на 1/4
+move right big	На большой шаг вправо
+move right custom	Вправо на свой шаг
+move right p1	Вправо (И1)
+move right p2	Вправо (И2)
+move right selected	Вправо на выбранный шаг
+move right small	Чуть вправо
+move right tiny	На микрошаг вправо
+move small (1/2, 1/4, 1/8)	Малый сдвиг (1/2, 1/4, 1/8)
+move step	Шаг сдвига
+move steps	Число шагов
+move time	Время движения
+move time:	Время движения:
+move tiny (2, 0.5, 0.1)	Микросдвиг (2, 0.5, 0.1)
+move to bottom	В конец
+move to folder	Переместить в папку
+move to top	В начало
+move trigger	Движение
+move up	Сдвинуть вверх
+move up 1/2	Вверх на 1/2
+move up 1/4	Вверх на 1/4
+move up big	На большой шаг вверх
+move up custom	Вверх на свой шаг
+move up selected	Вверх на выбранный шаг
+move up small	Чуть вверх
+move up tiny	На микрошаг вверх
+move view down	Камера вниз
+move view up	Камера вверх
+move:	Движение:
+moveangle	Угол движ.
+multi edit	Групповая правка
+multi edit mode	Групповая правка
+multi trigger	Мультизапуск
+multi-trigger	Мультизапуск
+music changelog	Изменения в музыке
+music credits	Авторы музыки
+music library	Фонотека
+music library is the latest version.	Установлена последняя версия музыкальной библиотеки.
+music line	Линия воспроизведения
+music offset	Сдвиг музыки
+music pitch	Высота тона
+music unlocker	Ключ к музыке
+music volume	Громкость музыки
+music volume down	Музыка тише
+music volume up	Музыка громче
+muted	Заглушённые
+muted from the queue.	Аккаунт скрыт из очереди.
+mutes the marker pop-in sound.	Отключает звук появления меток.
+muting...	Скрываем из очереди...
+my online levels	Мои уровни в сети
+my socials	Мои соцсети
+mystery gauntlet	Гаунтлет «Тайна»
+name change	смена имени
+name lock	Запрет смены имени
+name needs a letter	В имени нужна хотя бы одна буква
+name or id...	Название или ID...
+name unlock	Разрешить смену имени
+name:	Имя:
+names hidden (editor options)	Имена скрыты в настройках редактора
+ncs 1 gauntlet	Гаунтлет «NCS I»
+ncs 2 gauntlet	Гаунтлет «NCS II»
+ncs gauntlet	Гаунтлет «NCS I»
+ncs gauntlet 1	Гаунтлет «NCS I»
+ncs gauntlet 2	Гаунтлет «NCS II»
+ncs gauntlet i	Гаунтлет «NCS I»
+ncs gauntlet ii	Гаунтлет «NCS II»
+ncs i gauntlet	Гаунтлет «NCS I»
+ncs ii gauntlet	Гаунтлет «NCS II»
+ncs2 gauntlet	Гаунтлет «NCS II»
+near color	Цвет вблизи
+near opacity	Прозрачность вблизи
+near scale	Масштаб вблизи
+near value	Значение вблизи
+near x	X вблизи
+near y	Y вблизи
+nearaccel:	Уск. вблизи:
+neardist:	Ближ. дистанция:
+nearfriction:	Трение вблизи:
+need. more. power.	Нужно. Больше. Силы.
+network error	Ошибка сети
+never	Никогда
+never before have i seen such skill	Такого мастерства я ещё не видел
+new best	Мой рекорд
+new best!	Новый рекорд!
+new best'nt	Новый не рекорд
+new completed filter	Новый фильтр пройденных
+new custom item	Новый свой объект
+new direct message	Новое личное сообщение
+new event! .... soon	Скоро новое событие!
+new game	Новая игра
+new group chat	Новый групповой чат
+new group x	Новая группа по X
+new group y	Новая группа по Y
+new quests in: 00:00:00	Новые задания через: 00:00:00
+newgrounds info	О Newgrounds
+news	Новости
+next build tab	Следующая вкладка создания
+next event in random hours from now	До следующего события сколько-то часов
+next move step	Следующий шаг сдвига
+next one is a banger	Следующий уровень — просто огонь
+nice crash	Красиво разбился
+nice song	Классный трек
+nice try	Хорошая попытка
+no active sound actions to save.	Нет действий с назначенными звуками для сохранения.
+no attempts recorded.	Нет записанных попыток.
+no attempts yet.	Попыток пока нет.
+no audio	Без звука
+no audio scale	Звук не меняет размер
+no auto-checkpoints for start pos	Без авточекпоинтов со стартовой позиции
+no backups	Нет копий
+no backups yet	Копий пока нет
+no best time	Рекорда времени нет
+no case	Нет дела
+no changelog available.	Список изменений недоступен.
+no changes have been made.	Ничего не изменилось.
+no clip	Без столкновений
+no comments	Комментариев нет
+no controls found	Настройки управления не найдены
+no custom folders to export	Нет своих папок для экспорта
+no custom folders to share	Нет своих папок для общего доступа
+no data yet	Данных пока нет
+no death sfx	Без звука смерти
+no deaths in this view.	В этой выборке нет смертей.
+no description	Нет описания
+no favorite levels	Нет избранных уровней
+no favorite saves in backup	Не копировать избранное в облако
+no friends yet. use the search to find users.	Друзей пока нет. Найди игроков через поиск.
+no level	Нет уровня
+no levels were imported.	Не удалось импортировать ни одного уровня.
+no lists found	Списки не найдены
+no lists found.	Списки не найдены.
+no match.	Совпадений нет.
+no matches	Нет совпадений
+no matches for search.	Ничего не найдено.
+no matching backups	Подходящих копий нет
+no message	Без сообщения
+no messages selected.	Сообщения не выбраны.
+no messages yet	Сообщений пока нет
+no mirror	Без отражения
+no moderator actions yet	Модераторы пока не принимали мер
+no moderator actions yet.	Модераторы пока не принимали мер.
+no multi activate	Без повторной активации
+no name	Без названия
+no names yet. add one below.	Имён пока нет. Добавь имя ниже.
+no notifications yet	Уведомлений пока нет
+no one seems to be home.	Похоже, никого нет дома.
+no online levels	Нет опубликованных уровней
+no online lists	Нет опубликованных списков
+no open reports or flagged accounts.	Нет открытых жалоб и аккаунтов на проверке.
+no open reports.	Нет открытых жалоб.
+no pending invites	Нет приглашений без ответа
+no player particles	Без частиц игрока
+no rated levels	Нет оценённых уровней
+no reported content.	На материалы нет жалоб.
+no reports	нет жалоб
+no requests selected.	Заявки не выбраны.
+no restore data found.	Данные для восстановления не найдены.
+no saved levels	Нет сохранённых уровней
+no saved lists	Нет сохранённых списков
+no scale	Без изменения масштаба
+no sessions yet.	Сессий пока нет.
+no sfx ids to download.	Нет ID звуков для скачивания.
+no sfx loaded	Звук не загружен
+no song	Нет музыки
+no song limit	Без лимита песен
+no song loaded	Трек не загружен
+no sound data.	Нет данных о звуках.
+no sounds bound. tap + add sound below.	Звуки не назначены. Нажми «+ Добавить звук» внизу.
+no sounds in this pack.	В этом наборе нет звуков.
+no startpos	Без точки старта
+no time penalty	Без штрафа за время
+no title	Без названия
+no users found	Игроки не найдены
+no users selected	Никто не выбран
+nonstickx	Не липнет X
+nonsticky	Не липнет Y
+noparticle	Без частиц
+normal jump	Обычный прыжок
+normal landing	Обычное приземление
+normal mode	Обычный режим
+normal music in editor	Музыка уровня в редакторе
+noscope	Без прицела
+not 1 attempt but ok	Не с 1-й попытки, ну да ладно
+not 100%	Не 100%
+not enough orbs!	Не хватает сфер маны!
+not even close	Даже не близко
+not impressive i beat that in like 2 seconds	Подумаешь, я это за 2 секунды прошёл
+not like this	Только не так
+not logged in	Вход не выполнен
+not muted	не скрыт
+not now	Не сейчас
+not ok	Не пойдёт
+not reviewed yet	ещё не проверено
+not sure if i should be worried about this.	Вот и не знаю, стоит ли волноваться.
+not whitelisted	не в белом списке
+not yet	Ещё рано
+noted	Пометка добавлена
+notes	заметки
+nothing copied	Ничего не скопировано
+nothing flagged.	Нет аккаунтов на проверке.
+nothing found	Ничего не найдено
+nothing happened.	Ничего не произошло.
+nothing here...	Здесь пусто...
+nothing ignored	Список игнорируемых пуст
+nothing needed	Меры не нужны
+nothing new since the last review.	С последней проверки ничего нового.
+nothing on this page.	На этой странице пусто.
+nothing reported of this type.	На материалы этого типа жалоб нет.
+nothing to see here...	Смотреть тут не на что...
+notifications	Уведомления
+now go away, rubrub might be watching.	А теперь уходи, вдруг RubRub смотрит.
+object color 1	Первый цвет объекта
+object control	Управление объектом
+object count	Число объектов
+object info	Об объекте
+object info:	Сведения об объекте:
+object options	Настройки объекта
+of	из
+of players	игроков
+offline mode	Автономный режим
+offset anim	Сдвиг анимации
+offset x:	Сдвиг по X:
+offset y:	Сдвиг по Y:
+offvar x:	Разброс по X:
+offvarx	Разброс по X
+offvary	Разброс по Y
+often	Часто
+oh no... not again.	О нет... Только не снова.
+ok boomling	ок, бумлинг
+old messages	Старые сообщения
+old sent messages	Старые исходящие
+omg poggers	Ого, вот это да
+online level lists	Списки уровней
+online levels	Онлайн-уровни
+online lists	Списки уровней
+only curated levels	Только проверенные уровни
+only if active	Только если активен
+only move	Только движение
+only move makes the objects move as if they were scaled.	Только движение перемещает объекты так, как если бы они масштабировались.
+only one button required to crash	Чтобы разбиться, хватит одной кнопки
+only the owner can add	Добавлять может только владелец
+oopsie	Упс
+opacity variance	Разброс прозрачности
+open command menu	Открыть меню команд
+open editor sfx	Открыть редактор звуков
+open folder	Открыть папку
+open keybindings	Настроить клавиши
+open library	Открыть библиотеку
+open link	Открыть ссылку
+open pause menu	Открытие меню паузы
+open settings	Открытие настроек
+open youtube	Открыть YouTube
+options:	Настройки:
+orb activated	Активация орба
+orb guide	Метки сфер
+orb touched	Касание орба
+orbs	Сферы
+order:	Порядок:
+original comment	Исходный комментарий
+originalid:	Исходный ID:
+other	Прочее
+override count	Заменить значение
+override velocity	Задать скорость
+overrides	Заменяет:
+overwrite	Перезаписать
+owner	Владелец
+owner changed	Владелец сменился
+p sets a single object as group parent.	P назначает один объект родителем группы.
+p-col 1	Цвет игрока 1
+p-col 2	Цвет игрока 2
+p1	И1
+p1 hitbox	Хитбокс игрока 1
+p1 only	Только игрок 1
+p2	И2
+p2 group id:	ID группы игрока 2:
+p2 hitbox	Хитбокс игрока 2
+p2 only	Только игрок 2
+pack name	Название набора
+pack name...	Название набора...
+pad	Батут
+pad activated	Активация батута
+pad touch	Касание батута
+pad type	Тип батута
+paradox	Парадокс
+paradox gauntlet	Гаунтлет «Парадокс»
+parent	Родителям
+parent id	ID родителя
+parental control	Родительский контроль
+parental controls	Родительский контроль
+parse error.	Ошибка разбора данных.
+particle count	Число частиц
+particle group	Группа частиц
+particle icons	Значки частиц
+particles:	Частицы:
+password contains invalid characters	В пароле есть недопустимые символы
+password is invalid	Недопустимый пароль
+password:	Пароль:
+passwords do not match	Пароли не совпадают
+paste + color	Вставить с цветом
+paste color	Вставить цвет
+paste global	Вставить общие
+paste object	Вставить объект
+paste state	Вставить состояние
+paste state only	Только состояние
+paste template	Вставить шаблон
+paths	Патчи
+paths of power	Патчи силы
+pause button	Кнопка паузы
+pause playtest	Приостановить тест
+pause/resume works on: pulse, col, alpha, move, rotate, scale, spawn, follow, followpy, advfollow	Пауза/продолжение работают для: Импульс, Цвет, Альфа, Движение, Вращение, Масштаб, Запуск, Слежение, Слежение Y и Расширенное слежение.
+penalty applied	Применены санкции
+pending	В ожидании
+percentage	Проценты
+percentage decimals	Доли процента
+performance log	Журнал производительности
+permanent	Навсегда
+persistent item setup	Настройки сохраняемого предмета
+personal	Личные
+phrase list	Список фраз
+pickup count	Число предметов
+pickup item	Подобрать предмет
+pickup object	Захват объекта
+pickup value	Значение предмета
+pitch shift	Смещение тона
+pitch steps	Шаг в полутонах
+pixel	Пиксель
+place	Поставить
+place (any)	Установка (любая)
+place animated	Установка анимированного объекта
+place checkpoint	Поставить чекпоинт
+place decoration	Установка декора
+place hazard	Установка ловушки
+place interactive	Установка интерактивного объекта
+place monster	Установка монстра
+place orb	Установка сферы
+place pad	Установка батута
+place particle	Установка частиц
+place portal	Установка портала
+place slope	Установка склона
+place solid	Установка блока
+place speed portal	Установка портала скорости
+place spin hazard	Установка вращающейся ловушки
+place spinning	Установка вращающегося объекта
+place text	Размещение текста
+place trigger	Установка триггера
+plat	Платформер
+plat.	Платф.
+platformer checkpoints	Чекпоинты платформера
+play	Играть
+play, crash, rage, quit, repeat	Играй, разбейся, разозлись, выйди, повтори
+playback mode	Режим воспроизведения
+playback offset	Смещение начала
+playback speed	Скорость воспроизведения
+player	Игрок
+player 1	Игрок 1
+player 2	Игрок 2
+player color 1	Первый цвет игрока
+player color 2	Второй цвет игрока
+player pos	Позиция игрока
+player reversed	Разворот игрока
+player used tap. it's not very effective.	Игрок применил «Тап». Не очень-то эффективно.
+player x	X игрока
+player y	Y игрока
+players destroyed:	Уничтожено игроков:
+plays music during playtesting.	Включает музыку во время тестирования.
+playtest music	Музыка при тесте
+playtest no grid	Тест без сетки
+playtest no ui	Скрыть интерфейс при тесте
+playtest smooth fix	Плавность при тесте
+playtest start	Начало теста
+playtest stop	Конец теста
+playtime:	Время в игре:
+please enter a message.	Введи сообщение.
+please enter a name.	Введи название.
+please enter a subject.	Укажи тему.
+please select a recipient.	Выбери получателя.
+please select at least one reason.	Выбери хотя бы одну причину.
+please try again later.	Попробуй позже.
+please wait	Подожди немного
+please wait, cooking.	Подожди, ещё готовлю.
+please wait, uploading level...	Подожди, уровень загружается...
+please wait, uploading list...	Подожди, идёт публикация списка...
+ples omg why no	Ну пж боже ну за что
+poggie woggie	погги-вогги
+points:	Очки:
+poison gauntlet	Гаунтлет «Яд»
+portal gauntlet	Гаунтлет «Портал»
+portal: ball	Портал: шар
+portal: dual on	Портал: включить дуал
+portal: flip	Портал: отразить
+portal: gravity flip	Портал: смена гравитации
+portal: gravity invert	Портал: обратная гравитация
+portal: gravity normal	Портал: обычная гравитация
+portal: mini scale	Портал: мини
+portal: normal	Портал: куб
+portal: normal scale	Портал: обычный размер
+portal: robot	Портал: робот
+portal: ship	Портал: корабль
+portal: spider	Портал: паук
+portal: swing	Портал: свинг
+portal: teleport	Портал: телепорт
+portal: ufo	Портал: НЛО
+portal: unflip	Портал: снять отражение
+portal: wave	Портал: волна
+position group	Группа позиции
+position x mod:	Множитель по X:
+position y mod:	Множитель по Y:
+post update	Опубликовать запись
+potion gauntlet	Гаунтлет «Зелье»
+power gauntlet	Гаунтлет «Мощь»
+practice	Тренировка
+practice attempts	Попытки в тренировке
+practice complete	Практика пройдена
+practice complete!	Тренировка пройдена!
+practice hitboxes	Хитбоксы в тренировке
+practice mode	Режим тренировки
+practice music sync	Музыка уровня на тренировке
+practice: stay inside me	Тренировка: Stay Inside Me
+pre	Шабл.
+pre.	Шабл.
+predator	Сексуальные домогательства к детям
+prespawnid	ID до сохранения
+prespawnid:	ID до появления:
+press again to set	Нажми ещё раз для подтверждения
+press alt + f4 for secret way	Нажми Alt + F4, чтобы открыть секретный путь
+press keys...	Нажми клавиши...
+prev build tab	Предыдущая вкладка создания
+preview anims	Просмотр анимаций
+preview anims:	Просмотр анимаций:
+preview art	Предпросмотр
+preview art lets you preview the group id instead of an icon.	Предпросмотр показывает объекты группы вместо значка.
+preview disable	Без предпросмотра
+preview lock	Закрепить предпросмотр
+preview locked.	Предпросмотр заблокирован.
+preview makes touch toggled triggers preview in editor.	«Предпросмотр» показывает в редакторе, как сработают триггеры при касании.
+preview mode:	Предпросмотр:
+preview music	Прослушать музыку
+preview opacity	Просмотр прозрачности
+preview particles:	Просмотр частиц:
+preview sfx	Прослушать звуки
+preview shaders:	Просмотр шейдеров:
+preview song	Прослушать песню
+preview unlock	Открепить предпросмотр
+preview unlocked.	Предпросмотр разблокирован.
+preview:	Предпросмотр:
+priority:	Приоритет:
+pro tip: don't crash	Совет профи: не разбивайся
+pro tip: jump	Совет профи: прыгай
+programmer is sleeping, please wait	Программист спит, подождите
+programming amazing ai	Программируем гениальный ИИ
+progress (%)	ПРОГРЕСС (%)
+progress bar	Шкала прогресса
+progression	Прогресс
+prove that you are worthy.	Докажи, что ты достоин.
+prox	Близость
+prox will spawn the group when close to the keyframe.	Близость запускает группу при приближении к кадру.
+prune	Очистить
+prune backups	Очистка копий
+prune now	Очистить сейчас
+public	Общие
+public alerts	Общие оповещения
+pulse color	Цвет импульса
+pulse hsv	HSV импульса
+pulse target	Цель импульса
+pulse trigger	Пульс
+pulse type	Тип импульса
+pump. it. up.	Дай. Ещё. Громче.
+quests	Задания
+queue mute	Скрыть из очереди
+queue muted	Исключён из очереди
+queue unmute	Вернуть в очередь
+quick checkpoints	Быстрые чекпоинты
+quick-checkpoints	Частые чекпоинты
+quit game	Выйти из игры
+random gauntlet	Гаунтлет «Случайность»
+random rotation	Случайный поворот
+random trigger	Триггер случайности
+randomize start	Случайный старт
+ranked	Рейтинг
+ranked match	Рейтинговый матч
+rate	Оценить
+rate %	РИСК, %
+rate difficulty	Оценить сложность
+rate stars	Поставить звёзды
+rated levels:	Оценено уровней:
+rating	Рейтинг
+rating advisor	Советник по рейтингу
+rating guide	Шкала сложности
+ratio	Заминусили
+re-target advfollow trigger	Смена цели слежения
+reached %	ДОШЛИ, %
+reason (optional)	Причина (необязательно)
+reason:	Причина:
+recent	Новые
+record	Записать
+recording	Идёт запись
+recovered autosave	Автосохранение восстановлено
+redirect dash	Перенаправить рывок
+redirect dir	Сменить направл.
+redirect force	Перенаправить силу
+reduce quality (read info)	Снизить качество (см. описание)
+ref channel:	Опорный канал:
+ref only	Только опорный
+ref only will only be used as an inbetween frame.	Только опорный используется лишь как промежуточный кадр.
+reference only	Только ориентир
+refresh	Обновить
+refresh login	Войти заново
+register account	Регистрация
+regroup	Перегруппировать
+relative pos	Относит. позиция
+relative position	Относительная позиция
+relative rotation	Относит. поворот
+relative rotation rotates the x- and y-axis too.	Относительный поворот также поворачивает оси X и Y.
+relative scale	Относит. масштаб
+relative scale bases scaling on the reference object.	Относительный масштаб рассчитывает масштаб относительно опорного объекта.
+remap group ids	Переназначить ID групп
+remove controls	Удалить настройки управления
+remove failed	Не удалось удалить
+remove favorites	Убрать из избранного
+remove from favorites	Убрать из избранного
+remove group chat	Удалить групповой чат
+remove server level	Удалить уровень с сервера
+remove server list	Удалить список с сервера
+removed	удалено
+removing all bans...	Снимаем все запреты...
+removing comment ban...	Снимаем запрет на комментарии...
+removing controls...	Удаляем настройки управления...
+removing friend request...	Удаляем заявку в друзья...
+removing friend...	Удаляем из друзей...
+removing message ban...	Снимаем запрет на сообщения...
+removing upload ban...	Снимаем запрет на публикации...
+rename	Переименовать
+rename failed	Не удалось переименовать
+rename folder	Переименовать папку
+rename group chat	Переименовать групповой чат
+rename sound	Переименовать звук
+replace	Заменить
+replace sfx folders	Заменить папки со звуками
+reply to accept	Ответь, чтобы принять
+report	Пожаловаться
+report level	Пожаловаться на уровень
+report received	Жалоба получена
+reported	Жалобы
+reporter	автор жалобы
+reports	Жалобы
+reports dismissed	Жалобы отклонены
+request	Запрос
+request accepted	Запрос принят
+request cancelled	Запрос отменён
+request moons	Запросить луны
+request needed	Нужен запрос
+request pending	Запрос ждёт ответа
+request removed	Заявка удалена
+request stars	Запросить звёзды
+requests ignored	Заявки в игноре
+requests removed	Заявки удалены
+reset all triggers	Сбросить все триггеры
+reset count	Сбросить счётчик
+reset full	Полный сброс
+reset keybinds	Сбросить назначения клавиш
+reset remap	Сбросить замену ID
+reset scores	Сбросить результаты
+reset sequence	Сбросить последовательность
+reset step	Сброс шага
+reset to default	Вернуть исходное значение
+reset unused	Сбросить неиспользуемые
+reset unused colors	Сбросить неиспользуемые цвета
+resources	Ресурсы
+respawn	Возрождение
+respawn time	Время возрождения
+respawnid	ID возрождения
+respawnid:	ID возрождения:
+restart level	Начать уровень заново
+restarts in 0.5s instead of 1.0s upon death.	После гибели новая попытка начинается через 0,5 с вместо 1 с.
+restarts level upon death automatically.	После гибели новая попытка начинается автоматически.
+restore	Восстановить
+restore defaults	Вернуть исходные настройки
+restoring privacy settings...	Восстанавливаем настройки приватности...
+restricted	С ограничениями
+result false	Если нет
+result true	Если да
+resume editor	Вернуться в редактор
+resume group	Возобновить группу
+resume sound	Возобновить звук
+reverb	Реверберация
+reverse	Разворот
+reverse gameplay	Движение назад
+reverse gravity	Перевернуть гравитацию
+reverse on exit	Разворот при выходе
+reverse order	Обратный порядок
+reverse sync	Синхронизация при развороте
+reversed	В обратном порядке
+review	Проверить
+reviewed	Проверено
+rewards	Награды
+right align	По правому краю
+right press	Нажать «Вправо»
+right push	Нажатие «Вправо»
+right release	Отпустить «Вправо»
+robala topala approves	Robala Topala одобряет
+robert game	Игра Роберта
+robot boost start	Начало тяги робота
+robtop is love, robtop is life	RobTop — это любовь, RobTop — это жизнь
+robtop said funny messages, not cringe	RobTop просил смешные фразы, а не кринж
+ropert topert disapproves	Ropert Topert не одобряет
+rot offset:	Сдвиг угла:
+rot target id:	ID цели вращения:
+rotate amount	Угол поворота
+rotate ccw 45	Поворот против часовой на 45
+rotate cw 45	Поворот по часовой на 45
+rotate deadz:	Мёртв. зона поворота:
+rotate dir	Напр. вращения
+rotate direction	Направление вращения
+rotate easing:	Плавность поворота:
+rotate enter effect	Появление: поворот
+rotate force	Повернуть силу
+rotate gameplay	Поворот игрового поля
+rotate snap	Привязка к углу
+rotate trigger	Вращение
+rotate x	Вращ. X
+rotate y	Вращ. Y
+rotate:	Вращение:
+rotates objects using target group id within an area around center group id. the area can be specified by the arrow buttons and length (for size). you can specify how much the objects in the area rotate depending on how close they are to the center. check the other pages for more settings.	Вращает объекты с ID целевой группы в зоне вокруг объекта с ID центральной группы. Зону можно указать кнопками-стрелками и параметром Длина (размер). Можно настроить угол вращения объектов в зависимости от расстояния до центра. Другие настройки находятся на соседних страницах.
+rotation mod:	Множитель поворота:
+rotation offset:	Сдвиг поворота:
+rotation per second	Градусов в секунду
+rotation:	Поворот:
+rotsec	Град/с
+rtx off	RTX ВЫКЛ.
+rubrub approves	RubRub одобряет
+rubrub told me not to let anyone in.	RubRub велел никого не впускать.
+rubrub was here	Здесь был RubRub
+rune gauntlet	Гаунтлет «Руна»
+safe mode	Безопасный режим
+saturation +/-	Насыщенность ±
+saturation:	Насыщенность:
+saturation: mixed	Насыщенность: разная
+save & exit	Сохранить и выйти
+save & play	Сохранить и играть
+save active as new pack	Сохранить звуки как новый набор
+save and exit	Сохранить и выйти
+save and play	Сохранить и играть
+save gauntlets	Сохранять гаунтлеты
+save offset	Сохранить смещение
+save pos 0	Сохранить позицию 0
+save pos 1	Сохранить позицию 1
+save pos 2	Сохранить позицию 2
+save pos 3	Сохранить позицию 3
+save pos 4	Сохранить позицию 4
+save pos 5	Сохранить позицию 5
+save pos 6	Сохранить позицию 6
+save pos 7	Сохранить позицию 7
+save pos 8	Сохранить позицию 8
+save pos 9	Сохранить позицию 9
+save position	Сохранение позиции
+save size is within limits.	Размер сохранения в пределах нормы.
+save untranslated labels to missing-ru.txt locally.	Сохранять непереведённые надписи в файле missing-ru.txt на устройстве.
+saved	Сохранённые
+saved levels	Сохранённые уровни
+scale by	Множитель масштаба
+scale enter effect	Появление: масштаб
+scale stick	Привязка масштаба
+scale time	Время масштабирования
+scale x mod:	Масштаб по X:
+scale y mod:	Масштаб по Y:
+scale:	Масштаб:
+scales a specific target group id.	Масштабирует объекты с заданным ID целевой группы.
+scales a specific target group id. center group id specifies a target object to use as the center. if none is set, all objects use their own center. duration specifies how long the scaling lasts. div by value x/y divides the current scale by the values. only move makes the objects move as if they were scaled. relative rotation rotates the x- and y-axis too. relative scale bases scaling on the reference object	Масштабирует объекты с заданным ID целевой группы. ID центральной группы задаёт объект — центр масштабирования. Если он не задан, каждый объект использует свой центр. Длительность задаёт время масштабирования. Делить на X/Y делит текущий масштаб на указанные значения. Только движение перемещает объекты так, как если бы они масштабировались. Относительный поворот также поворачивает оси X и Y. Относительный масштаб рассчитывает масштаб относительно опорного объекта.
+scales a specific target group id. center group id specifies a target object to use as the center. if none is set, all objects use their own center. duration specifies how long the scaling lasts. div by value x/y divides the current scale by the values. only move makes the objects move as if they were scaled. relative rotation rotates the x- and y-axis too. relative scale bases scaling on the reference object.	Масштабирует объекты с заданным ID целевой группы. ID центральной группы задаёт объект — центр масштабирования. Если он не задан, каждый объект использует свой центр. Длительность задаёт время масштабирования. Делить на X/Y делит текущий масштаб на указанные значения. Только движение перемещает объекты так, как если бы они масштабировались. Относительный поворот также поворачивает оси X и Y. Относительный масштаб рассчитывает масштаб относительно опорного объекта.
+scalestick	Липк. при масшт.
+scalex:	Масштаб X:
+scaley:	Масштаб Y:
+scam / phishing	Мошенничество / Фишинг
+screen offx:	Сдвиг экрана по X:
+screen offy:	Сдвиг экрана по Y:
+screenoff:	Сдвиг экрана:
+scroll	Прокрутка
+scroll down	Прокрутить вниз
+scroll sensitivity	Скорость прокрутки
+scroll up	Прокрутить вверх
+scroll wheel speed in menus and the editor	Задаёт скорость прокрутки колёсиком мыши в меню и редакторе.
+scroll wheel speed in menus and the editor.	Скорость прокрутки колёсиком мыши в меню и редакторе.
+search	Поиск
+search backups...	Поиск копий...
+search conversation	Поиск по чату
+search failed	Ошибка поиска
+search folders	Поиск папок
+search info	Как искать
+search lists	Поиск списков
+search music...	Поиск музыки...
+search name or title	Поиск по имени или названию
+search saved	Поиск в сохранённых
+search sfx...	Поиск звуков...
+search songs...	Поиск песен...
+search sound packs	Поиск наборов звуков
+search tags...	Поиск тегов...
+search term	Поисковый запрос
+search users	Поиск игроков
+search...	Поиск...
+search:	Поиск:
+secondary group	Вторая группа
+secondary only	Только доп. цвет
+seconds only	Только секунды
+secret chest	Тайный сундук
+secret shop	Тайный магазин
+segmenth:	Высота сегмента:
+select a target	Выбери цель
+select all on layer	Выделить всё на слое
+select background	Выбери фон
+select backup directory	Выбери папку для резервных копий
+select build object	Выбор объекта для установки
+select color	Выбрать цвет
+select color:	Выбери цвет:
+select custom color:	Выбери свой цвет:
+select custom song	Выбрать свой трек
+select export folder	Выбери папку для экспорта
+select filter	Фильтр выделения
+select filter:	Фильтр выделения:
+select folder	Выбрать папку
+select gauntlet	Выбери гаунтлет
+select ground	Выбери землю
+select middleground	Выбери средний план
+select mode	Выбери режим
+select object	Выделение объекта
+select one or more reasons:	Выбери одну или несколько причин:
+select previous	Вернуть выделение
+select rect	Выделение рамкой
+select song	Выбрать трек
+select song:	Выбрать трек:
+select sorting	Выбрать сортировку
+select speed	Выбери скорость
+select startpos	Выбрать точку старта
+select type	Выбери тип
+select user	Выбери игрока
+select users	Выбери игроков
+select users...	Выбери игроков...
+selection filter	Фильтр выделения
+send	Отправить
+send failed	Не удалось отправить
+send friend request to	Отправить заявку в друзья игроку
+send the song title to mymemory only when pressed.	Отправлять название песни в MyMemory только при нажатии.
+send unknown help text to mymemory. up to 500 bytes per request. off by default.	Отправлять в MyMemory подсказки без перевода. До 500 байт за запрос. По умолчанию выключено.
+sending rating...	Отправка оценки...
+sending...	Отправка...
+sent request	Заявка отправлена
+sent requests	Отправленные заявки
+sent you a friend request	Хочет добавить тебя в друзья
+sent:	Отправлено:
+sequence order	Порядок шагов
+session best	Рекорд сессии
+sessions	СЕССИИ
+set count	Задать значение счётчика
+set folder	Выбрать папку
+set folder name	Назвать папку
+settings	Настройки
+setup alpha effect	Настройка прозрачности
+setup animation	Настройка анимации
+setup area anim	Анимация в зоне
+setup area animation	Анимация в зоне
+setup area fade	Затухание в зоне
+setup area move	Движение в зоне
+setup area rotate	Вращение в зоне
+setup area scale	Масштабирование в зоне
+setup area stop	Остановка в зоне
+setup area tint	Тонировка в зоне
+setup area transform	Преобразование в зоне
+setup brightness contrast	Яркость и контраст
+setup camera rotation	Настройка поворота камеры
+setup chroma glitch	Настройка цветового сбоя
+setup chromatic	Хроматическая аберрация
+setup dash ring	Настройка сферы рывка
+setup end	Настройка финиша
+setup follow player command	Настройка слежения за игроком
+setup follow player y trigger	Следование за игроком по Y
+setup gameplay offset	Смещение геймплея
+setup gradient effect	Настройка градиента
+setup hsv	Настройка HSV
+setup hue shift	Сдвиг оттенка
+setup invert color	Инверсия цветов
+setup keyframe	Настройка ключевого кадра
+setup keyframe anim	Анимация по ключевым кадрам
+setup keyframe animation	Анимация по ключевым кадрам
+setup mg	Настройка среднего плана
+setup motion blur	Размытие в движении
+setup move	Движение
+setup opacity effect	Настройка непрозрачности
+setup options trigger	Триггер настроек
+setup pinch	Настройка сжатия
+setup pulse effect	Настройка импульса
+setup radial blur	Радиальное размытие
+setup shake	Настройка тряски
+setup shock line	Линейная волна
+setup shockline	Настройка ударной линии
+setup shockwave	Настройка ударной волны
+setup stop trigger	Остановка триггера
+setup teleport	Настройка телепорта
+setup time event	Событие по таймеру
+setup time event trigger	Событие по таймеру
+setup timewarp effect	Настройка скорости времени
+setup too large to share	Слишком много данных для общего доступа
+setup zoom	Настройка масштаба
+setup zoom blur	Радиальное размытие
+sfx changelog	Изменения в библиотеке звуков
+sfx credits	Авторы звуков
+sfx deleted	Звук удалён
+sfx folders exported	Папки со звуками экспортированы
+sfx folders no longer saved with this level	Папки со звуками больше не сохраняются вместе с уровнем
+sfx is not allowed for use.	Этот звук нельзя использовать.
+sfx library is the latest version.	Установлена последняя версия библиотеки звуков.
+sfx title	Название звука
+sfx volume	Громкость эффектов
+sfx volume down	Эффекты тише
+sfx volume up	Эффекты громче
+sfx:	Звуки:
+sfxgroup:	Группа звуков:
+shader duration	Время действия
+shadow gauntlet	Гаунтлет «Тень»
+share list	Поделиться списком
+share with level	Включить в уровень
+shared folders removed, level share off	Общие папки удалены, общий доступ отключён
+she's in love with the concept...	Она влюблена в саму идею...
+ship boost end	Конец тяги корабля
+ship fire	Пламя корабля
+ship part was cool	На корабле было круто
+shock line	Линейная волна
+shockline	Ударная линия
+shop	Магазин
+short	Короткий
+show clicks	Метки нажатий
+show comment history to:	Кто видит историю комментариев:
+show cursor in-game	Курсор в игре
+show editor layer	Слой редактора
+show fps	Счётчик FPS
+show grid:	Сетка:
+show ground:	Земля:
+show help	Показать справку
+show hitbox trail	Показать след хитбокса
+show hitboxes	Показать хитбоксы
+show hitboxes on death	Хитбоксы при смерти
+show hitboxes:	Хитбоксы:
+show info label	Показать сведения
+show keyframe lines	Линии ключевых кадров
+show leaderboard percentage	Процент в рейтинге
+show more comments	Больше комментариев
+show music line	Линия воспроизведения
+show object info	Сведения об объекте
+show p1	Показать игрока 1
+show p2	Показать игрока 2
+show preview	Предпросмотр
+show progress bar	Шкала прогресса
+show restart button	Кнопка перезапуска
+show scale	Показать масштаб
+show scale xy	Показать масштаб XY
+show song info	Сведения о песне
+show time	Показывать время
+show ui	Показать интерфейс
+showing your online levels	Твои опубликованные уровни
+showing your online lists	Твои опубликованные списки
+shows a hitbox trail in practice mode.	Показывает след хитбокса на тренировке.
+shows cursor and pause button during gameplay.	Показывает курсор и кнопку паузы во время игры.
+shows death effects in practice mode.	Показывает эффекты гибели на тренировке.
+shows decimals in level progress.	Показывает процент прохождения уровня со знаками после запятой.
+shows frames per second while playing.	Показывает число кадров в секунду во время игры.
+shows hitboxes while in practice mode.	Показывает хитбоксы на тренировке.
+shows the grid on top of objects in editor.	В редакторе сетка отображается поверх объектов.
+shows your own deaths as markers in the level.	Отмечает на уровне места твоей гибели.
+silver coin	Серебряная монета
+silver coins	Серебряные монеты
+sine in	Синус: вход
+sine in out	Синус: вход и выход
+sine in/out	Синус: вход и выход
+sine out	Синус: выход
+single frame:	Один кадр:
+single p touch	Касание одного игрока
+single ptouch	Одно касание
+size:	Размер:
+skip death triggers	Без триггеров гибели
+sliceheight:	Высота полосы:
+slots	Слоты
+slow down	Притормози
+slowaccel:	Медл. ускор.:
+slowdist:	Дист. замедл.:
+small warp buttons	Малые кнопки деформации
+smart templates	Умные шаблоны
+smooth ease	Плавный переход
+smooth fix	Плавность
+smooth velocity	Сгладить скорость
+snake gauntlet	Гаунтлет «Змея»
+snap grid	Привязка к сетке
+snap ground	Прижать к земле
+snap360	Привязка к 360°
+so far, so bad	Пока всё плохо
+so fast	КАК БЫСТРО
+so many secrets...	Столько секретов...
+so random	Вот это рандом
+social link settings	Настройки ссылок на соцсети
+social links	Ссылки на соцсети
+soft landing	Мягкое приземление
+some assets failed to download.	Не все файлы удалось скачать.
+some doubted... it happened	Кое-кто сомневался... А ты смог
+something epic is coming...	Грядёт нечто эпическое...
+something went wrong	Что-то пошло не так
+something went wrong please try again later	Что-то пошло не так. Попробуй позже.
+something went wrong, please try again later.	Что-то пошло не так. Попробуй позже.
+something went wrong.	Что-то пошло не так.
+song	Музыка
+song deleted	Трек удалён
+song details	Сведения о песне
+song guidelines	Разметка музыки
+song guidelines:	Разметка музыки:
+song is not allowed for use	Эту песню нельзя использовать
+song links	Ссылки на трек
+song pitch	Высота тона
+song title	Название песни
+song trigger	Музыкальный триггер
+song usage	Где звучит песня
+songs:	Песни:
+sort by	Сортировка
+sort groups	Сортировать группы
+sort: id	По ID
+sort: name	По имени
+sort: use	По частоте
+sound added	Звук добавлен
+sound info	О звуке
+sound pack info	О наборе звуков
+sound pack merged into your current sounds.	Звуки из набора добавлены к текущим.
+sound pack removed from the server.	Набор звуков удалён с сервера.
+sound packs	Наборы звуков
+sound pitch	Высота тона
+sounds	Звуки
+soundtrack	Саундтрек
+sp name:	Имя старта:
+space gauntlet	Гаунтлет «Космос»
+spacebar	Пробел
+spam / trolling	Спам / Троллинг
+spawn	Запуск
+spawn delay	Задержка запуска
+spawn duration	Время запуска
+spawn group	Запустить группу
+spawn group id:	ID группы спавна:
+spawn group:	Группа спавна:
+spawn off	При выключении
+spawn on	При включении
+spawn ordered	По порядку
+spawn particles	Создать частицы
+spawn trigger	Запуск
+spawn triggered	По вызову
+spawn triggered only	Только по вызову
+spawndelay	Задержка запуска
+spawngid	ID запуска
+spawngid lets you spawn a group at the keyframe.	ID запуска запускает группу в ключевом кадре.
+spawnid	ID запуска
+special chest	Особый сундук
+special color select	Особый цвет
+special thanks :)	Отдельное спасибо :)
+speedrangehigh:	Верх. порог скор.:
+speedrangelow:	Ниж. порог скор.:
+speedrun complete	Спидран завершён
+spider gauntlet	Гаунтлет «Паук»
+spider orb	Орб паука
+spider pad	Батут паука
+spider teleport	Телепорт паука
+spike gauntlet	Гаунтлет «Шипы»
+spike loves you.	Шип тебя любит.
+spike: 1, you: 0	Шип: 1, ты: 0
+spikeball: 0: idle01, 1: idle02, 2: toattack01, 3: attack01, 4: attack02, 5: toattack03, 6: attack03, 7: idle03, 8: fromattack03	Шипастый шар: 0: покой 01, 1: покой 02, 2: переход к атаке 01, 3: атака 01, 4: атака 02, 5: переход к атаке 03, 6: атака 03, 7: покой 03, 8: выход из атаки 03
+split	Разделить
+split gauntlet	Гаунтлет «Раскол»
+spooky doesn't get out much	Spooky редко выходит из дома
+spooky gauntlet	Гаунтлет «Жуть»
+start a	A в начале
+start b	B в начале
+start effect	Запустить эффект
+start g	G в начале
+start opacity	Начальная прозрачность
+start optimization	Ускорить старт
+start paused	Начать с паузы
+start pos	Стартовая позиция
+start pos: next	Старт: следующая позиция
+start pos: none	Старт: без позиции
+start pos: previous	Старт: предыдущая позиция
+start r	R в начале
+start rad = end	Постоянный радиус
+start radius	Начальный радиус
+start rgb var sync	Общий разброс RGB в начале
+start rot is dir	Поворот по движению
+start size	Начальный размер
+start size = end	Постоянный размер
+start size var	Разброс нач. размера
+start spin	Начальное вращение
+start spin = end	Не менять угол
+start_a	A в начале
+start_b	B в начале
+start_g	G в начале
+start_r	R в начале
+startdir:	Нач. направл.:
+starting the flux capacitor	Запускаем потоковый накопитель
+startpaused	Начать с паузы
+startpos	Старт
+startpos name	Название точки старта
+startpos runs	Со стартовой позиции
+startpos:	Точка старта:
+startrad	Начальный радиус
+startrgb var sync	Общий разброс RGB в начале
+startrot	Начальный поворот
+startsize	Начальный размер
+startspeed:	Нач. скорость:
+startspin	Начальное вращение
+starttime	Время начала
+state off	Выкл.
+static force	Постоянная сила
+static hsv	Фикс. HSV
+static trace arrows	Статичные стрелки связей
+stats and best runs are kept.	Статистика и лучшие забеги сохранятся.
+stay calm, or panic. whatever you prefer.	Сохраняй спокойствие. Или паникуй. Как хочешь.
+steerforce:	Сила поворота:
+steerforcehigh:	Сила пов. (выс.):
+steerforcelow:	Сила пов. (низ.):
+step increment	Приращение шага
+step size	Размер шага
+still deleting	Удаление ещё идёт
+still loading	Загрузка ещё идёт
+stolen	Кража
+stolen / reupload	Кража / Перезалив
+stop area trigger	Остановить триггер области
+stop enter effect	Остановить эффект появления
+stop jump	Остановить прыжок
+stop move	Остановить движение
+stop on exit	Остановка при выходе
+stop playtest first.	Сначала останови тест.
+stop previous	Остановить предыдущий
+stop previous animation	Прервать предыдущую анимацию
+stop slide	Остановить скольжение
+stop testing gravity	Хватит проверять гравитацию
+stop time	Время остановки
+stop trigger	Триггер остановки
+stop trigger command	Настройка остановки
+stops triggers from being active permanently.	Останавливает активные триггеры окончательно.
+stops triggers from being active permanently. targetid must be a group on the trigger(s) that you want to stop. if you only want to stop certain triggers within a group, use control id. hint: unlike group id, control id can be remapped. pause/resume works on: pulse, col, alpha, move, rotate, scale, spawn, follow, followpy, advfollow	Останавливает активные триггеры окончательно. ID цели должен совпадать с группой триггеров, которые надо остановить. Чтобы остановить отдельные триггеры в группе, используйте ID управления. Подсказка: в отличие от ID группы, ID управления можно переназначать. Пауза/продолжение работают для: Импульс, Цвет, Альфа, Движение, Вращение, Масштаб, Запуск, Слежение, Слежение Y и Расширенное слежение.
+stops triggers from being active permanently. targetid must be a group on the trigger(s) that you want to stop. if you only want to stop certain triggers within a group, use control id. hint: unlike group id, control id can be remapped. pause/resume works on: pulse, col, alpha, move, rotate, scale, spawn, follow, followpy, advfollow.	Останавливает активные триггеры окончательно. ID цели должен совпадать с группой триггеров, которые надо остановить. Чтобы остановить отдельные триггеры в группе, используйте ID управления. Подсказка: в отличие от ID группы, ID управления можно переназначать. Пауза/продолжение работают для: Импульс, Цвет, Альфа, Движение, Вращение, Масштаб, Запуск, Слежение, Слежение Y и Расширенное слежение.
+strange gauntlet	Гаунтлет «Странности»
+streak additive	Сложение цветов следа
+strength:	Сила:
+strong	Надёжный
+sub count	Вычесть из счёта
+subtract count	Вычесть из счётчика
+such wow, very amaze.	Такое вау. Очень восторг.
+suggest rating	Предложить оценку
+summary (all-time)	Итоги за всё время
+surprise gauntlet	Гаунтлет «Сюрприз»
+swap move menu	Крестовина справа
+swing switch	Смена гравитации свинга
+swipe cycle mode	Перебор объектов при свайпе
+switch color	Сменить цвет
+switch dash fire color	Сменить цвет пламени рывка
+switch spider teleport color	Сменить цвет телепорта паука
+switch wave trail color	Сменить цвет следа волны
+symbols	Символы
+sync account	Синхронизировать аккаунт
+sync failed	Ошибка синхронизации
+sync failed. please try again later.	Не удалось синхронизировать данные. Попробуй позже.
+sync mode	Режим синхронизации
+sync position	Синхронизация позиции
+sync successful	Данные синхронизированы
+take a break	Передохни
+take a break.	Передохни.
+take back	Отозвать
+tap to retry	Нажми, чтобы повторить
+taps:	Нажатия:
+target aim	Навести на цель
+target all	Выбрать все
+target channel:	Целевой канал:
+target control id	ID управления целью
+target count	Целевое значение
+target dir	Направл. цели
+target direction	По направлению
+target enter channel:	Целевой канал входа:
+target gid	ID цели
+target gid:	ID цели:
+target group id	ID целевой группы
+target groupid:	ID целевой группы:
+target id down	Уменьшить ID цели
+target id up	Увеличить ID цели
+target id:	ID цели:
+target itemid	ID целевого предмета
+target itemid:	ID целевого предмета:
+target offset	Смещение цели
+target order	Порядок целей
+target type	Тип цели
+targetall	Выбрать все
+targetid	ID цели
+targetid must be a group on the trigger(s) that you want to stop.	ID цели должен совпадать с группой триггеров, которые надо остановить.
+targetid:	ID цели:
+targeting	Преследование
+targetpos group id	ID группы цели
+targetpos group id:	ID группы позиции цели:
+targetpos:	Позиция цели:
+targettime	Целевое время
+targetx	Цель X
+targety	Цель Y
+task failed successfully	Задача успешно провалена
+teach me oh great one	Научи меня, о великий
+teleport orb	Орб телепортации
+teleported	Телепортация
+template	Шаблон
+template name	Название шаблона
+temple gauntlet	Гаунтлет «Храм»
+terms of use	Условия использования
+test level	Проверить уровень
+test sfx	Прослушать звук
+text offset	Смещение текста
+text too long	Текст слишком длинный
+texture packs	Наборы текстур
+that doesnt count	Это не считается
+that is a bad idea...	Плохая идея...
+that looked painful	На вид больно
+that wont work.	Так не выйдет.
+that's progress for ya	Вот тебе и прогресс
+that's sus	Подозрительно
+the animation id specifies the animation:	ID анимации определяет нужную анимацию:
+the cake is a lie	Тортик — ложь
+the challenge	Испытание
+the chamber of time	Комната времени
+the diamond shop	Алмазный магазин
+the filter has not caught anything.	Фильтр пока не срабатывал.
+the gatekeeper	Привратник
+the gauntlets	Гаунтлеты
+the guard	Страж
+the keymaster	Хранитель ключей
+the level has been removed from the server.	Уровень удалён с сервера.
+the list has been removed from the server.	Список удалён с сервера.
+the lock wont budge.	Замок не поддаётся.
+the lost gauntlets	Забытые гаунтлеты
+the lost gauntlets!	Затерянные гаунтлеты!
+the mechanic	Механик
+the new owner	новый владелец
+the owner	владелец
+the path of blood	Патч крови
+the path of earth	Патч земли
+the path of ice	Патч льда
+the path of light	Патч света
+the path of metal	Патч металла
+the path of poison	Патч яда
+the path of shadow	Патч тени
+the path of souls	Патч душ
+the ru button sends a level title to mymemory when pressed.	При нажатии на кнопку RU название уровня отправляется в MyMemory.
+the shop	Магазин
+the shopkeeper	Торговец
+the spikes whisper to me...	Шипы что-то шепчут мне...
+the treasure room	Сокровищница
+the vault	Хранилище
+the vault keeper's name is 'spooky'...	Хранителя хранилища зовут Spooky...
+the wraith	Призрак
+these nuts	вот эти орешки
+thickness:	Толщина:
+this conversation has been locked.	Этот чат заблокирован.
+this conversation was closed	Этот чат закрыт
+this could be legendary	Это может стать легендой
+this is fun	А это весело
+this is not the door you are looking for.	Это не та дверь, которую ты ищешь.
+this is thread 4	Это четвёртая история
+this is why you have no friends	Вот почему у тебя нет друзей
+this level	Этот уровень
+this looks interesting	Выглядит интересно
+this message is extremely rare.	Это сообщение выпадает крайне редко.
+this seems like a good place to hide a secret...	Кажется, здесь хорошо бы спрятать секрет...
+this sound pack has no data.	В этом наборе звуков нет данных.
+this user	этот игрок
+this version has already been submitted	Эта версия уже отправлена
+thread 4 end	Конец четвёртой истории
+thread lock (member)	Заблокировать чат (участник)
+thread lock (owner)	Заблокировать чат (владелец)
+thread unlock (member)	Разблокировать чат (участник)
+thread unlock (owner)	Разблокировать чат (владелец)
+threats / danger	Угрозы / Опасность
+time	Время
+time (best att.)	Время лучшей попытки
+time control trigger	Триггер управления временем
+time counter	Счётчик времени
+time event	Событие по таймеру
+time event trigger	Триггер события по времени
+time gauntlet	Гаунтлет «Время»
+time mod:	Множитель времени:
+time scale	Масштаб времени
+time speed	Скорость хода времени
+time speed: down	Замедлить время
+time speed: up	Ускорить время
+time to crash at 96%	Пора разбиться на 96%
+time to go outside	Пора выйти на улицу
+time:	Время:
+timer id names	Имена ID таймеров
+timewarp	Ход времени
+timewarp trigger	Ход времени
+timewarp:	Темп времени:
+timing could be better	Тайминги могли бы быть и получше
+tint	Тонировка
+tint %	Оттенок %
+tint amount	Сила тонировки
+tint channel:	Канал оттенка:
+tint color	Цвет тонировки
+tint enter effect	Появление: оттенок
+tint ground	Окрасить землю
+tint mode	Режим тонировки
+tint percent	Оттенок %
+tiny	Мини
+tiny landing	Лёгкое приземление
+to be continued...	Продолжение следует...
+to opacity	Кон. непрозрачность
+to the vault!	В хранилище!
+today	Сегодня
+toggle block	Переключить блок
+toggle free move	Свободный сдвиг вкл./выкл.
+toggle grid off	Отключение сетки
+toggle grid on	Включение сетки
+toggle group	Переключить группу
+toggle hide invisible	Скрытие невидимых вкл./выкл.
+toggle hitboxes	Хитбоксы вкл./выкл.
+toggle ldm	Переключение LDM
+toggle orb	Переключить сферу
+toggle particle icons	Значки частиц вкл./выкл.
+toggle preview mode	Предпросмотр вкл./выкл.
+toggle rotate	Поворот вкл./выкл.
+toggle setting (any)	Смена настройки (любой)
+toggle snap	Привязка вкл./выкл.
+toggle swipe	Свайп вкл./выкл.
+toggle trigger	Переключение
+toggle ui	Интерфейс вкл./выкл.
+toggles a group of objects when the player clicks.	Переключает группу объектов при нажатии игрока.
+toggles a group of objects when the player clicks. it also functions as a spawn trigger. alternates between toggling on and off for each click by default. use toggle on or off to limit to either. hold mode toggles on and off for holding and releasing instead of clicking. dual mode blocks player 2's clicks	Переключает группу объектов при нажатии игрока. Также работает как триггер запуска. По умолчанию каждое нажатие поочерёдно включает и выключает группу. Используйте Включить или выключить, чтобы ограничить режим одним действием. Режим удержания переключает при удержании и отпускании, а не при отдельных нажатиях. Двойной режим блокирует нажатия второго игрока.
+toggles a group of objects when the player clicks. it also functions as a spawn trigger. alternates between toggling on and off for each click by default. use toggle on or off to limit to either. hold mode toggles on and off for holding and releasing instead of clicking. dual mode blocks player 2's clicks.	Переключает группу объектов при нажатии игрока. Также работает как триггер запуска. По умолчанию каждое нажатие поочерёдно включает и выключает группу. Используйте Включить или выключить, чтобы ограничить режим одним действием. Режим удержания переключает при удержании и отпускании, а не при отдельных нажатиях. Двойной режим блокирует нажатия второго игрока.
+tolerance	Допуск
+too common	Слишком распространённый
+too fast	Слишком быстро
+too short. minimum 3 characters	Слишком коротко. Минимум 3 символа
+too short. minimum 6 characters	Слишком коротко. Минимум 6 символов
+too slow	Слишком медленно
+took you long enough...	Ну наконец-то...
+top 100	Топ-100
+total attempts:	Всего попыток:
+total blocked	Всего заблокировано
+total following	Всего подписок
+total friends	Всего друзей
+total jumps:	Всего прыжков:
+total muted	Всего заглушено
+total orbs collected:	Всего собрано сфер маны:
+toxic gauntlet	Гаунтлет «Токсины»
+trace in	След при входе
+trace in/out	След при входе и выходе
+trace in:	Начало следа:
+trace out	След при выходе
+trace out:	Конец следа:
+trail	След
+trail on death	След при смерти
+transfer	Передать
+transfer ownership	Передать права владельца
+translate comment	Перевести комментарий
+translate info windows	Перевод окон с информацией
+translate menus, editor and built-in textures. toggle with ru in the main menu.	Перевод меню, редактора и встроенных текстур. Включается и выключается кнопкой RU в главном меню.
+translate song titles	Перевод названий песен
+translation	Перевод
+treasure gauntlet	Гаунтлет «Сокровища»
+trending allow	Допустить в тренды
+trending allowed.	Показ в трендах разрешён.
+trending ban	Запрет показа в трендах
+trending ban applied.	Показ в трендах запрещён.
+trigger help	Справка по триггеру
+trigger on separation	В конце столкновения
+troll headquarters	Штаб троллей
+truncate	Отбросить дробную часть
+try harder	Старайся лучше
+trying to find more fps	Ищем ещё немного FPS
+two player	Два игрока
+u have winned	ты победилел
+uber gamer moment	Вот это я понимаю, геймер
+uh oh, forgot to record	Ой, я забыл включить запись
+ui object settings	Настройки объекта интерфейса
+ui scale	Масштаб интерфейса
+ui target	Цель интерфейса
+ui target:	Цель интерфейса:
+un-reviewed	Не проверено
+unavailable	Недоступно
+unban	Разблокировать
+unblock user	Разблокировать игрока
+unblocking user...	Разблокируем игрока...
+uncheck portals	Снять отметки с порталов
+unfollowed	Подписка отменена
+ungroup objects	Разгруппировать объекты
+ungroup sticky	Разлепить объекты
+unique id:	Уникальный ID:
+unique remap	Уникальная замена ID
+universe gauntlet	Гаунтлет «Вселенная»
+unknown action	Неизвестное действие
+unknown action finished	Неизвестное действие завершено
+unlimited	Без ограничений
+unlink dual gravity	Раздельная гравитация в дуале
+unlock all layers	Разблокировать все слои
+unlock camera	Освободить камеру
+unlock conversation	Разблокировать чат
+unlock fps	Без лимита FPS
+unlock layer	Разблокировать слой
+unlock layers	Разблокировать слои
+unlocking something... or not	Что-то открывается... или нет
+unlocking username...	Разрешаем смену имени...
+unlucky	Не повезло
+unmute	Вернуть в очередь
+unmuting...	Возвращаем в очередь...
+unpin	Открепить
+unpublished	Не опубликовано
+unranked match	Обычный матч
+unrate	Снять оценку
+unrate level	Снять оценку с уровня
+unrating level...	Снятие оценки с уровня...
+unverified req. coins:	Не проверен Нужно монет:
+up press	Нажать «Вверх»
+up release	Отпустить «Вверх»
+upd	Обновить
+update	Обновление
+update 2.3 coming soon	Обновление 2.3 уже скоро
+update art	Обновить рисунок
+update description	Обновить описание
+update failed	Не удалось обновить
+update failed.	Не удалось обновить.
+update failed. the game will retry later.	Не удалось обновить настройки. Игра повторит попытку позже.
+update your application to update this level.	Чтобы обновить уровень, сначала обнови игру.
+updating description...	Обновление описания...
+updating privacy settings...	Обновляем настройки приватности...
+updating...	Обновление...
+upload as new	Опубликовать как новый
+upload ban	Запрет публикаций
+upload ban applied.	Публикации запрещены.
+upload ban removed.	Запрет на публикации снят.
+upload complete	Опубликовано
+upload date	Дата публикации
+upload failed	Ошибка публикации
+upload failed. please try again later.	Не удалось опубликовать список. Попробуй позже.
+upload guidelines	Правила публикации
+upload level	Опубликовать уровень
+upload selected	Загрузить выбранное
+upload sound pack	Опубликовать набор звуков
+upload unban	Разрешить публикации
+uploaded	Опубликован
+uploading controls...	Загружаем настройки управления...
+uploads	публикации
+usage policy	Условия использования
+use camera	Использовать камеру
+use center	Использовать центр
+use control id	Использовать ID управления
+use copy	Использовать копию
+use custom controls	Своё управление
+use e id	Исп. ID эффекта
+use eid	Исп. ID эффекта
+use end color	Конечный цвет
+use gravity	Учитывать гравитацию
+use group	Использовать группу
+use id	Указать ID
+use move distance	Учитывать расстояние
+use nearby as reference	Ориентироваться на соседние блоки
+use object	Использовать объект
+use object color	Цвет объекта
+use opacity	Учитывать прозрачность
+use player	Использовать игрока
+use player position	Позиция игрока
+use position	Учитывать позицию
+use practice mode to learn the layout of a level	Изучи уровень в режиме тренировки
+use relative position	Относительная позиция
+use rotation	Учитывать поворот
+use speed	Учесть скорость
+use start color	Начальный цвет
+use target	Использовать цель
+use target group	Целевая группа
+use target id	ID цели
+use target pos	Позиция цели
+use toggle on or off to limit to either.	Используйте Включить или выключить, чтобы ограничить режим одним действием.
+used by	Назначено на:
+used ignore damage	Урон отключён
+used speed change	Скорость изменена
+user blocked	Игрок заблокирован
+user coin	Пользовательская монета
+user info	Об игроке
+user unblocked	Игрок разблокирован
+userange	Задать радиус
+username is already in use	Это имя уже занято
+username is invalid	Недопустимое имя игрока
+username unlocked.	Смена имени разрешена.
+username:	Имя игрока:
+username: (shown to other players)	Имя игрока (видно другим):
+utopia gauntlet	Гаунтлет «Утопия»
+vault	Хранилище
+vault of secrets	Хранилище секретов
+verified	Подтверждено
+verify email	Повтори адрес почты
+verify email:	Повтори адрес почты:
+version:	Версия:
+versus	Дуэль
+vertex mode	Режим вершин
+vertical sync	Вертикальная синхронизация
+video	Видео
+view	Открыть
+view ad	Смотреть рекламу
+view lists	Списки
+visibility link	Связать видимость
+visual	Экран
+volume +-	Громкость +-
+volume distance	Громкость по расстоянию
+volume fade	Плавная смена громкости
+wait for it	Погоди немного
+waiting for planets to align	Ждём парада планет
+wandering around aimlessly	Бродим без дела
+warp speed	Варп-скорость
+warp: anchor snap	Деформация: привязка к опоре
+warp: free rotate	Деформация: свободный поворот
+warp: grid snap	Деформация: привязка к сетке
+warp: lock scale	Деформация: закрепить масштаб
+warp: opposite anchor	Деформация: противоположная опора
+water gauntlet	Гаунтлет «Вода»
+wave push	Волна: нажатие
+wave release	Волна: отпускание
+we're making balls ladies and gentleman	Дамы и господа, мы делаем шары
+weekly	Демон недели
+weekly levels	Уровни недели
+welcome to robert games	Добро пожаловать в Robert Games
+welcome to the event	Добро пожаловать на ивент
+welcome to the friendliest place on earth	Добро пожаловать в самое дружелюбное место на Земле
+well yes, but actually no.	Ну да, но вообще-то нет.
+what are these physics...	Что это за физика такая...
+where did i put that coin...	Куда я дел ту монету...
+why am i argentina	почему я аргентина
+why am i spending time on these messages	Зачем я трачу время на эти сообщения
+why can't you just be nice	Ну почему нельзя быть подобрее?
+why did i program this...	Зачем я это запрограммировал...
+windowed	В окне
+windowed resolution	Разрешение окна
+winner of the fastest update award	Победитель в номинации «Самое быстрое обновление»
+witch gauntlet	Гаунтлет «Ведьма»
+without a key, it cannot be.	Без ключа — никуда.
+world gauntlet	Гаунтлет «Мир»
+world survival	Выживаемость в мире
+wrong button	Не та кнопка
+x y mode	Режим X/Y
+x360 lets you do full rotations before next keyframe.	x360 позволяет выполнить полные обороты до следующего кадра.
+xl	XL
+xy mode	Режим X/Y
+y velocity:	Скорость по Y:
+yellow orb	Жёлтый орб
+yellow pad	Жёлтый батут
+yesterday	Вчера
+you are fuk map	Ты есть хрен карта
+you are inevitable	Ты неотвратим
+you are not ready.	Ты не готов.
+you are not ready...	Ты ещё не готов...
+you are not yet ready.	Ты ещё не готов.
+you beat me...	Ты меня одолел...
+you can do it	У тебя получится
+you can't message this user.	Ты не можешь написать этому игроку.
+you can't share an empty list.	Нельзя опубликовать пустой список.
+you died	Ты погиб
+you got the w	Победа за тобой
+you have already liked this comment.	Ты уже поставил лайк этому комментарию.
+you have already liked this level.	Ты уже поставил лайк этому уровню.
+you have no power here.	Здесь у тебя нет власти.
+you know what? i don't know...	Знаешь что? А я не знаю...
+you lose	Ты проиграл
+you must do something.	Надо что-то сделать.
+you must name your level before sharing it.	Перед публикацией дай уровню название.
+you never know who might be watching.	Мало ли кто за нами следит.
+you popped off fr.	Ты и правда отжёг.
+you were not the impostor	Ты не был предателем
+you were removed from this group chat.	Тебя исключили из группового чата.
+you're a pro? name every demon then	Ты профи? Тогда назови всех демонов
+your data has been restored.	Твои данные восстановлены.
+youre going to brazil	ты едешь в Бразилию
+z layer sets the draw layer of the object(s). t layers are above, while b layers are below the player.	Z-слой задаёт слой отрисовки объектов. Слои T — перед игроком, B — за ним.
+zolguroth	Золгурот
+zoom blur	Радиальное размытие
+zzzzzz...	Хр-р-р...
+zzzzzzz	Хр-р-р...

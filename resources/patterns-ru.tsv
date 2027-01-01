@@ -1,0 +1,342 @@
+# {n} — число, {s} — текст, {l} — длина уровня, {p} — английское окончание множественного числа
+# {t} — таймер, {q} — цель задания, {i}/{a} — предмет в именительном/винительном падеже
+# {r} — фрагмент интерфейса (действие, валюта или режим), {c} — цена с разделителями разрядов
+Geode: Loaded {n}/{n} mods	Geode: загружено модов — {n} из {n}
+Downloading Geode Resources: {n}%	Скачивание ресурсов Geode: {n}%
+{n}days {n}h	{n} дн. {n} ч
+{n}day {n}h	{n} дн. {n} ч
+{n}d {n}h	{n} дн. {n} ч
+{n}days	{n} дн.
+{n}day	{n} дн.
+{n}d	{n} дн.
+{n}h {n}min	{n} ч {n} мин
+{n}h {n}m	{n} ч {n} мин
+{n}min {n}s	{n} мин {n} с
+{n}min {n}sec	{n} мин {n} с
+{n}sec	{n} с
+{n}m {n}s	{n} мин {n} с
+{n}h	{n} ч
+{n}min	{n} мин
+{n}s	{n} с
+{n} Uploads from you	Твои загрузки: {n}
+{n} Upload from you	Твои загрузки: {n}
+{n} Uploads	Загрузок: {n}
+{n} Upload	Загрузок: {n}
+(Active search: {s})	(Текущий поиск: {s})
++{n} anonymous	+{n} анонимно
+, Songs: {n}, SFX: {n}	, треков: {n}, звуков: {n}
+- reported directly x{n}	— жалобы на аккаунт: x{n}
+- score {n}	— баллы: {n}
+- {n} invited	— приглашено: {n}
+- {n} unavailable	— недоступно: {n}
+<cb>Best Time</c>: {s}	\n<cb>Лучшее время</c>: {s}
+<cb>Clicks</c> (best att.): {n}	\n<cb>Нажатий</c> (лучшая попытка): {n}
+<cg>Game Version</c>: {s} <cl>Objects</c>: {s} <cy>Uploaded</c>: {s} <cy>Updated</c>: {s}	<cg>Версия игры</c>: {s}\n<cl>Объектов</c>: {s}\n<cy>Загружено</c>: {s}\n<cy>Обновлено</c>: {s}
+<cg>Page 394</c>: Customer must have <cy>{n}</c> diamonds.	<cg>Страница 394</c>: У покупателя должно быть <cy>{n}</c> алмазов.
+<cg>Scan complete.</c> Diamonds: <cc>{n}</c>, Required: <cy>{n}</c>	<cg>Сканирование завершено.</c>\nАлмазов: <cc>{n}</c>, нужно: <cy>{n}</c>
+<cg>{n}</c><d010>.<d010>.<d010>. <cy><i050><s260>bRinG</s> <d040><s260>ShiNy!</c></s></i>	<cg>{n}</c><d010>.<d010>.<d010>. <cy><i050><s260>нЕсИ</s> <d040><s260>БлЕсТяШкИ!</c></s></i>
+<cj>Leaderboard</c>: {n}%	\n<cj>В рейтинге</c>: {n}%
+<cl>Objects</c>: {s}	<cl>Объектов</c>: {s}
+<cl>Total Jumps</c>: {n}	\n<cl>Всего прыжков</c>: {n}
+<cl>Total Jumps</c>: {n} <cp>Normal</c>: {n}% <co>Practice</c>: {n}%	\n<cl>Всего прыжков</c>: {n}\n<cp>Обычный режим</c>: {n}%\n<co>Тренировка</c>: {n}%
+<cl>{n} DM{s} will be cleared. Your message history will be permanently deleted.</c>	<cl>Личные чаты ({n}{p}) будут очищены. Твоя история сообщений будет удалена навсегда.</c>
+<cl>{n} pending request{s} will be cancelled.</c>	<cl>Запросы без ответа ({n}{p}) будут отменены.</c>
+<co>Best Points</c>: {s}	\n<co>Рекорд по очкам</c>: {s}
+<co>Practice Attempts</c>: {n}	\n<co>Попыток в тренировке</c>: {n}
+<cp>Editor (C)</c>: {s}	<cp>С учётом копий</c>: {t}
+<cp>In Editor</c>: {s}	<cp>В редакторе</c>: {t}
+<cr>DESTROY</c> the world of <cg>Geometry Dash</c>!<d060> And I couldn't have done it without you <cl>{s}</c>.	<cr>УНИЧТОЖИТЬ</c> мир <cg>Geometry Dash</c>!<d060> И без тебя я бы не справился, <cl>{s}</c>.
+<cr>I have big things planned for you<d020></c> <cl>{s}</c>.	<cr>У меня на тебя\nбольшие планы,<d020></c> <cl>{s}</c>.
+<cr>Time</c> (best att.): {n}s	\n<cr>Время</c> (лучшая попытка): {n} с
+<cy>Stars:</c> {s} <cb>Moons:</c> {s} <cf>Diamonds:</c> {s} <co>Secret Coins:</c> {s} <cc>User Coins:</c> {s} <cr>Demons:</c> {s}	<cy>Звёзды:</c> {s}\n<cb>Луны:</c> {s}\n<cf>Алмазы:</c> {s}\n<co>Секретные монеты:</c> {s}\n<cc>Пользовательские монеты:</c> {s}\n<cr>Демоны:</c> {s}
+<cy>UserID:</c> {n}	<cy>ID игрока:</c> {n}
+<cy>You will leave {n} group chat{s}. You can only rejoin if you are invited back.</c>	<cy>Ты покинешь групповые чаты ({n}{p}). Вернуться можно будет только по новому приглашению.</c>
+<cy>{n} group chat{s} you were removed from will disappear from your inbox. You will no longer be able to read or report them.</c>	<cy>Из входящих исчезнут групповые чаты, из которых тебя исключили ({n}{p}). Ты больше не сможешь читать их или жаловаться на них.</c>
+<cy>{n}</c> selected on this page.	На этой странице выбрано: <cy>{n}</c>.
+<cy>{n}</c> selected on this page. Dismiss keeps the text, Delete removes it.	На этой странице выбрано: <cy>{n}</c>.\n«Отклонить» оставит текст, «Удалить» уберёт его.
+<cy>{n}</c><cl><d010>.<d010>.<d010>. gLiSten gLoRp sPaRkle?</c>	<cy>{n}</c><cl><d010>.<d010>.<d010>. бЛеСк БуЛьК иСкОрКа?</c>
+<cy>{s}</c> <cg>Total Attempts</c>: {n}	<cy>{s}</c>\n<cg>Всего попыток</c>: {n}
+A custom object cannot contain more than <cg>{n}</c> objects.	В одном своём объекте не может быть больше <cg>{n}</c> объектов.
+Actions: {n}	Действий: {n}
+Added to {s}	Добавлено в папку «{s}»
+Allow <cg>{s}</c> on <cy>Trending</c>? Only creators with a rated or sent level trend by default.	Разрешить уровням игрока <cg>{s}</c> попадать в раздел <cy>«В тренде»</c>?\nПо умолчанию туда попадают только авторы, у которых хотя бы один уровень получил оценку или отправлен на оценку.
+Already in {s}	Уже в папке «{s}»
+Alright, alright.<d010> If you collect <cy>{n}</c> <cl>Diamonds</c> I will let you in.	Ладно, ладно.<d010> Соберёшь\n<cy>{n}</c> <cl>алмазов</c> — пущу.
+Apply <cr>all bans</c> to <cg>{s}</c> <cr>permanently</c>? Covers comments, uploads and messages.	Ввести <cr>все запреты</c> для игрока <cg>{s}</c> <cr>навсегда</c>?\nЗапреты касаются комментариев, публикаций и сообщений.
+Apply <cr>all bans</c> to <cg>{s}</c> for <cy>{s}</c>? Covers comments, uploads and messages.	Ввести <cr>все запреты</c> для игрока <cg>{s}</c> на <cy>{t}</c>?\nЗапреты касаются комментариев, публикаций и сообщений.
+Apply a <cr>permanent</c> comment ban to <cg>{s}</c>?	<cr>Навсегда</c> запретить игроку <cg>{s}</c> оставлять комментарии?
+Apply a <cr>permanent</c> level upload ban to <cg>{s}</c>?	<cr>Навсегда</c> запретить игроку <cg>{s}</c> публиковать уровни?
+Apply a <cr>permanent</c> message ban to <cg>{s}</c>? Blocks messages and friend requests.	<cr>Навсегда</c> запретить игроку <cg>{s}</c> отправлять сообщения?\nЗапрет касается и заявок в друзья.
+Are you sure you want to <cg>unlink</c> from the account <cl>{s}</c>? <cy>Unlinking will delete all data from this device.</c>	<cg>Отвязать</c> аккаунт <cl>{s}</c>?\n<cy>Все данные игры на этом устройстве будут удалены.</c>
+Are you sure you want to <cl>unblock</c> <cy>{s}</c>?	Точно <cl>разблокировать</c> игрока <cy>{s}</c>?
+Are you sure you want to <cl>unfollow</c> <cy>{s}</c>?	Точно <cl>отписаться</c> от <cy>{s}</c>?
+Are you sure you want to <cl>unmute</c> <cy>{s}</c>?	Точно <cl>снять заглушение</c> с игрока <cy>{s}</c>?
+Are you sure you want to <cr>delete</c> the <cy>{n}</c> selected <cg>levels</c>?	Точно <cr>удалить</c> всё выбранное (<cy>{n}</c> из списка <cg>уровней</c>)?
+Are you sure you want to <cr>remove</c> <cy>{s}</c> from your friends list? Your <cl>direct messages</c> with them will close.	Точно <cr>удалить</c> <cy>{s}</c> из друзей?\nВаша <cl>личная переписка</c> закроется.
+Are you sure you want to block <cg>{s}</c>? <cg>{s}</c> will no longer be able to: - <cy>View your profile</c> - <cl>Send messages</c> - <cp>Send friend requests</c> - <cr>Messages from this user will be removed</c>	Точно заблокировать <cg>{s}</c>?\n<cg>{s}</c> больше не сможет:\n- <cy>Смотреть твой профиль</c>\n- <cl>Писать тебе сообщения</c>\n- <cp>Отправлять заявки в друзья</c>\n- <cr>Все сообщения от этого игрока будут удалены</c>
+Are you sure you want to block <cg>{s}</c>? <cg>{s}</c> will no longer be able to: - <cy>View your profile</c> - <cl>Send messages</c> - <cp>Send friend requests</c> - <cr>Messages from this user will be removed</c> You will leave <cy>group chats</c> they own or group chats with only the two of you. Other shared group chats are not affected.	Точно заблокировать <cg>{s}</c>?\n<cg>{s}</c> больше не сможет:\n- <cy>Смотреть твой профиль</c>\n- <cl>Писать тебе</c>\n- <cp>Отправлять тебе заявки в друзья</c>\n- <cr>Сообщения от этого игрока будут удалены</c>\nТы покинешь <cy>групповые чаты</c>, где этот игрок — владелец или где вы только вдвоём. В остальных общих чатах всё останется как было.
+Are you sure you want to block <cg>{s}</c>? They will no longer be able to: -View your <cy>profile</c>. -Send you a <cl>friend request</c>. -Send you <cp>messages</c>, and all older messages from them will be <cr>deleted</c>.	Точно заблокировать <cg>{s}</c>?\nЭтот игрок больше не сможет:\n- Смотреть твой <cy>профиль</c>.\n- Отправлять тебе <cl>заявки в друзья</c>.\n- Писать тебе <cp>сообщения</c>. Все его прежние сообщения будут <cr>удалены</c>.
+Attempt {n}	Попытка {n}
+Attempts: {n}	Попыток: {n}
+Backup failed. Error code: {n} {s}	Не удалось создать резервную копию. Код ошибки: {n}\n{s}
+Backup failed. Please try again later. {s}	Не удалось создать резервную копию. Попробуй позже.\n{s}
+Ban <cg>{s}</c> from <cy>Trending</c>? Their levels leave the tab now and stay out until allowed again.	Запретить уровням игрока <cg>{s}</c> попадать в раздел <cy>«В тренде»</c>?\nЕго уровни сразу исчезнут с этой вкладки и не вернутся, пока запрет не снимут.
+Ban <cg>{s}</c> from commenting for <cy>{s}</c>?	Запретить игроку <cg>{s}</c> оставлять комментарии на <cy>{t}</c>?
+Ban <cg>{s}</c> from messages and friend requests for <cy>{s}</c>?	Запретить игроку <cg>{s}</c> отправлять сообщения и заявки в друзья на <cy>{t}</c>?
+Ban <cg>{s}</c> from uploading levels for <cy>{s}</c>?	Запретить игроку <cg>{s}</c> публиковать уровни на <cy>{t}</c>?
+Best: {n}%	Рекорд: {n}%
+Blocked by {n} user{s} in 30 days	За 30 дней заблокировали: {n} чел.{p}
+Blocked by {n} user{s} this week	На этой неделе заблокировали: {n} чел.{p}
+By {s}	от {s}
+By: {s}	от {s}
+Classic: {s}	Классика: {s}
+Clear this conversation? <cy>Your message history will be permanently deleted. {s} can still message you unless you block or unfriend them.</c>	Очистить чат?\n<cy>Твоя история сообщений будет удалена навсегда.\n{s} по-прежнему сможет писать тебе, пока ты не заблокируешь игрока или не удалишь его из друзей.</c>
+Cleared <cg>{n}</c> platformer save{s}.	Удалено сохранений в платформерах: <cg>{n}</c>{p}.
+Close the case on <cg>{s}</c>? Clears the reports and the case. What happened?	Закрыть дело по аккаунту <cg>{s}</c>?\nЖалобы и дело будут удалены. Каков итог проверки?
+Close the case on <cg>{s}</c>? Every pick {s}. What happened?	Закрыть дело по аккаунту <cg>{s}</c>?\nЛюбой вариант {s}. Каков итог проверки?
+Close the case on <cg>{s}</c>? Nothing to clear, this just logs the review.	Закрыть дело по аккаунту <cg>{s}</c>?\nУдалять нечего, проверка просто сохранится в истории.
+Col {n}	Цвет {n}
+Collect <cy>{n}</c> <cl>Diamonds</c> and I will let you in.	Собери <cy>{n}</c> <cl>алмазов</c>, и я тебя впущу.
+Collect <cy>{n}</c> <cl>Diamonds</c> so I know you're legit, then we can talk.	Собери <cy>{n}</c> <cl>алмазов</c>, чтобы я знал, что ты свой. Тогда и поговорим.
+Collect <cy>{n}</c> more <cg>key{s}</c>,<d020> and I will let you pass.	Собери ещё <cy>{n}</c> <cg>ключ{s}</c>,<d020>\nи я тебя пропущу.
+Collect {n} more <cy>Secret Coins</c> to unlock this <cl>level</c>!	Собери ещё {n} <cy>секретных монет</c>, чтобы открыть этот <cl>уровень</c>!
+Collect {n} {s}.	Собери {n} {q}.
+Complete <co>{n}</c> more <cg>{s}</c> from this <cl>list</c> to claim the <cy>reward</c>!	Пройди ещё <co>{n}</c> <cg>{s}</c> из этого <cl>списка</c>, чтобы забрать <cy>награду</c>!
+Daily: {s}	Уровень дня: {s}
+Defined: {n} / {n}({n}), Variations : {n}, Required Missing : {n}	Задано: {n} / {n}({n}), вариантов: {n}, не хватает обязательных: {n}
+Delete <cr>all</c> level, list and SFX comments from <cg>{s}</c>? Profile posts stay. Cannot be undone.	Удалить <cr>все</c> комментарии к уровням, спискам и звукам от <cg>{s}</c>?\nЗаписи в профиле останутся. Это нельзя отменить.
+Delete <cr>all</c> profile posts from <cg>{s}</c>? Level comments stay. Cannot be undone.	Удалить <cr>все</c> записи в профиле от <cg>{s}</c>?\nКомментарии к уровням останутся. Это нельзя отменить.
+Delete <cr>{n}</c> selected?	Удалить выбранное (<cr>{n}</c>)?
+Delete <cy>{n}</c> comment{s}? Backups are kept for recovery, but they won't be visible in-game.	Удалить комментарии (<cy>{n}</c>{p})? В игре их больше не будет видно, но резервные копии останутся на случай восстановления.
+Delete <cy>{n}</c> conversations?	Удалить чаты (<cy>{n}</c>)?
+Delete <cy>{n}</c> old backup{s}? <cy>Keeps the newest {n} for each level.</c>	Удалить старые копии: <cy>{n}</c>{p}?\n<cy>У каждого уровня останутся последние {n} копий.</c>
+Delete <cy>{n}</c> selected backup{s} ({s})? <cy>This cannot be undone.</c>	Удалить выбранные копии: <cy>{n}</c>{p} ({s})?\n<cy>Это нельзя отменить.</c>
+Delete <cy>{n}</c> selected {s} by <cg>{s}</c>? The text is removed from the server. Cannot be undone.	Удалить выбранное (<cy>{n}</c>, {r}) от <cg>{s}</c>?\n<cy>Текст исчезнет с сервера. Это нельзя отменить.</c>
+Delete Content ({n} of {n})	Удалить материалы ({n} из {n})
+Delete Selected ({n})	Удалить выбранное ({n})
+Delete all <cy>{n}</c> backup{s} ({s})? <cy>This cannot be undone.</c>	Удалить все копии: <cy>{n}</c>{p} ({s})?\n<cy>Это нельзя отменить.</c>
+Delete this <cy>{s}</c> by <cg>{s}</c>? Cannot be undone. "{s}"	Удалить этот материал (<cy>{s}</c>) от <cg>{s}</c>? Это нельзя отменить.\n«{s}»
+Deleted <cg>{n}</c> item{s}.	Удалено материалов: <cg>{n}</c>{p}.
+Deleted {n} comment{s}	Удалено комментариев: {n}{p}
+Dismiss Reports ({n})	Отклонить жалобы ({n})
+Dismiss the reports on <cy>{n}</c> selected item{s} by <cg>{s}</c>? The reports are removed, the content stays. Cannot be undone.	Отклонить жалобы на выбранные материалы (<cy>{n}</c> шт.{p}) от <cg>{s}</c>?\nЖалобы будут удалены, материалы останутся. Это нельзя отменить.
+Do you want to <cg>buy</c> this <co>{s}</c> for <cy>{s}</c> {s}?	<cg>Купить</c> <co>{a}</c>\nза <cy>{c}</c> {r}?
+Do you want to <cg>unlock</c><co>{s}</c> for <cy>{s}</c> {s}?	<cg>Открыть</c> <co>«{r}»</c>\nза <cy>{c}</c> {r}?
+Download <cy>{n}</c> SFX from this pack?	Скачать звуки из набора (<cy>{n}</c>)?
+Downloading {n} SFX	Загрузка звуков: {n}
+EL: {s}	Слой ред.: {s}\n
+Easing: {n}	Плавность: {n}
+Everything by <cg>{s}</c>. Tick rows on Reported or Filter to pick single items.	Все материалы от <cg>{s}</c>.\nДля точечного удаления отметь строки в разделе «Жалобы» или «Фильтр».
+Favorites: {s}	В избранном: {s}
+Files: {n}	Файлов: {n}
+Filter {n}	Фильтр: {n}
+Followers: <cg>{s}</c> Following: <cy>{s}</c> <cy>Follower counts update once per hour. A new follow can take up to an hour to show.</c>	Подписчики: <cg>{s}</c>\nПодписки: <cy>{s}</c>\n<cy>Число подписчиков обновляется раз в час.\nНовая подписка может появиться с задержкой до часа.</c>
+Font {n}	Шрифт {n}
+Found: {n} / {n}	Найдено: {n} / {n}
+Found: {n} users	Найдено игроков: {n}
+From {n}% ({n} runs)	С {n}%  (попыток: {n})
+Gauntlet: {s}	Гаунтлет: {s}
+Go home {s}.	Иди домой, {s}.
+Gridsize: {n}	Шаг сетки: {n}
+History {n}	История: {n}
+ID {n} already named "{s}" - Add will rename it	У ID {n} уже есть имя «{s}». Кнопка «Добавить» заменит его.
+ID: {n} Size: {n}MB	ID: {n}  Размер: {n} МБ
+ID: {n} Size: {n}MB ({n}s)	ID: {n}  Размер: {n} МБ ({n} с)
+ID: {n} Size: {s}	ID: {n}  Размер: {s}
+Imported {n}	Импортировано: {n}
+Imported {n} ({n} existing)	Импортировано: {n} (уже было: {n})
+Imported {n} to '{s}'	Импортировано: {n}. Папка: «{s}»
+Imported {n} to '{s}' ({n} existing)	Импортировано: {n}. Папка: «{s}» (уже было: {n})
+Jumps: {n}	Прыжков: {n}
+Kick <cy>{s}</c> from this group chat?	Исключить <cy>{s}</c> из группового чата?
+Layer {n} is locked.	Слой {n} заблокирован.
+Layer: {s} Z: {s}	Слой: {s}\nZ: {s}\n
+Leave this conversation? <cy>Your message history will be permanently deleted. {s} will need to send you a new message request to contact you again.</c>	Выйти из чата?\n<cy>Твоя история сообщений будет удалена навсегда.\nЧтобы снова написать тебе, {s} должен будет отправить новый запрос на переписку.</c>
+Leave this group chat? <cl>You can only rejoin if {s} invites you back.</c>	Выйти из группового чата?\n<cl>Вернуться можно, только если тебя снова пригласит {s}.</c>
+Leave this group chat? <cy>Ownership will pass to the member who has been here the longest.</c> <cl>You can only rejoin if {s} invites you back.</c>	Выйти из группового чата?\n<cy>Права владельца перейдут к участнику,\nкоторый состоит в чате дольше всех.</c>\n<cl>Вернуться можно, только если тебя снова пригласит {s}.</c>
+Length: {n} seconds ({s})	Длина: {n} с ({l})
+Length: {n}min {n}s ({s})	Длина: {n} мин {n} с ({l})
+Level {n}	Уровень {n}
+Lift <cg>all</c> bans (comment, upload and message) for <cg>{s}</c>?	Снять <cg>все</c> запреты (на комментарии, публикации и сообщения) с игрока <cg>{s}</c>?
+Lift <cg>all</c> comment bans (permanent and temporary) for <cg>{s}</c>?	Снять <cg>все</c> запреты на комментарии (постоянные и временные) с игрока <cg>{s}</c>?
+Lift <cg>all</c> level upload bans (permanent and temporary) for <cg>{s}</c>?	Снять <cg>все</c> запреты на публикацию уровней (постоянные и временные) с игрока <cg>{s}</c>?
+Lift <cg>all</c> message bans (permanent and temporary) for <cg>{s}</c>?	Снять <cg>все</c> запреты на сообщения (постоянные и временные) с игрока <cg>{s}</c>?
+Lift the <cy>Trending</c> ban for <cg>{s}</c>?	Снять запрет на попадание в раздел <cy>«В тренде»</c> с игрока <cg>{s}</c>?
+Linked to account: {s}	Привязан аккаунт: {s}
+List {n}	Список {n}
+Load {n}	Загрузить {n}
+Make <cy>{s}</c> the owner of this group chat? <cy>Only the owner can kick members.</c>	Назначить <cy>{s}</c> владельцем группового чата?\n<cy>Только владелец может исключать участников.</c>
+Map: {s}	Карта: {s}
+Message Request - {s} ago	Запрос на переписку — {s} назад
+More By {s}	Ещё от {s}
+Moved {n} to {s}	Перемещено: {n}. Папка: {s}
+Moved {n} to {s}, skipped {n}	Перемещено: {n}. Папка: {s}. Пропущено: {n}
+Music Library Updated to version {n}	Музыкальная библиотека обновлена до версии {n}
+Music Library Version {n}. Song Count: {n}	Фонотека, версия {n}. Треков: {n}
+New Event Level: {s}	Новый уровень события: {s}
+New Daily Level: {s}	Новый уровень дня: {s}
+New Weekly Demon: {s}	Новый демон недели: {s}
+Mute <cg>{s}</c> in the <cy>moderation queue</c>? Reports still count, the account just gets no queue row.	Скрыть игрока <cg>{s}</c> из <cy>очереди на модерацию</c>?\nЖалобы по-прежнему будут учитываться, но аккаунт не появится в очереди.
+Name used by ID {n}	Это имя уже занято ID {n}
+New quests in: {s}	Новые задания через {t}
+New Daily Level in: {s}	Новый уровень дня через {t}
+New Weekly Demon in: {s}	Новый демон недели через {t}
+New Event Level in: {s}	Новое событие через {t}
+No death data for level {n} (v{n}).	Нет данных о смертях на уровне {n} (вер. {n}).
+No death data for level {n}.	Нет данных о смертях на уровне {n}.
+Notes {n}	Заметки: {n}
+In Editor: {s}	В редакторе: {t}
+Editor (C): {s}	С учётом копий: {t}
+Objects: {n}	Объектов: {n}
+Objects: {n} (Unlimited)	Объектов: {n} (без лимита)
+Objects: {n}/{n}	Объектов: {n}/{n}
+Open <cy>{s}</c> in your browser?	Открыть <cy>{s}</c> в браузере?
+Order: {n},{n}	Порядок: {n},{n}\n
+Page {n}	Страница {n}
+Platformer: {s}	Платформер: {s}
+Please wait {n} seconds before attempting to back up your account again.	Подожди {n} сек., прежде чем снова создавать резервную копию аккаунта.
+Please wait {n} seconds before attempting to sync your account again.	Подожди {n} сек., прежде чем снова синхронизировать аккаунт.
+Please wait {n} seconds before posting a new comment!	Подожди {n} с, прежде чем отправить ещё один комментарий!
+Please wait {n} seconds before posting a new update!	Подожди {n} сек. перед публикацией новой записи!
+Position {n} empty.	Позиция {n} пуста.
+Position {n} saved.	Позиция {n} сохранена.
+R: {n} ({n}- / {n}+) {n} | +{n} | -{n} | +-{n} Req: {n}	Оц.: {n} ({n}- / {n}+)\n{n} | +{n} | -{n} | +-{n}\nЗапрос: {n}
+Removed {n} backup{s}	Удалено копий: {n}{p}
+Report {s} for:{s} False reports may result in action against your own account.	Жалоба на {s}. Причины:{s}\nЗа ложные жалобы к твоему аккаунту могут применить санкции.
+Reported {n}	Жалобы: {n}
+Req: {n}	Запрос: {n}
+Requested download for {n} SFX. Missing files will be fetched in the background.	Запрошено звуков для скачивания: {n}. Недостающие файлы скачаются в фоновом режиме.
+Rev. {n}	Ред. {n}
+Rev: {n}	Версия: {n}
+SFX Library Updated to version {n}	Библиотека звуков обновлена до версии {n}
+SFX Library Version {n}. SFX Count: {n}	Звуки, версия {n}. Всего: {n}
+SFX {n}	Звук {n}
+Save {n}	Сохранить {n}
+Saved with this level: {n}/{n} entries	Сохранено с уровнем: {n}/{n} записей
+Session {n} / {n}{s}{s}	Сессия {n} / {n}{s}{s}
+Session {n}{s}{s}	Сессия {n}{s}{s}
+Setup Keyframe {n}	Ключевой кадр {n}
+Size: {n}/32MB. (Profile: {n}, Levels: {n})	Размер: {n}/32 МБ (профиль: {n}, уровни: {n})
+Slot {n} loaded	Слот {n} загружен
+Slot {n} saved	Слот {n} сохранён
+SongID: {n}	ID трека: {n}
+SongID: {n} Size: {n}MB	ID трека: {n}  Размер: {n} МБ
+Songs: {n} SFX: {n} Size: {s}	Треков: {n}  Звуков: {n}  Размер: {s}
+Sound pack #{n} was not found on the server. Uploaded as a new pack: <cy>{n}</c>	Набор звуков #{n} не найден на сервере.\nОпубликован новый набор с ID <cy>{n}</c>
+Sound pack uploaded. Pack ID: <cy>{n}</c>	Набор звуков опубликован.\nID набора: <cy>{n}</c>
+Sounds: {n}	Звуков: {n}
+Stop notifications from <cg>{s}</c>? You stay friends / followers. Unmute from the Muted tab in your friends list.	Отключить уведомления от <cg>{s}</c>?\nДружба и подписки сохранятся. Включить уведомления снова можно на вкладке «Без звука» в списке друзей.
+Sync failed. Error code: {n}	Сбой синхронизации. Код ошибки: {n}
+Take back the invite for <cy>{s}</c>?	Отозвать приглашение для <cy>{s}</c>?
+Thank you for logging in. You have now linked your account: <cg>{s}</c>	Вход выполнен. Спасибо!\nТеперь игра привязана к аккаунту:\n<cg>{s}</c>
+Thank you for registering. A confirmation email has been sent to your inbox <cy>{s}</c>. Please <cg>activate</c> your account.	Спасибо за регистрацию!\nМы отправили письмо на адрес <cy>{s}</c>.\nПерейди по ссылке в письме, чтобы <cg>активировать</c> аккаунт.
+There is a <cy>new</c> {s} available. Skip the current level and load the next?	Доступен <cy>новый</c> {r}.\nПропустить текущий уровень и загрузить следующий?
+There may or may not exist a <cy>shop</c> where you can <cl>buy</c> this <cg>{s}</c>.	Говорят, <cg>{a}</c> можно <cl>купить</c> в одном <cy>магазине</c>… Если он существует.
+This <cg>{s}</c> can be <cl>unlocked</c> in update <cy>2.21</c>.	Открыть <cg>{a}</c> можно будет в обновлении <cy>2.21</c>.
+This <cg>{s}</c> is <cl>unlocked</c> by default.	Ты получаешь <cg>{a}</c> <cl>с самого начала</c>.
+Time: {s}	Время: {s}
+To: {s}	Кому: {s}
+Total: {n}	Всего: {n}
+Unlock <cy>{n}</c> more <cg>{s}</c>, and you can collect this bonus.	Открой ещё <cy>{n}</c> <cg>{s}</c>, и сможешь забрать бонус.
+Unlock this {s} level for <cy>{n}</c> <cj>{s}</c>? {s}	Открыть {r} за <cy>{n}</c> <cj>{r}</c>?\n{s}
+Unlocked new {s}!	Награда: {i}!
+Unmute <cg>{s}</c>? They show up in the moderation queue again.	Вернуть игрока <cg>{s}</c> в очередь?\nЕго аккаунт снова появится в очереди на модерацию.
+Unnamed {n}	Без названия {n}
+Update #{n}	Обновление #{n}
+Uploaded: <cy>{s} ago</c> Updated: <cy>{s} ago</c>	Загружено: <cy>{s} назад</c>\nОбновлено: <cy>{s} назад</c>
+Use ID {s}	Использовать ID {s}
+Usually the limit is {n}, but you look a bit scary.	Обычно нужно {n}, но вид у тебя больно грозный.
+Version {n}{s}{s}	Версия {n}{s}{s}
+Version: {n}	Версия: {n}
+Viewed by {s} {s} ago	Просмотрел: {s}, {s} назад
+Weekly: {s}	Демон недели: {s}
+What kind of name is {s} anyway?	И что это вообще за имя такое — {s}?
+Who is<d030> <cr>{s}</c>?	Кто такой<d030> <cr>{s}</c>?
+You can <cl>buy</c> this <cg>{s}</c> at the <cp>Mechanic</c>!	Купи <cg>{a}</c> у <cp>Механика</c>!
+You can <cl>buy</c> this <cg>{s}</c> in the <cy>community shop</c>!	Купи <cg>{a}</c> в <cy>магазине сообщества</c>!
+You can <cl>buy</c> this <cg>{s}</c> in the <cy>diamond shop</c>!	Купи <cg>{a}</c> в <cy>алмазном магазине</c>!
+You can <cl>buy</c> this <cg>{s}</c> in the <cy>shop</c>!	Купи <cg>{a}</c> в <cy>магазине</c>!
+You can <cl>find</c> this <cg>{s}</c> in a secret <cy>chest</c>!	Ищи <cg>{a}</c> в тайном <cy>сундуке</c>!
+You can <cl>find</c> this <cg>{s}</c> in a special <cy>chest</c>!	Ищи <cg>{a}</c> в особом <cy>сундуке</c>!
+You cannot create more than <cy>{n}</c> custom objects.	Нельзя создать больше <cy>{n}</c> своих объектов.
+You have been <cg>banned</c> from making comments for: <cy>{s}</c>	Тебе <cg>запрещено</c> оставлять комментарии на срок: <cy>{s}</c>
+You have reached the max limit of <cg>{n}</c> objects. You can increase it to <cy>{n}</c>, but your level may become unstable on some devices, so it is recommended to stay below this limit. Levels with object count above this limit will display a <co>warning</c> when played online.	На уровне уже <cg>{n}</c> объектов. Можно поднять лимит до <cy>{n}</c>, но тогда на некоторых устройствах возможны сбои. Лучше не превышать этот предел. Если объектов больше, при запуске уровня из сети игроки увидят <co>предупреждение</c>.
+You have reached the upper max limit of <cg>{n}</c> objects. This limit can be removed completely, but it is <cr>not</c> recommended. Levels with object count above this limit will display a <co>warning</c> when played online. <cy>Unoptimized levels that use too many objects have a lower chance of being rated and featured.</c>	На уровне уже <cg>{n}</c> объектов. Лимит можно снять совсем, но мы этого <cr>не</c> рекомендуем. Если объектов больше, при запуске уровня из сети игроки увидят <co>предупреждение</c>.\n<cy>У неоптимизированных уровней с избытком объектов меньше шансов получить оценку и попасть в избранное.</c>
+You must collect <cy>{n}</c> <cl>Diamonds</c> before I can let you in the <cg>Shop</c>!	Сначала собери <cy>{n}</c> <cl>алмазов</c>, а уж потом я смогу пустить тебя в <cg>магазин</c>!
+You need <cl>{n}</c> more <cy>keys</c> to unlock this <cg>chest</c>	Чтобы открыть <cg>сундук</c>,\nнужно ещё ключей: <cl>{n}</c>.
+You need <cl>{n}</c> more <cy>keys</c> to unlock this {s}	Не хватает <cl>{n}</c> из нужных <cy>ключей</c>,\nчтобы открыть {s}
+You need a <cy>key</c> to unlock this {s}	Тебе нужен <cy>ключ</c>,\nчтобы открыть {s}
+You need an <cl>account</c> to {s}. You can create one for free in the <cy>main menu</c>.	Чтобы {r}, нужен <cl>аккаунт</c>.\nСоздать его можно бесплатно в <cy>главном меню</c>.
+You need to <cg>collect</c> {s} to verify the level!	Для проверки уровня нужно <cg>собрать</c> {s}!
+You need to <cl>collect</c> atleast <cy>{n} stars</c> to enable <cg>saving</c>.	Нужно <cl>собрать</c> не менее <cy>{n} звёзд</c>, чтобы открыть доступ к <cg>сохранению</c>.
+Zoom: {n}	Зум: {n}
+invited you {s} ago	пригласил тебя {s} назад
+reported directly x{n}	жалобы на аккаунт: x{n}
+score {n}	баллы: {n}
+v{n} {n} players {n} spots	Вер. {n}   Игроков: {n}   Точек: {n}
+{n} Day{s}	{n} дн.{p}
+{n} Hour{s}	{n} ч.{p}
+{n} KB	{n} КБ
+{n} Levels	Уровней: {n}
+{n} MB	{n} МБ
+{n} Member{s}	Участников: {n}{p}
+{n} Min	{n} мин
+{n} active	Активно: {n}
+{n} backup{s}, {s}	Копий: {n}{p}, {s}
+{n} day ago	{n} дн. назад
+{n} days ago	{n} дн. назад
+{n} day{s} left	Осталось дней: {n}{p}
+{n} folder{s} will be saved with this level	Вместе с уровнем сохранится папок: {n}{p}
+{n} hour ago	{n} ч назад
+{n} hours ago	{n} ч назад
+{n} hour{s} left	Осталось часов: {n}{p}
+{n} item{s}	материалов: {n}{p}
+{n} levels deleted!	Удалено уровней: {n}!
+{n} levels exported!	Экспортировано уровней: {n}!
+{n} levels imported!	Импортировано уровней: {n}!
+{n} members added	Добавлено участников: {n}
+{n} min left	Осталось {n} мин.
+{n} minute ago	{n} мин. назад
+{n} minutes ago	{n} мин. назад
+{n} month ago	{n} мес. назад
+{n} months ago	{n} мес. назад
+{n} of {n}	{n} из {n}
+{n} pts	{n} бал.
+{n} removed	Удалено: {n}
+{n} reporter{s}	авторов жалоб: {n}{p}
+{n} save{s} - {s}	Сохранений: {n}{p}  —  {s}
+{n} second ago	{n} сек. назад
+{n} seconds ago	{n} сек. назад
+{n} to {n} of {n}	{n}–{n} из {n}
+{n} year ago	{n} г. назад
+{n} years ago	{n} г. назад
+{n}-{n} of {n}	{n}-{n} из {n}
+{n}{s} result{s} for "{s}"	Найдено: {n}{s}{p} по запросу «{s}»
+{s} <cg>Creator Points:</c> {s}	{s}\n<cg>Очки создателя:</c> {s}
+{s} Help	{s}: справка
+{s} Library Version {n}. Song Count: {n}	Библиотека {s}, версия {n}. Треков: {n}
+{s} Original: <cy>{n}</c>	{s}\nОригинал: <cy>{n}</c>
+{s} Volume: {n}%	Громкость {s}: {n}%
+{s} added {s}	{s} добавил в чат игрока {s}
+{s} ago	{s} назад
+{s} by {s}	{s} от {s}
+{s} closed this conversation	{s} закрыл этот чат
+{s} has messages turned off.	{s} отключил личные сообщения.
+{s} invited {s}	{s} пригласил в чат игрока {s}
+{s} is now the owner	{s} теперь владелец чата
+{s} joined	{s} присоединился к чату
+{s} kicked {s}	{s} исключил из чата игрока {s}
+{s} left the group chat	{s} покинул групповой чат
+{s} made {s} the owner	{s} передал права владельца игроку {s}
+{s} only accepts messages from friends.	{s} принимает сообщения только от друзей.
+{s} renamed the group chat	{s} переименовал групповой чат
+{s} since <cy>{s}</c> ({s})	{s} с <cy>{s}</c>\n({s})
+{s} started this conversation as {s}	{s} открыл этот чат как {s}
+{s} the sneaky one...	Ну и хитрец же ты, {s}...
+{s} to <cl>unlock</c> this <cg>{s}</c>!	{s}, чтобы <cl>открыть</c> <cg>{s}</c>!
+{s} updated the description	{s} изменил описание
+{s} {s} Requested: <cy>{n}</c>	{s}\n{s} запрошено: <cy>{n}</c>
+{s}, please give up...	{s}, ну сдайся уже...
+{s}. <cl>Reason: {s}</c>	{s}.\n\n<cl>Причина: {s}</c>
+{s}s Levels	Уровни от {s}
+Unlock this {s} level for <cy>{n}</c> <cj>{s}</c>?	Открыть {r} за <cy>{n}</c> <cj>{r}</c>?

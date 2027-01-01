@@ -1,0 +1,573 @@
+# ID, заголовок, условие, полученное достижение, исходный заголовок уведомления
+geometry.ach.subzero.level001	Жми «Старт»!	Пройди «Press Start» в обычном режиме	Уровень «Press Start» пройден в обычном режиме	Press Start!
+geometry.ach.subzero.level002	Сбей их с ног!	Пройди «Nock Em» в обычном режиме	Уровень «Nock Em» пройден в обычном режиме	Nock Em!
+geometry.ach.subzero.level003	Упоение властью!	Пройди «Power Trip» в обычном режиме	Уровень «Power Trip» пройден в обычном режиме	Power Trip!
+geometry.ach.subzero.coins001	Идеальный старт	Собери все 3 секретные монеты на уровне «Press Start»	Все 3 секретные монеты на уровне «Press Start» собраны	Ultimate Press Start
+geometry.ach.subzero.coins002	Безупречный нокаут	Собери все 3 секретные монеты на уровне «Nock Em»	Все 3 секретные монеты на уровне «Nock Em» собраны	Ultimate Nock Em
+geometry.ach.subzero.coins003	Абсолютная власть	Собери все 3 секретные монеты на уровне «Power Trip»	Все 3 секретные монеты на уровне «Power Trip» собраны	Ultimate Power Trip
+geometry.ach.world.level001b	Так всё и началось…	Пройди «Payload» в обычном режиме	Уровень «Payload» пройден в обычном режиме	So it begins...
+geometry.ach.world.level002b	Впечатляет…	Пройди «Beast Mode» в обычном режиме	Уровень «Beast Mode» пройден в обычном режиме	Impressive...
+geometry.ach.world.level003b	Дальше — хуже…	Пройди «Machina» в обычном режиме	Уровень «Machina» пройден в обычном режиме	It gets worse...
+geometry.ach.world.level004b	Ты справишься!	Пройди «Years» в обычном режиме	Уровень «Years» пройден в обычном режиме	You got this!
+geometry.ach.world.level005b	На передовую!	Пройди «Frontlines» в обычном режиме	Уровень «Frontlines» пройден в обычном режиме	Get to the front!
+geometry.ach.world.level006b	Вот это жуть!	Пройди «Space Pirates» в обычном режиме	Уровень «Space Pirates» пройден в обычном режиме	That was spooky
+geometry.ach.world.level007b	Точный удар!	Пройди «Striker» в обычном режиме	Уровень «Striker» пройден в обычном режиме	Striker!
+geometry.ach.world.level008b	А помнишь?	Пройди «Embers» в обычном режиме	Уровень «Embers» пройден в обычном режиме	Member?
+geometry.ach.world.level009b	Раунд первый!	Пройди «Round 1» в обычном режиме	Уровень «Round 1» пройден в обычном режиме	Round One!
+geometry.ach.world.level010b	Мо-о-онстр!	Пройди «Monster Dance Off» в обычном режиме	Уровень «Monster Dance Off» пройден в обычном режиме	MOOOONSTER!
+geometry.ach.mdlevel01b	Семь морей!	Пройди «The Seven Seas» в обычном режиме	Уровень «The Seven Seas» пройден в обычном режиме	The Seven Seas!
+geometry.ach.mdlevel02b	Арена викингов!	Пройди «Viking Arena» в обычном режиме	Уровень «Viking Arena» пройден в обычном режиме	Viking Arena!
+geometry.ach.mdlevel03b	Летающие роботы!	Пройди «Airborne Robots» в обычном режиме	Уровень «Airborne Robots» пройден в обычном режиме	Airborne Robots!
+geometry.ach.level01a	Стереоудар	Пройди «Stereo Madness» в режиме тренировки	Уровень «Stereo Madness» пройден в режиме тренировки	Stereo Bump
+geometry.ach.level01b	Стереобезумие!	Пройди «Stereo Madness» в обычном режиме	Уровень «Stereo Madness» пройден в обычном режиме	Stereo Madness!
+geometry.ach.level02a	Уже в пути	Пройди «Back On Track» в режиме тренировки	Уровень «Back On Track» пройден в режиме тренировки	On my way
+geometry.ach.level02b	Снова в строю!	Пройди «Back On Track» в обычном режиме	Уровень «Back On Track» пройден в обычном режиме	Back On Track!
+geometry.ach.level03a	Белый медведь	Пройди «Polargeist» в режиме тренировки	Уровень «Polargeist» пройден в режиме тренировки	Polarbear
+geometry.ach.level03b	Полярный дух!	Пройди «Polargeist» в обычном режиме	Уровень «Polargeist» пройден в обычном режиме	Polargeist!
+geometry.ach.level04a	В горле пересохло	Пройди «Dry Out» в режиме тренировки	Уровень «Dry Out» пройден в режиме тренировки	Dehydrated
+geometry.ach.level04b	Всё высохло!	Пройди «Dry Out» в обычном режиме	Уровень «Dry Out» пройден в обычном режиме	Dry Out!
+geometry.ach.level05a	Все ваши базы…	Пройди «Base After Base» в режиме тренировки	Уровень «Base After Base» пройден в режиме тренировки	All your base...
+geometry.ach.level05b	База за базой!	Пройди «Base After Base» в обычном режиме	Уровень «Base After Base» пройден в обычном режиме	Base After Base!
+geometry.ach.level06a	Держись!	Пройди «Cant Let Go» в режиме тренировки	Уровень «Cant Let Go» пройден в режиме тренировки	Hold on
+geometry.ach.level06b	Не отпускай!	Пройди «Cant Let Go» в обычном режиме	Уровень «Cant Let Go» пройден в обычном режиме	Cant Let Go!
+geometry.ach.level07a	Прыг-скок…	Пройди «Jumper» в режиме тренировки	Уровень «Jumper» пройден в режиме тренировки	Hop Hop...
+geometry.ach.level07b	Прыгун!	Пройди «Jumper» в обычном режиме	Уровень «Jumper» пройден в обычном режиме	Jumper!
+geometry.ach.level08a	Тик-так	Пройди «Time Machine» в режиме тренировки	Уровень «Time Machine» пройден в режиме тренировки	Tick Tock
+geometry.ach.level08b	Машина времени!	Пройди «Time Machine» в обычном режиме	Уровень «Time Machine» пройден в обычном режиме	Time Machine!
+geometry.ach.level09a	По кругу	Пройди «Cycles» в режиме тренировки	Уровень «Cycles» пройден в режиме тренировки	Loops
+geometry.ach.level09b	Циклы!	Пройди «Cycles» в обычном режиме	Уровень «Cycles» пройден в обычном режиме	Cycles!
+geometry.ach.level10a	Шаг по Y	Пройди «xStep» в режиме тренировки	Уровень «xStep» пройден в режиме тренировки	yStep
+geometry.ach.level10b	Шаг по X!	Пройди «xStep» в обычном режиме	Уровень «xStep» пройден в обычном режиме	xStep!
+geometry.ach.level11a	В ритме фанка	Пройди «Clutterfunk» в режиме тренировки	Уровень «Clutterfunk» пройден в режиме тренировки	Funky
+geometry.ach.level11b	Фанковый хаос!	Пройди «Clutterfunk» в обычном режиме	Уровень «Clutterfunk» пройден в обычном режиме	Clutterfunk!
+geometry.ach.level12a	Теория чего-нибудь	Пройди «Theory of Everything» в режиме тренировки	Уровень «Theory of Everything» пройден в режиме тренировки	Theory of Something
+geometry.ach.level12b	Теория всего!	Пройди «Theory of Everything» в обычном режиме	Уровень «Theory of Everything» пройден в обычном режиме	Theory of Everything!
+geometry.ach.level13a	Время электро	Пройди «Electroman Adventures» в режиме тренировки	Уровень «Electroman Adventures» пройден в режиме тренировки	Electro Time
+geometry.ach.level13b	Приключения Электромэна!	Пройди «Electroman Adventures» в обычном режиме	Уровень «Electroman Adventures» пройден в обычном режиме	Electroman Adventures!
+geometry.ach.level14a	Идём в клуб	Пройди «Clubstep» в режиме тренировки	Уровень «Clubstep» пройден в режиме тренировки	Clubbin
+geometry.ach.level14b	Клабстеп!	Пройди «Clubstep» в обычном режиме	Уровень «Clubstep» пройден в обычном режиме	Clubstep!
+geometry.ach.level15a	Электроманьяк	Пройди «Electrodynamix» в режиме тренировки	Уровень «Electrodynamix» пройден в режиме тренировки	Electromaniac
+geometry.ach.level15b	Электродинамика!	Пройди «Electrodynamix» в обычном режиме	Уровень «Electrodynamix» пройден в обычном режиме	Electrodynamix!
+geometry.ach.level16a	Шестиугольнее некуда	Пройди «Hexagon Force» в режиме тренировки	Уровень «Hexagon Force» пройден в режиме тренировки	Hexagonest
+geometry.ach.level16b	Сила шестиугольника!	Пройди «Hexagon Force» в обычном режиме	Уровень «Hexagon Force» пройден в обычном режиме	Hexagon Force!
+geometry.ach.level17a	Сила взрыва	Пройди «Blast Processing» в режиме тренировки	Уровень «Blast Processing» пройден в режиме тренировки	Blast Power
+geometry.ach.level17b	Взрывное ускорение!	Пройди «Blast Processing» в обычном режиме	Уровень «Blast Processing» пройден в обычном режиме	Blast Processing!
+geometry.ach.level18a	Вторая теория	Пройди «Theory of Everything 2» в режиме тренировки	Уровень «Theory of Everything 2» пройден в режиме тренировки	Second Theory
+geometry.ach.level18b	Теория всего 2!	Пройди «Theory of Everything 2» в обычном режиме	Уровень «Theory of Everything 2» пройден в обычном режиме	Theory of Everything 2!
+geometry.ach.level19a	Воин геометрии	Пройди «Geometrical Dominator» в режиме тренировки	Уровень «Geometrical Dominator» пройден в режиме тренировки	Geometry Warrior
+geometry.ach.level19b	Властелин геометрии!	Пройди «Geometrical Dominator» в обычном режиме	Уровень «Geometrical Dominator» пройден в обычном режиме	Geometrical Dominator!
+geometry.ach.level20a	Жив и на свободе	Пройди «Deadlocked» в режиме тренировки	Уровень «Deadlocked» пройден в режиме тренировки	Living Open
+geometry.ach.level20b	Мёртвая хватка!	Пройди «Deadlocked» в обычном режиме	Уровень «Deadlocked» пройден в обычном режиме	Deadlocked!
+geometry.ach.level21a	Рывок пальцем	Пройди «Fingerdash» в режиме тренировки	Уровень «Fingerdash» пройден в режиме тренировки	Fingerdash
+geometry.ach.level21b	Рывок пальцем!	Пройди «Fingerdash» в обычном режиме	Уровень «Fingerdash» пройден в обычном режиме	Fingerdash!
+geometry.ach.level22a	Ешь. Спи. Мчись. И снова.	Пройди «Dash» в режиме тренировки	Уровень «Dash» пройден в режиме тренировки	Eat. Sleep. Dash. Repeat.
+geometry.ach.level22b	Рывок!	Пройди «Dash» в обычном режиме	Уровень «Dash» пройден в обычном режиме	Dash!
+geometry.ach.tower01	Башня	Пройди 1-й уровень Башни	1-й уровень Башни пройден	The Tower
+geometry.ach.tower02	Канализация	Пройди 2-й уровень Башни	2-й уровень Башни пройден	The Sewers
+geometry.ach.tower03	Подвал	Пройди 3-й уровень Башни	3-й уровень Башни пройден	The Cellar
+geometry.ach.tower04	Тайная пещера	Пройди 4-й уровень Башни	4-й уровень Башни пройден	The Secret Hollow
+geometry.ach.tower01Coin	Я тебя вижу	Собери все 3 секретные монеты на 1-м уровне Башни	Собраны все 3 секретные монеты на 1-м уровне Башни	I See You
+geometry.ach.tower02Coin	Йо-хо-хо, дружище!	Собери все 3 секретные монеты на 2-м уровне Башни	Собраны все 3 секретные монеты на 2-м уровне Башни	Ahar, matey!
+geometry.ach.tower03Coin	Рад встрече!	Собери все 3 секретные монеты на 3-м уровне Башни	Собраны все 3 секретные монеты на 3-м уровне Башни	Well Met!
+geometry.ach.tower04Coin	ОБНАРУЖЕНО ВТОРЖЕНИЕ	Собери все 3 секретные монеты на 4-м уровне Башни	Собраны все 3 секретные монеты на 4-м уровне Башни	INTRUSION DETECTED
+geometry.ach.insane01	Назад пути нет	Пройди 5 рейтинговых уровней «Инсейн» в обычном режиме	В обычном режиме пройдено 5 рейтинговых уровней «Инсейн»	No Turning Back
+geometry.ach.insane02	Решимость	Пройди 10 рейтинговых уровней «Инсейн» в обычном режиме	В обычном режиме пройдено 10 рейтинговых уровней «Инсейн»	Resolve
+geometry.ach.insane03	На грани безумия	Пройди 25 рейтинговых уровней «Инсейн» в обычном режиме	В обычном режиме пройдено 25 рейтинговых уровней «Инсейн»	Edge of Madness
+geometry.ach.insane04	Схожу с ума	Пройди 50 рейтинговых уровней «Инсейн» в обычном режиме	В обычном режиме пройдено 50 рейтинговых уровней «Инсейн»	Growing Insane
+geometry.ach.insane05	Безумие!	Пройди 75 рейтинговых уровней «Инсейн» в обычном режиме	В обычном режиме пройдено 75 рейтинговых уровней «Инсейн»	InsanitY
+geometry.ach.insane06	Разум на паузе	Пройди 100 рейтинговых уровней «Инсейн» в обычном режиме	В обычном режиме пройдено 100 рейтинговых уровней «Инсейн»	Sanity Pending
+geometry.ach.insane07	Я слышу голоса	Пройди 200 рейтинговых уровней «Инсейн» в обычном режиме	В обычном режиме пройдено 200 рейтинговых уровней «Инсейн»	I hear voices
+geometry.ach.insane08	Голова раскалывается	Пройди 300 рейтинговых уровней «Инсейн» в обычном режиме	В обычном режиме пройдено 300 рейтинговых уровней «Инсейн»	My head hurts
+geometry.ach.insane09	Да ты с ума сошёл!	Пройди 400 рейтинговых уровней «Инсейн» в обычном режиме	В обычном режиме пройдено 400 рейтинговых уровней «Инсейн»	You are INSANE
+geometry.ach.insane10	За гранью безумия	Пройди 500 рейтинговых уровней «Инсейн» в обычном режиме	В обычном режиме пройдено 500 рейтинговых уровней «Инсейн»	Beyond Insanity
+geometry.ach.demon01	Чудеса реакции	Пройди демона в обычном режиме	Демон пройден в обычном режиме	Reflex Champion
+geometry.ach.demon02	Охотник на демонов	Пройди 2 уровня сложности «Демон» в обычном режиме	В обычном режиме пройдено 2 уровня сложности «Демон»	Demon Chaser
+geometry.ach.demon03	Тот самый	Пройди 3 уровня сложности «Демон» в обычном режиме	В обычном режиме пройдено 3 уровня сложности «Демон»	The One
+geometry.ach.demon04	Повелитель демонов	Пройди 4 уровня сложности «Демон» в обычном режиме	В обычном режиме пройдено 4 уровня сложности «Демон»	Demon Master
+geometry.ach.demon05	Демонический страж	Пройди 5 демонов в обычном режиме	В обычном режиме пройдено 5 демонов	Demonic Guardian
+geometry.ach.demon06	Демонический сверхразум	Пройди 10 демонов в обычном режиме	В обычном режиме пройдено 10 демонов	Demonic Overmind
+geometry.ach.demon07	Мастер тайминга	Пройди 15 демонов в обычном режиме	В обычном режиме пройдено 15 демонов	Master of Timing
+geometry.ach.demon08	Тебя не остановить!	Пройди 20 демонов в обычном режиме	В обычном режиме пройдено 20 демонов	Unstoppable!
+geometry.ach.demon09	Чертовски вкусно!	Пройди 30 демонов в обычном режиме	В обычном режиме пройдено 30 демонов	Demolicious!
+geometry.ach.demon10	Давай посложнее!	Пройди 40 демонов в обычном режиме	В обычном режиме пройдено 40 демонов	Give me a CHALLENGE!
+geometry.ach.demon11	Смерть с косой	Пройди 50 демонов в обычном режиме	В обычном режиме пройдено 50 демонов	Grim Reaper
+geometry.ach.demon12	Страх тебе неведом	Пройди 60 демонов в обычном режиме	В обычном режиме пройдено 60 демонов	You fear nothing
+geometry.ach.demon13	Сам чёрт не угонится	Пройди 70 демонов в обычном режиме	В обычном режиме пройдено 70 демонов	Like the devil
+geometry.ach.demon14	Демон скорости	Пройди 80 демонов в обычном режиме	В обычном режиме пройдено 80 демонов	Speed Demon
+geometry.ach.demon15	Девять кругов ада	Пройди 90 демонов в обычном режиме	В обычном режиме пройдено 90 демонов	9 circles of hell
+geometry.ach.demon16	Ну когда же конец?	Пройди 100 демонов в обычном режиме	В обычном режиме пройдено 100 демонов	Is it over yet?
+geometry.ach.demon17	Сверхзвуковая скорость	Пройди 120 демонов в обычном режиме	В обычном режиме пройдено 120 демонов	Supersonic speed
+geometry.ach.demon18	Мастер прямого полёта	Пройди 140 демонов в обычном режиме	В обычном режиме пройдено 140 демонов	Straight fly master
+geometry.ach.demon19	Рви и кромсай!	Пройди 160 демонов в обычном режиме	В обычном режиме пройдено 160 демонов	RIP AND TEAR
+geometry.ach.demon20	Пройди их всех!	Пройди 180 демонов в обычном режиме	В обычном режиме пройдено 180 демонов	Gotta beat them all
+geometry.ach.demon21	Сделка с дьяволом	Пройди 200 демонов в обычном режиме	В обычном режиме пройдено 200 демонов	Deal with the devil
+geometry.ach.demon22	Это кошмар!	Пройди 225 демонов в обычном режиме	В обычном режиме пройдено 225 демонов	This is a nightmare
+geometry.ach.demon23	Избранный	Пройди 250 демонов в обычном режиме	В обычном режиме пройдено 250 демонов	The Chosen One
+geometry.ach.demon24	Вот это бойня!	Пройди 300 демонов в обычном режиме	В обычном режиме пройдено 300 демонов	What a bloodbath
+geometry.ach.demon25	Демон Тарсорадо	Пройди 350 демонов в обычном режиме	В обычном режиме пройдено 350 демонов	Tarsorado Demon
+geometry.ach.demon26	Неутолимая жажда крови	Пройди 400 демонов в обычном режиме	В обычном режиме пройдено 400 демонов	Insatiable bloodlust
+geometry.ach.demon27	Отличная игра! :)	Пройди 500 демонов в обычном режиме	В обычном режиме пройдено 500 демонов	GG! :)
+geometry.ach.mdcoin01	Мастер семи морей	Собери все 3 секретные монеты на уровне «The Seven Seas»	Все 3 секретные монеты на уровне «The Seven Seas» собраны	Ultimate Seven Seas
+geometry.ach.mdcoin02	Чемпион арены викингов	Собери все 3 секретные монеты на уровне «Viking Arena»	Все 3 секретные монеты на уровне «Viking Arena» собраны	Ultimate Viking Arena
+geometry.ach.mdcoin03	Ас воздушных роботов	Собери все 3 секретные монеты на уровне «Airborne Robots»	Все 3 секретные монеты на уровне «Airborne Robots» собраны	Ultimate Airborne Robots
+geometry.ach.demoncoin01	Мастер клабстепа	Собери все 3 секретные монеты на уровне «Clubstep»	Все 3 секретные монеты на уровне «Clubstep» собраны	Ultimate Clubstep
+geometry.ach.demoncoin02	Мастер теории всего 2	Собери все 3 секретные монеты на уровне «Theory of Everything 2»	Все 3 секретные монеты на уровне «Theory of Everything 2» собраны	Ultimate TOE2
+geometry.ach.demoncoin03	Мастер мёртвой хватки	Собери все 3 секретные монеты на уровне «Deadlocked»	Все 3 секретные монеты на уровне «Deadlocked» собраны	Ultimate Deadlocked
+geometry.ach.stars01	О, блестяшка!	Собери 100 звёзд	Собрано 100 звёзд	Oh, Shiny!
+geometry.ach.stars02	Больше звёзд!	Собери 200 звёзд	Собрано 200 звёзд	More Stars!
+geometry.ach.stars03	Звёздный маньяк	Собери 300 звёзд	Собрано 300 звёзд	Star Maniac
+geometry.ach.stars04	Мастер-коллекционер	Собери 400 звёзд	Собрано 400 звёзд	Master Collector
+geometry.ach.stars05	Эпический коллекционер	Собери 500 звёзд	Собрано 500 звёзд	Epic Collector
+geometry.ach.stars06	Легенда коллекционеров	Собери 600 звёзд	Собрано 600 звёзд	Epic Master Collector
+geometry.ach.stars07	Фабрика звёзд	Собери 700 звёзд	Собрано 700 звёзд	Star Factory
+geometry.ach.stars08	Звёздный свет	Собери 800 звёзд	Собрано 800 звёзд	Starshine
+geometry.ach.stars09	Всё МОЁ!	Собери 900 звёзд	Собрано 900 звёзд	All MINE!
+geometry.ach.stars10	ЕЩЁ БЛЕСТЯШЕК!!!	Собери 1 000 звёзд	Собрано 1 000 звёзд	MORE SHINY!!!
+geometry.ach.stars11	И это все звёзды?	Собери 1 500 звёзд	Собрано 1 500 звёзд	Was that all of them?
+geometry.ach.stars12	Тук-тук! Кто там? ЗВЁЗДЫ!	Собери 2 000 звёзд	Собрано 2 000 звёзд	Knock knock. Who's there? STARS!
+geometry.ach.stars13	А они тёпленькие…	Собери 2 500 звёзд	Собрано 2 500 звёзд	These are pretty warm...
+geometry.ach.stars14	Да они же ГОРЯЧИЕ!	Собери 3 000 звёзд	Собрано 3 000 звёзд	They are REALLY warm!
+geometry.ach.stars15	АЙ, ЖЖЁТ!!	Собери 3 500 звёзд	Собрано 3 500 звёзд	IT BURNS!!
+geometry.ach.stars16	ААААААААА!	Собери 4 000 звёзд	Собрано 4 000 звёзд	GAAAAAAAAAH!
+geometry.ach.stars17	Опять за звёзды?	Собери 4 500 звёзд	Собрано 4 500 звёзд	More Star Achievements?
+geometry.ach.stars18	Мне собрать 5 000?!	Собери 5 000 звёзд	Собрано 5 000 звёзд	You want me to collect 5,000!?
+geometry.ach.stars19	Продать их, что ли?	Собери 5 500 звёзд	Собрано 5 500 звёзд	I should sell these
+geometry.ach.stars20	Зачем столько?	Собери 6 000 звёзд	Собрано 6 000 звёзд	Why so many?
+geometry.ach.stars21	Не видать тебе звёзд!	Собери 6 500 звёзд	Собрано 6 500 звёзд	No Stars for You!
+geometry.ach.stars22	Все звёзды — мои!	Собери 7 000 звёзд	Собрано 7 000 звёзд	All Stars Are My Stars
+geometry.ach.stars23	Последний приз за звёзды	Собери 7 500 звёзд	Собрано 7 500 звёзд	This is the Last Star Achievement
+geometry.ach.stars24	Шучу, есть ещё!	Собери 8 000 звёзд	Собрано 8 000 звёзд	Just Kidding, There Are More
+geometry.ach.stars25	Вроде собрал все звёзды	Собери 9 000 звёзд	Собрано 9 000 звёзд	I Think I Got All the Stars
+geometry.ach.stars26	А нет, вон ещё!	Собери 10 000 звёзд	Собрано 10 000 звёзд	Nope, Found More Over There
+geometry.ach.stars27	Погоди, это ещё не всё!	Собери 12 000 звёзд	Собрано 12 000 звёзд	But Wait, There's Even More!
+geometry.ach.stars28	ХВАТИТ, УМОЛЯЮ!	Собери 14 000 звёзд	Собрано 14 000 звёзд	PLEASE NO MORE!!!!!
+geometry.ach.stars29	Ещё найдутся, дружище	Собери 16 000 звёзд	Собрано 16 000 звёзд	There's Always More, My Friend
+geometry.ach.stars30	Тянись к звёздам	Собери 18 000 звёзд	Собрано 18 000 звёзд	Aim for the stars
+geometry.ach.stars31	Мечта сбылась!	Собери 20 000 звёзд	Собрано 20 000 звёзд	Wish Come True!
+geometry.ach.stars32	Звёзды сошлись	Собери 22 500 звёзд	Собрано 22 500 звёзд	The Stars Align
+geometry.ach.stars33	СУПЕРЗВЕЗДА	Собери 25 000 звёзд	Собрано 25 000 звёзд	SUPERSTAR
+geometry.ach.moons01	Маленький шаг для игрока…	Собери 100 лун	Собрано 100 лун	One small step for player
+geometry.ach.moons02	Хьюстон, у нас проблема	Собери 200 лун	Собрано 200 лун	Houston, we have a problem
+geometry.ach.moons03	Это Луна?	Собери 300 лун	Собрано 300 лун	Is this the moon?
+geometry.ach.moons04	Точно, это Луна!	Собери 400 лун	Собрано 400 лун	This is the moon alright
+geometry.ach.moons05	Тёмная сторона Луны?	Собери 500 лун	Собрано 500 лун	Dark side of the moon?
+geometry.ach.moons06	Не-а, просто Луна	Собери 600 лун	Собрано 600 лун	Nope, just the moon
+geometry.ach.moons07	Так вот они какие, луны?	Собери 700 лун	Собрано 700 лун	Moons are like this?
+geometry.ach.moons08	А говорили, она из сыра	Собери 800 лун	Собрано 800 лун	They told me it was made of cheese
+geometry.ach.moons09	Унеси меня на Луну	Собери 900 лун	Собрано 900 лун	Fly me to the moon
+geometry.ach.moons10	Привык ты к звёздам	Собери 1 000 лун	Собрано 1 000 лун	You're too used to stars
+geometry.ach.moons11	А мне звёзды милее	Собери 1 500 лун	Собрано 1 500 лун	Maybe I like stars more
+geometry.ach.moons12	А когда звёзд не дают?	Собери 2 000 лун	Собрано 2 000 лун	Okay, when do you not get stars?
+geometry.ach.moons13	Когда Луна посинеет	Собери 2 500 лун	Собрано 2 500 лун	Once in a blue moon
+geometry.ach.moons14	Или в полнолуние	Собери 3 000 лун	Собрано 3 000 лун	Or on a full moon
+geometry.ach.moons15	Оборотни вышли на охоту	Собери 3 500 лун	Собрано 3 500 лун	The werewolves are out
+geometry.ach.moons16	Так теперь в моде луны?	Собери 4 000 лун	Собрано 4 000 лун	So moons are the new thing
+geometry.ach.moons17	Луна… Что-то знакомое	Собери 4 500 лун	Собрано 4 500 лун	I've heard of a moon before
+geometry.ach.moons18	Луна смерти	Собери 5 000 лун	Собрано 5 000 лун	Death Moon
+geometry.ach.moons19	В режиме платформера!	Собери 5 500 лун	Собрано 5 500 лун	It's gotta be Platformer
+geometry.ach.moons20	Платформер — это моё!	Собери 6 000 лун	Собрано 6 000 лун	Yeah, Platformer is my thing
+geometry.ach.moons21	А луны ничего так	Собери 6 500 лун	Собрано 6 500 лун	Moons are kinda neat
+geometry.ach.moons22	Мне нравятся луны	Собери 7 000 лун	Собрано 7 000 лун	I like moons
+geometry.ach.moons23	Луны > звёзды	Собери 7 500 лун	Собрано 7 500 лун	Moons > Stars
+geometry.ach.moons24	Обожаю луны!	Собери 8 000 лун	Собрано 8 000 лун	I love moons!
+geometry.ach.moons25	Мы украдём Луну!	Собери 9 000 лун	Собрано 9 000 лун	We are going to steal the moon
+geometry.ach.moons26	…и скачок для человечества	Собери 10 000 лун	Собрано 10 000 лун	One giant leap for mankind
+geometry.ach.coins01	Монеты?!	Собери 5 секретных монет	Собрано 5 секретных монет	Coins?!
+geometry.ach.coins02	Может, за тем блоком?	Собери 10 секретных монет	Собрано 10 секретных монет	Maybe behind that block?
+geometry.ach.coins03	Мне… нужно… ЕЩЁ!	Собери 15 секретных монет	Собрано 15 секретных монет	I.. Need... MORE!
+geometry.ach.coins04	Хотим её!	Собери 20 секретных монет	Собрано 20 секретных монет	We wants it!
+geometry.ach.coins05	Нужна она нам!	Собери 25 секретных монет	Собрано 25 секретных монет	We needs it!
+geometry.ach.coins06	Прелесть будет нашей!	Собери 30 секретных монет	Собрано 30 секретных монет	Must have the precious
+geometry.ach.coins07	Они украли её у нас!	Собери 35 секретных монет	Собрано 35 секретных монет	They stole it from us!
+geometry.ach.coins08	Где она?! Где она?!	Собери 40 секретных монет	Собрано 40 секретных монет	Where is it?! Where is it?!
+geometry.ach.coins09	Вор! Вор! Вор!	Собери 45 секретных монет	Собрано 45 секретных монет	Thief, thief, thief!
+geometry.ach.coins10	Моя прелесть…	Собери 50 секретных монет	Собрано 50 секретных монет	My Precious...
+geometry.ach.coins11	Есть ещё?!	Собери 55 секретных монет	Собрано 55 секретных монет	There's more!?
+geometry.ach.coins12	А вот и она, под камнем!	Собери 60 секретных монет	Собрано 60 секретных монет	Found it under a rock!
+geometry.ach.coins13	Не такая уж и секретная	Собери 65 секретных монет	Собрано 65 секретных монет	Not so secret
+geometry.ach.coins14	Тайн больше нет!	Собери 70 секретных монет	Собрано 70 секретных монет	Nothing is secret!
+geometry.ach.coins15	Кто нашёл — того и клад!	Собери 75 секретных монет	Собрано 75 секретных монет	Finders Keepers!
+geometry.ach.coins16	Золотое правило	Собери 80 секретных монет	Собрано 80 секретных монет	The Golden Rule
+geometry.ach.coins17	Робин Гуд	Собери 85 секретных монет	Собрано 85 секретных монет	Robin Hood
+geometry.ach.coins18	Искатель	Собери 90 секретных монет	Собрано 90 секретных монет	The Finder
+geometry.ach.coins19	Сборщик налогов	Собери 95 секретных монет	Собрано 95 секретных монет	Tax Collector
+geometry.ach.coins20	Королевская сокровищница	Собери 100 секретных монет	Собрано 100 секретных монет	The King's Vault
+geometry.ach.coins21	А они тяжёленькие	Собери 105 секретных монет	Собрано 105 секретных монет	These are pretty heavy
+geometry.ach.coins22	Куда мне всё это деть?	Собери 110 секретных монет	Собрано 110 секретных монет	Where do I even put this?
+geometry.ach.coins23	Ну правда, хватит!	Собери 115 секретных монет	Собрано 115 секретных монет	Seriously, enough!
+geometry.ach.coins24	Оставь и нам немного!	Собери 120 секретных монет	Собрано 120 секретных монет	Leave some for the rest of us!
+geometry.ach.coins25	Ненасытная жадность	Собери 130 секретных монет	Собрано 130 секретных монет	Insatiable Greed
+geometry.ach.coins26	Богатеем!	Собери 140 секретных монет	Собрано 140 секретных монет	Getting rich
+geometry.ach.coins27	Тебе всё мало…	Собери 150 секретных монет	Собрано 150 секретных монет	Never enough with you...
+geometry.ach.coins28	Монета всех монет	Собери 160 секретных монет	Собрано 160 секретных монет	Ultimate Coin
+geometry.ach.usercoins01	Это ещё что такое?!	Собери 1 монету игрока	Собрана первая монета игрока!	What are those!?
+geometry.ach.usercoins02	Путь начинается…	Собери 10 монет игроков	Собрано 10 монет игроков	The journey begins...
+geometry.ach.usercoins03	Не могу остановиться!	Собери 20 монет игроков	Собрано 20 монет игроков	I can't stop!
+geometry.ach.usercoins04	Мам, неси камеру!!!	Собери 30 монет игроков	Собрано 30 монет игроков	Mom, get the camera!!!
+geometry.ach.usercoins05	Да я богач!	Собери 40 монет игроков	Собрано 40 монет игроков	I feel rich!
+geometry.ach.usercoins06	Что бы купить…	Собери 50 монет игроков	Собрано 50 монет игроков	What to buy...
+geometry.ach.usercoins07	Давай я заплачу	Собери 60 монет игроков	Собрано 60 монет игроков	i'll get that for you
+geometry.ach.usercoins08	Проще простого	Собери 70 монет игроков	Собрано 70 монет игроков	Piece of cake
+geometry.ach.usercoins09	Нужна лодка побольше	Собери 80 монет игроков	Собрано 80 монет игроков	We're gonna need a bigger boat
+geometry.ach.usercoins10	Монетки есть?	Собери 90 монет игроков	Собрано 90 монет игроков	Got coins?
+geometry.ach.usercoins11	Не многовато ли тебе?	Собери 100 монет игроков	Собрано 100 монет игроков	So... greed much?
+geometry.ach.usercoins12	ВСЕ МОНЕТЫ СОБРАНЫ!	Собери 110 монет игроков	Собрано 110 монет игроков	MAX COINS!
+geometry.ach.usercoins13	Да шучу я…	Собери 120 монет игроков	Собрано 120 монет игроков	Just kidding...
+geometry.ach.usercoins14	Вроде ещё одна осталась	Собери 130 монет игроков	Собрано 130 монет игроков	I think there's one left
+geometry.ach.usercoins15	Откуда они у тебя?	Собери 140 монет игроков	Собрано 140 монет игроков	Where did you get those?
+geometry.ach.usercoins16	Сколько блестяшек…	Собери 150 монет игроков	Собрано 150 монет игроков	So many shinies...
+geometry.ach.usercoins17	Уровень силы растёт	Собери 160 монет игроков	Собрано 160 монет игроков	Power level increasing
+geometry.ach.usercoins18	Ловец монет высшей лиги	Собери 170 монет игроков	Собрано 170 монет игроков	Ultra mega coin catcher
+geometry.ach.usercoins19	Монета… Конфета?	Собери 180 монет игроков	Собрано 180 монет игроков	Something that rhymes with coin
+geometry.ach.usercoins20	Когда тебе хватит?	Собери 190 монет игроков	Собрано 190 монет игроков	Will you ever be satisfied?
+geometry.ach.usercoins21	Уровень «Супержадина»	Собери 200 монет игроков	Собрано 200 монет игроков	Level up! Ultra Greedy...
+geometry.ach.usercoins22	Тут шутка про монеты	Собери 225 монет игроков	Собрано 225 монет игроков	Something funny about coins
+geometry.ach.usercoins23	Кто их чеканит?	Собери 250 монет игроков	Собрано 250 монет игроков	Who makes these?
+geometry.ach.usercoins24	Ещё монеты! Где приз?	Собери 300 монет игроков	Собрано 300 монет игроков	More coins, give reward
+geometry.ach.usercoins25	Много монет, очень вау	Собери 350 монет игроков	Собрано 350 монет игроков	Much coin, very wow
+geometry.ach.usercoins26	У кого столько монет?	Собери 425 монет игроков	Собрано 425 монет игроков	Who has this many coins?
+geometry.ach.usercoins27	Всё, хватит!	Собери 500 монет игроков	Собрано 500 монет игроков	Enough is enough
+geometry.ach.usercoins28	Хватит собирать монеты	Собери 600 монет игроков	Собрано 600 монет игроков	Stop collecting coins
+geometry.ach.usercoins29	Ну зачем все монетки?!	Собери 700 монет игроков	Собрано 700 монет игроков	Y u take all coin?
+geometry.ach.usercoins30	А можно мне немного?	Собери 800 монет игроков	Собрано 800 монет игроков	Can I have some?
+geometry.ach.usercoins31	Ура! Все монеты твои!	Собери 900 монет игроков	Собрано 900 монет игроков	Congratulations, you have them all!
+geometry.ach.usercoins32	И снова все твои! :O	Собери 1 000 монет игроков	Собрано 1 000 монет игроков	You have them all again! :O
+geometry.ach.usercoins33	Опять шучу!	Собери 1 200 монет игроков	Собрано 1 200 монет игроков	Just kidding again!
+geometry.ach.usercoins34	Обратная сторона медали	Собери 1 400 монет игроков	Собрано 1 400 монет игроков	The other side of the coin
+geometry.ach.usercoins35	Всего один бросок монеты	Собери 1 600 монет игроков	Собрано 1 600 монет игроков	Just a coin toss away
+geometry.ach.usercoins36	Всемогущий доллар	Собери 1 800 монет игроков	Собрано 1 800 монет игроков	Almighty dollar
+geometry.ach.usercoins37	Развлекайся, малыш!	Собери 2 000 монет игроков	Собрано 2 000 монет игроков	Have fun, kid!
+geometry.ach.usercoins38	Пятачок да гривенник	Собери 2 300 монет игроков	Собрано 2 300 монет игроков	Nickel and dime
+geometry.ach.usercoins39	Орёл или решка?	Собери 2 600 монет игроков	Собрано 2 600 монет игроков	Heads or tails
+geometry.ach.usercoins40	Шикуем!	Собери 3 000 монет игроков	Собрано 3 000 монет игроков	Swag
+geometry.ach.mappacks01	Прыгай, Форрест, прыгай!	Пройди маппак	Маппак пройден	Jump, Forrest, jump
+geometry.ach.mappacks02	Права на ошибку нет	Пройди 5 маппаков	Пройдено 5 маппаков	Failure is not an option
+geometry.ach.mappacks03	Мастер маппаков	Пройди 10 маппаков	Пройдено 10 маппаков	Map Packer
+geometry.ach.mappacks04	Пакуемся!	Пройди 15 маппаков	Пройдено 15 маппаков	Pack it up
+geometry.ach.mappacks05	Полный комплект	Пройди 20 маппаков	Пройдено 20 маппаков	Package Complete
+geometry.ach.mappacks06	Ты пакуй, я пройду	Пройди 25 маппаков	Пройдено 25 маппаков	You pack, I complete
+geometry.ach.mappacks07	Меня не остановить!	Пройди 30 маппаков	Пройдено 30 маппаков	I R Unstoppable!
+geometry.ach.mappacks08	Ха, и это маппак?	Пройди 35 маппаков	Пройдено 35 маппаков	Hah, you call that a pack?
+geometry.ach.mappacks09	40? Неплохо…	Пройди 40 маппаков	Пройдено 40 маппаков	40, not bad...
+geometry.ach.mappacks10	Ха! Что дальше?	Пройди 45 маппаков	Пройдено 45 маппаков	Ha! What now?
+geometry.ach.gauntlets01	Новое начало	Пройди гаунтлет	Гаунтлет пройден	A new beginning
+geometry.ach.gauntlets02	Перчатка Бесконечности	Пройди 5 гаунтлетов	Пройдено 5 гаунтлетов	The Infinity Gauntlet
+geometry.ach.gauntlets03	Бросаю перчатку!	Пройди 10 гаунтлетов	Пройдено 10 гаунтлетов	Throw down the gauntlet
+geometry.ach.gauntlets04	Версия 2.1 пройдена	Пройди 15 гаунтлетов	Пройдено 15 гаунтлетов	2.1 Complete
+geometry.ach.daily01	Ну и денёк…	Пройди уровень дня в обычном режиме	Уровень дня пройден в обычном режиме	What a day...
+geometry.ach.daily02	Ни дня без рывка	Пройди 25 уровней дня в обычном режиме	Пройдено 25 уровней дня в обычном режиме	Dashing on a daily basis
+geometry.ach.daily03	Мой хлеб насущный	Пройди 50 уровней дня в обычном режиме	Пройдено 50 уровней дня в обычном режиме	My daily bread
+geometry.ach.daily04	По уровню в день — и здоров!	Пройди 100 уровней дня в обычном режиме	Пройдено 100 уровней дня в обычном режиме	A level a day keeps the doctor away
+geometry.ach.daily05	Привет, чат уровня дня!	Пройди 150 уровней дня в обычном режиме	Пройдено 150 уровней дня в обычном режиме	Hello daily chat
+geometry.ach.daily06	Ты вообще спишь?	Пройди 250 уровней дня в обычном режиме	Пройдено 250 уровней дня в обычном режиме	Do you sleep?
+geometry.ach.daily07	С Новым годом!	Пройди 365 уровней дня в обычном режиме	Пройдено 365 уровней дня в обычном режиме	Happy New Year!
+geometry.ach.diamonds01	Новые блестяшки?!	Собери 100 алмазов	Собрано 100 алмазов	New shinies!?!
+geometry.ach.diamonds02	Блеск да и только!	Собери 250 алмазов	Собрано 250 алмазов	Sparkle sparkle
+geometry.ach.diamonds03	Затягивает!	Собери 500 алмазов	Собрано 500 алмазов	This is addictive
+geometry.ach.diamonds04	АЛМАЗЫ	Собери 1 000 алмазов	Собрано 1 000 алмазов	DIAMONDS
+geometry.ach.diamonds05	Мой блеск не затмить	Собери 1 500 алмазов	Собрано 1 500 алмазов	Can't stop my shine
+geometry.ach.diamonds06	Один тебе, десять мне	Собери 2 000 алмазов	Собрано 2 000 алмазов	One for you, ten for me
+geometry.ach.diamonds07	Сколько я унесу?	Собери 2 500 алмазов	Собрано 2 500 алмазов	How many can I carry?
+geometry.ach.diamonds08	Дом из алмазов	Собери 3 000 алмазов	Собрано 3 000 алмазов	House of Diamonds
+geometry.ach.diamonds09	Алмазный замок	Собери 4 000 алмазов	Собрано 4 000 алмазов	Diamond Castle
+geometry.ach.diamonds10	Алмазный мастер	Собери 5 000 алмазов	Собрано 5 000 алмазов	Diamond Master
+geometry.ach.diamonds11	Алмазный гроссмейстер	Собери 6 000 алмазов	Собрано 6 000 алмазов	Diamond Grandmaster
+geometry.ach.diamonds12	Алмазный чемпион	Собери 7 000 алмазов	Собрано 7 000 алмазов	Diamond MVP
+geometry.ach.diamonds13	Алмазная легенда	Собери 9 000 алмазов	Собрано 9 000 алмазов	Diamond Legend
+geometry.ach.diamonds14	Алмазный король	Собери 11 000 алмазов	Собрано 11 000 алмазов	The Diamond GOAT
+geometry.ach.diamonds15	Подарю кольцо с алмазом	Собери 14 000 алмазов	Собрано 14 000 алмазов	I'ma buy a diamond ring for you
+geometry.ach.diamonds16	И без железной кирки!	Собери 17 000 алмазов	Собрано 17 000 алмазов	Iron pickaxe not required
+geometry.ach.diamonds17	Сияй как бриллиант	Собери 20 000 алмазов	Собрано 20 000 алмазов	Shine bright like a diamond
+geometry.ach.diamonds18	Несокрушимый алмаз	Собери 25 000 алмазов	Собрано 25 000 алмазов	Diamond Is Unbreakable
+geometry.ach.lists01	Списки?!	Забери награду за список уровней	Награда за список уровней получена	Lists?!
+geometry.ach.lists02	Листаю и слушаю	Забери 10 наград за списки уровней	Получено 10 наград за списки уровней	I'm Listening
+geometry.ach.lists03	Спископад!	Забери 25 наград за списки уровней	Получено 25 наград за списки уровней	List-avaganza!
+geometry.ach.lists04	А теперь послушай меня!	Забери 50 наград за списки уровней	Получено 50 наград за списки уровней	Listen to me!
+geometry.ach.lists05	Списки! Повсюду списки!	Забери 100 наград за списки уровней	Получено 100 наград за списки уровней	Lists! Lists everywhere!
+geometry.ach.lists06	Заклинатель списков	Забери 150 наград за списки уровней	Получено 150 наград за списки уровней	List Whisperer
+geometry.ach.lists07	200 списков — 1 легенда	Забери 200 наград за списки уровней	Получено 200 наград за списки уровней	200 Lists, 1 Legend
+geometry.ach.hyped01	На хайпе!	Добейся статуса «Хайп» для своего уровня	Твой уровень получил статус «Хайп»	Hyped!
+geometry.ach.follower01	Первый подписчик!	Привлеки первого подписчика	У тебя появился первый подписчик!	Followed!
+geometry.ach.custom01	Претендент	Пройди уровень игрока в обычном режиме	Уровень игрока пройден в обычном режиме	Challenger
+geometry.ach.custom02	Мастер	Пройди 10 уровней игроков в обычном режиме	В обычном режиме пройдено 10 уровней игроков	Master
+geometry.ach.custom03	Геймер	Пройди 50 уровней игроков в обычном режиме	В обычном режиме пройдено 50 уровней игроков	The Gamer
+geometry.ach.custom04	Геометр	Пройди 100 уровней игроков в обычном режиме	В обычном режиме пройдено 100 уровней игроков	Geometrician
+geometry.ach.custom05	Мимо шипов!	Пройди 200 уровней игроков в обычном режиме	В обычном режиме пройдено 200 уровней игроков	Spike dodger
+geometry.ach.custom06	Мне нет равных!	Пройди 300 уровней игроков в обычном режиме	В обычном режиме пройдено 300 уровней игроков	No match for me!
+geometry.ach.custom07	Принесите их головы!	Пройди 500 уровней игроков в обычном режиме	В обычном режиме пройдено 500 уровней игроков	Bring me their heads!
+geometry.ach.custom08	Сегодня пируем в GD!	Пройди 1 000 уровней игроков в обычном режиме	В обычном режиме пройдено 1 000 уровней игроков	Tonight, we dine in GEOMETRY DASH!
+geometry.ach.custom09	Продолжай…	Пройди 1 500 уровней игроков в обычном режиме	В обычном режиме пройдено 1 500 уровней игроков	Keep going...
+geometry.ach.custom10	Без названия!	Пройди 2 000 уровней игроков в обычном режиме	В обычном режиме пройдено 2 000 уровней игроков	No Title!
+geometry.ach.custom11	Все уровни пройдены!	Пройди 2 500 уровней игроков в обычном режиме	В обычном режиме пройдено 2 500 уровней игроков	You beat them all
+geometry.ach.custom12	Непревзойдённый дашер	Пройди 3 000 уровней игроков в обычном режиме	В обычном режиме пройдено 3 000 уровней игроков	Ultimate Dasher
+geometry.ach.custom13	Тайный путь!	Пройди 4 000 уровней игроков в обычном режиме	В обычном режиме пройдено 4 000 уровней игроков	Secret way!
+geometry.ach.custom14	Глянь вдаль, малец	Пройди 5 000 уровней игроков в обычном режиме	В обычном режиме пройдено 5 000 уровней игроков	Look yonder, kid
+geometry.ach.rate	Фанат	Играй в своё удовольствие :)	Спасибо, что играешь в Geometry Dash!	Supporter
+geometry.ach.mdrate	Фанат Meltdown!	Оцени Geometry Dash Meltdown и поделись впечатлениями	Спасибо за оценку Geometry Dash Meltdown!	Meltdown Supporter!
+geometry.ach.jump01	Прыг-скок	Прыгни 1 000 раз	Уже 1 000 прыжков!	Bounce
+geometry.ach.jump02	Люблю попрыгать	Прыгни 10 000 раз	Уже 10 000 прыжков!	I like jumping
+geometry.ach.jump03	Прыгаешь как профи!	Прыгни 20 000 раз	Уже 20 000 прыжков!	You jump like a pro!
+geometry.ach.jump04	Прыг-прыг-прыг!	Прыгни 50 000 раз	Уже 50 000 прыжков!	Hop Hop Hop
+geometry.ach.jump05	Всё прыгаю и прыгаю!!!	Прыгни 100 000 раз	Уже 100 000 прыжков!	Can't stop jumping!!!
+geometry.ach.jump06	Прыгун	Прыгни 200 000 раз	Уже 200 000 прыжков!	Jumper
+geometry.ach.jump07	Тебе бы отдохнуть…	Прыгни 300 000 раз	Уже 300 000 прыжков!	You need to rest...
+geometry.ach.jump08	Человек-прыгун	Прыгни 400 000 раз	Уже 400 000 прыжков!	Jumpman
+geometry.ach.jump09	А теперь один прыжок!	Прыгни 500 000 раз	Уже 500 000 прыжков!	One hop this time!
+geometry.ach.jump10	Семимильными прыжками	Прыгни 750 000 раз	Уже 750 000 прыжков!	Leaps and bounds
+geometry.ach.jump11	Король прыжков	Прыгни 1 000 000 раз	Уже 1 000 000 прыжков!	Jump King
+geometry.ach.attempt01	Метод проб и ошибок	Сделай 100 попыток	Сделано 100 попыток	Trial and error
+geometry.ach.attempt02	Мастер краш-тестов	Сделай 500 попыток	Сделано 500 попыток	Crash Tester
+geometry.ach.attempt03	Ты не пройдёшь!	Сделай 2 000 попыток	Сделано 2 000 попыток	You Shall Not Pass!
+geometry.ach.attempt04	Ай…	Сделай 10 000 попыток	Сделано 10 000 попыток	Ouch...
+geometry.ach.attempt05	Больно же!	Сделай 20 000 попыток	Сделано 20 000 попыток	That hurts!
+geometry.ach.attempt06	Никогда не сдавайся	Сделай 30 000 попыток	Сделано 30 000 попыток	Never Give Up
+geometry.ach.attempt07	Никогда не отступай	Сделай 40 000 попыток	Сделано 40 000 попыток	Never Surrender
+geometry.ach.attempt08	Мама сказала: теперь я!	Сделай 60 000 попыток	Сделано 60 000 попыток	Mom said it's my turn
+geometry.ach.attempt09	Если сразу не вышло…	Сделай 80 000 попыток	Сделано 80 000 попыток	If at first you don't succeed
+geometry.ach.attempt10	Хватит пытаться	Сделай 100 000 попыток	Сделано 100 000 попыток	Stop Trying
+geometry.ach.attempt11	Так и мемом стать можно	Сделай 135 000 попыток	Сделано 135 000 попыток	This could become a meme
+geometry.ach.attempt12	Передохни!	Сделай 185 000 попыток	Сделано 185 000 попыток	Take a break!
+geometry.ach.attempt13	Попытка была	Сделай 250 000 попыток	Сделано 250 000 попыток	Made an attempt
+geometry.ach.attempt14	Вот теперь точно!	Сделай 300 000 попыток	Сделано 300 000 попыток	This is the one
+geometry.ach.like	Помощник	Поставь лайк онлайн-уровню	Онлайн-уровень получил твой лайк	Helper
+geometry.ach.like02	Клирик	Поставь лайк или дизлайк 100 онлайн-уровням	Твой лайк или дизлайк получили 100 онлайн-уровней	Cleric
+geometry.ach.like02b	Наблюдатель	Поставь лайк или дизлайк 500 онлайн-уровням	Твой лайк или дизлайк получили 500 онлайн-уровней	Watcher
+geometry.ach.like03	Глава разведки	Поставь лайк или дизлайк 1 000 онлайн-уровням	Твой лайк или дизлайк получили 1 000 онлайн-уровней	Spymaster
+geometry.ach.like04	Весельчак	Поставь лайк или дизлайк 2 000 онлайн-уровням	Твой лайк или дизлайк получили 2 000 онлайн-уровней	The Happy One
+geometry.ach.like05	Твой голос важен!	Поставь лайк или дизлайк 3 000 онлайн-уровням	Твой лайк или дизлайк получили 3 000 онлайн-уровней	Your vote matters!
+geometry.ach.like06	Критик	Поставь лайк или дизлайк 4 000 онлайн-уровням	Твой лайк или дизлайк получили 4 000 онлайн-уровней	Critic
+geometry.ach.rateDiff	Проводник	Оцени сложность онлайн-уровня в звёздах	Сложность онлайн-уровня оценена в звёздах	Guide
+geometry.ach.rateDiff02	Провидец	Оцени сложность 100 онлайн-уровней в звёздах	Сложность 100 онлайн-уровней оценена в звёздах	Visionary
+geometry.ach.rateDiff02b	Организатор	Оцени сложность 500 онлайн-уровней в звёздах	Сложность 500 онлайн-уровней оценена в звёздах	Organizer
+geometry.ach.rateDiff03	Путеводная звезда	Оцени сложность 1 000 онлайн-уровней в звёздах	Сложность 1 000 онлайн-уровней оценена в звёздах	Guiding Light
+geometry.ach.rateDiff04	Справедливость!	Оцени сложность 2 000 онлайн-уровней в звёздах	Сложность 2 000 онлайн-уровней оценена в звёздах	Justice!
+geometry.ach.followCreator	Geometry Dash — любовь	Подпишись на автора	Автор теперь в твоих подписках!	Geometry Dash is Love
+geometry.ach.followCreator02	Геометродашер	Подпишись на 10 авторов	В твоих подписках 10 авторов!	Geometry Dasher
+geometry.ach.followCreator03	Жизнь — это рывок	Подпишись на 25 авторов	В твоих подписках 25 авторов!	Life is dash
+geometry.ach.followCreator04	Геометрия — это я	Подпишись на 50 авторов	В твоих подписках 50 авторов!	Geometry is me
+geometry.ach.friends01	Больше не один	Добавь друга	Друг добавлен!	No longer lonely
+geometry.ach.friends02	Я популярен!	Добавь 10 друзей	Добавлено 10 друзей!	I'm popular!
+geometry.ach.friends03	Друзья? Какие друзья?	Добавь 25 друзей	Добавлено 25 друзей!	Friends? What friends?
+geometry.ach.friends04	Потрогал траву	Добавь 50 друзей	Добавлено 50 друзей!	Touched grass
+geometry.ach.submit	Автор	Создай и опубликуй свой уровень	Твой уровень создан и опубликован	Creator
+geometry.ach.creator01	Творец геометрии	Набери 100 лайков на своём уровне	Твой уровень набрал 100 лайков	Geometry Creator
+geometry.ach.creator02	Звезда геометрии	Добейся, чтобы твоему уровню присвоили звёзды	Твоему уровню присвоены звёзды	Geometry Star
+geometry.ach.creator03	Механик геометрии	Набери 50 лайков на своём уровне	Твой уровень набрал 50 лайков	Geometry Mechanic
+geometry.ach.creator04	Знаток геометрии	Набери 250 лайков на своём уровне	Твой уровень набрал 250 лайков	Geometry Knower
+geometry.ach.creator05	Кумир геометрии	Набери 500 лайков на своём уровне	Твой уровень набрал 500 лайков	Geometry Influencer
+geometry.ach.creator06	Гений геометрии	Набери 1 000 лайков на своём уровне	Твой уровень набрал 1 000 лайков	Geometry Genius
+geometry.ach.moreGames	Фанат игр RobTop	Нажми кнопку «Новости»	Ты заглянул в «Новости»	RobTop Gamer
+geometry.ach.facebook	Фанат номер один!	Поставь лайк странице Geometry Dash на Facebook	Страница Geometry Dash на Facebook получила твой лайк	Number one fan!
+geometry.ach.youtube	ГеометриТуб	Подпишись на канал RobTop Games на YouTube	Канал RobTop Games в твоих подписках на YouTube	GeometryTube
+geometry.ach.twitter	Геометрическая птичка!	Подпишись на RobTop Games в Twitter	RobTop Games в твоих подписках в Twitter	Geometry Bird!
+geometry.ach.special01	Так близко…	Разбейся после 95% основного уровня в обычном режиме	Обычный режим: на основном уровне ты разбился после 95%	So close
+geometry.ach.secret01	Буйство!	Раскрой секрет	Уничтожена иконка игрока	Rampage!
+geometry.ach.secret02	Доминирование!	Раскрой секрет	Уничтожено 50 иконок игроков	Dominating!
+geometry.ach.secret02b	Ультракилл!	Раскрой секрет	Уничтожено 100 иконок игроков	Ultrakill!
+geometry.ach.secret03	Божественно!	Раскрой секрет	Уничтожено 200 иконок игроков	Godlike!
+geometry.ach.secret03b	Полное безумие!	Раскрой секрет	Уничтожено 500 иконок игроков	Wickedsick!
+geometry.ach.secret04	Гениальный сыщик	Найди спрятанное сокровище	Спрятанная монета найдена	Master Detective
+geometry.ach.secret05	О нет…	Раскрой секрет	Секрет раскрыт	Oh no...
+geometry.ach.secret06	Вор!	Раскрой секрет	Ты украл монету у Хранителя	Thief!
+geometry.ach.secret07	Держи вора!	Раскрой секрет	Ты украл иконку у Хранителя	Thief! Thief!
+geometry.ach.secret08	Дешифровщик	Раскрой секрет	Секрет раскрыт	Decrypter
+geometry.ach.secret09	Неведомое	Раскрой секрет	Секрет раскрыт	The Unknown
+geometry.ach.secret10	Незримое	Раскрой секрет	Секрет раскрыт	The Unseen
+geometry.ach.secret11	Поймай их всех!	Раскрой секрет	Секрет раскрыт	Catch them all!
+geometry.ach.secret12	В яблочко!	Раскрой секрет	Секрет раскрыт	Nice shot!
+geometry.ach.secret13	Тайное стало явным…	Раскрой секрет	Секрет раскрыт	Revealing...
+geometry.ach.secret14	Третий глаз открыт…	Раскрой секрет	Секрет раскрыт	Third eye open...
+geometry.ach.secret15	Ловко придумано…	Раскрой секрет	Секрет раскрыт	Very clever...
+geometry.ach.secret16	Ты всех нас погубил!	Раскрой секрет	Секрет раскрыт	Doomed us all!
+geometry.ach.secret17	Всё как на ладони	Раскрой секрет	Секрет раскрыт	Nothing is hidden
+geometry.ach.secret18	КИЛЛАМАНДЖАРО	Раскрой секрет	Уничтожено 750 иконок игроков	KILLAMANJARO
+geometry.ach.secret19	Мастер мемов	Раскрой секрет	Секрет раскрыт	A true memer
+geometry.ach.v2.secret01	Безграничная энергия	Раскрой секрет	Секрет раскрыт	Ultimate Energy
+geometry.ach.v2.secret02	Суперхакер	Раскрой секрет	Секрет раскрыт	Uber Hacker
+geometry.ach.v2.secret03	Холоден как лёд	Раскрой секрет	Секрет раскрыт	Cold as Ice
+geometry.ach.v2.secret04	Тихой сапой	Раскрой секрет	Секрет раскрыт	Sneaky Sneak
+geometry.ach.v2.secret05	Я умею считать!	Раскрой секрет	Секрет раскрыт	I can count!
+geometry.ach.v2.secret06	Меня не проведёшь	Раскрой секрет	Секрет раскрыт	Cant be fooled
+geometry.ach.v2.secret07	Ведро с краской	Раскрой секрет	Секрет раскрыт	Paintbucket
+geometry.ach.v2.secret08	Подгоревшая курица	Раскрой секрет	Секрет раскрыт	Burnt Chicken
+geometry.ach.v2.secret09	Ностальгия	Раскрой секрет	Секрет раскрыт	Nostalgia
+geometry.ach.v2.secret10	Дожарились!	Раскрой секрет	Секрет раскрыт	Cooked
+geometry.ach.v3.secret01	Загадка Привратника	Раскрой секрет	Секрет раскрыт	Gatekeepers Riddle
+geometry.ach.v3.secret02	Вопрос Привратника	Раскрой секрет	Секрет раскрыт	Gatekeepers Query
+geometry.ach.v3.secret03	Код Привратника	Раскрой секрет	Секрет раскрыт	Gatekeepers Code
+geometry.ach.v3.secret04	Проклятие Привратника	Раскрой секрет	Секрет раскрыт	Gatekeepers Curse
+geometry.ach.v3.secret05	Видение Привратника	Раскрой секрет	Секрет раскрыт	Gatekeepers Vision
+geometry.ach.v3.secret06	Тайна Привратника	Раскрой секрет	Секрет раскрыт	Gatekeepers Enigma
+geometry.ach.v3.secret07	Шифр Привратника	Раскрой секрет	Секрет раскрыт	Gatekeepers Cipher
+geometry.ach.steam01	На всех парах!	Пройди уровни 1–3 в обычном режиме (только в Steam)	Уровни 1–3 пройдены в обычном режиме (только в Steam)	Steamrolling!
+geometry.ach.steam02	На пару с Клабстепом!	Пройди «Clubstep» в обычном режиме (бонус Steam)	«Clubstep» пройден в обычном режиме (бонус Steam)	SteamStep!
+geometry.ach.shardFire01	Новобранец огня	Собери 5 шардов огня	Собрано 5 шардов огня	Fire Recruit
+geometry.ach.shardFire02	Ученик огня	Собери 15 шардов огня	Собрано 15 шардов огня	Fire Apprentice
+geometry.ach.shardFire03	Страж огня	Собери 35 шардов огня	Собрано 35 шардов огня	Fire Guardian
+geometry.ach.shardFire04	Чемпион огня	Собери 65 шардов огня	Собрано 65 шардов огня	Fire Champion
+geometry.ach.shardFire05	Мастер огня	Собери 100 шардов огня	Собрано 100 шардов огня	Fire Master
+geometry.ach.shardIce01	Новобранец льда	Собери 5 шардов льда	Собрано 5 шардов льда	Ice Recruit
+geometry.ach.shardIce02	Ученик льда	Собери 15 шардов льда	Собрано 15 шардов льда	Ice Apprentice
+geometry.ach.shardIce03	Страж льда	Собери 35 шардов льда	Собрано 35 шардов льда	Ice Guardian
+geometry.ach.shardIce04	Чемпион льда	Собери 65 шардов льда	Собрано 65 шардов льда	Ice Champion
+geometry.ach.shardIce05	Мастер льда	Собери 100 шардов льда	Собрано 100 шардов льда	Ice Master
+geometry.ach.shardPoison01	Новобранец яда	Собери 5 шардов яда	Собрано 5 шардов яда	Poison Recruit
+geometry.ach.shardPoison02	Ученик яда	Собери 15 шардов яда	Собрано 15 шардов яда	Poison Apprentice
+geometry.ach.shardPoison03	Страж яда	Собери 35 шардов яда	Собрано 35 шардов яда	Poison Guardian
+geometry.ach.shardPoison04	Чемпион яда	Собери 65 шардов яда	Собрано 65 шардов яда	Poison Champion
+geometry.ach.shardPoison05	Мастер яда	Собери 100 шардов яда	Собрано 100 шардов яда	Poison Master
+geometry.ach.shardShadow01	Новобранец тени	Собери 5 шардов тени	Собрано 5 шардов тени	Shadow Recruit
+geometry.ach.shardShadow02	Ученик тени	Собери 15 шардов тени	Собрано 15 шардов тени	Shadow Apprentice
+geometry.ach.shardShadow03	Страж тени	Собери 35 шардов тени	Собрано 35 шардов тени	Shadow Guardian
+geometry.ach.shardShadow04	Чемпион тени	Собери 65 шардов тени	Собрано 65 шардов тени	Shadow Champion
+geometry.ach.shardShadow05	Мастер тени	Собери 100 шардов тени	Собрано 100 шардов тени	Shadow Master
+geometry.ach.shardLava01	Новобранец лавы	Собери 5 шардов лавы	Собрано 5 шардов лавы	Lava Recruit
+geometry.ach.shardLava02	Ученик лавы	Собери 15 шардов лавы	Собрано 15 шардов лавы	Lava Apprentice
+geometry.ach.shardLava03	Страж лавы	Собери 35 шардов лавы	Собрано 35 шардов лавы	Lava Guardian
+geometry.ach.shardLava04	Чемпион лавы	Собери 65 шардов лавы	Собрано 65 шардов лавы	Lava Champion
+geometry.ach.shardLava05	Мастер лавы	Собери 100 шардов лавы	Собрано 100 шардов лавы	Lava Master
+geometry.ach.shardBonus01	Новобранец пяти стихий	Собери по 5 шардов каждого вида из набора 1	Собрано по 5 шардов каждого вида из набора 1	Bonus Recruit
+geometry.ach.shardBonus02	Ученик пяти стихий	Собери по 15 шардов каждого вида из набора 1	Собрано по 15 шардов каждого вида из набора 1	Bonus Apprentice
+geometry.ach.shardBonus03	Страж пяти стихий	Собери по 35 шардов каждого вида из набора 1	Собрано по 35 шардов каждого вида из набора 1	Bonus Guardian
+geometry.ach.shardBonus04	Чемпион пяти стихий	Собери по 65 шардов каждого вида из набора 1	Собрано по 65 шардов каждого вида из набора 1	Bonus Champion
+geometry.ach.shardBonus05	Мастер пяти стихий	Собери по 100 шардов каждого вида из набора 1	Собрано по 100 шардов каждого вида из набора 1	Bonus Master
+geometry.ach.shardEarth01	Новобранец земли	Собери 5 шардов земли	Собрано 5 шардов земли	Earth Recruit
+geometry.ach.shardEarth02	Ученик земли	Собери 15 шардов земли	Собрано 15 шардов земли	Earth Apprentice
+geometry.ach.shardEarth03	Страж земли	Собери 35 шардов земли	Собрано 35 шардов земли	Earth Guardian
+geometry.ach.shardEarth04	Чемпион земли	Собери 65 шардов земли	Собрано 65 шардов земли	Earth Champion
+geometry.ach.shardEarth05	Мастер земли	Собери 100 шардов земли	Собрано 100 шардов земли	Earth Master
+geometry.ach.shardBlood01	Новобранец крови	Собери 5 шардов крови	Собрано 5 шардов крови	Blood Recruit
+geometry.ach.shardBlood02	Ученик крови	Собери 15 шардов крови	Собрано 15 шардов крови	Blood Apprentice
+geometry.ach.shardBlood03	Страж крови	Собери 35 шардов крови	Собрано 35 шардов крови	Blood Guardian
+geometry.ach.shardBlood04	Чемпион крови	Собери 65 шардов крови	Собрано 65 шардов крови	Blood Champion
+geometry.ach.shardBlood05	Мастер крови	Собери 100 шардов крови	Собрано 100 шардов крови	Blood Master
+geometry.ach.shardMetal01	Новобранец металла	Собери 5 шардов металла	Собрано 5 шардов металла	Metal Recruit
+geometry.ach.shardMetal02	Ученик металла	Собери 15 шардов металла	Собрано 15 шардов металла	Metal Apprentice
+geometry.ach.shardMetal03	Страж металла	Собери 35 шардов металла	Собрано 35 шардов металла	Metal Guardian
+geometry.ach.shardMetal04	Чемпион металла	Собери 65 шардов металла	Собрано 65 шардов металла	Metal Champion
+geometry.ach.shardMetal05	Мастер металла	Собери 100 шардов металла	Собрано 100 шардов металла	Metal Master
+geometry.ach.shardLight01	Новобранец света	Собери 5 шардов света	Собрано 5 шардов света	Light Recruit
+geometry.ach.shardLight02	Ученик света	Собери 15 шардов света	Собрано 15 шардов света	Light Apprentice
+geometry.ach.shardLight03	Страж света	Собери 35 шардов света	Собрано 35 шардов света	Light Guardian
+geometry.ach.shardLight04	Чемпион света	Собери 65 шардов света	Собрано 65 шардов света	Light Champion
+geometry.ach.shardLight05	Мастер света	Собери 100 шардов света	Собрано 100 шардов света	Light Master
+geometry.ach.shardSoul01	Новобранец души	Собери 5 шардов души	Собрано 5 шардов души	Soul Recruit
+geometry.ach.shardSoul02	Ученик души	Собери 15 шардов души	Собрано 15 шардов души	Soul Apprentice
+geometry.ach.shardSoul03	Страж души	Собери 35 шардов души	Собрано 35 шардов души	Soul Guardian
+geometry.ach.shardSoul04	Чемпион души	Собери 65 шардов души	Собрано 65 шардов души	Soul Champion
+geometry.ach.shardSoul05	Мастер души	Собери 100 шардов души	Собрано 100 шардов души	Soul Master
+geometry.ach.shardBonusB01	Послушник пяти стихий	Собери по 5 шардов каждого вида из набора 2	Собрано по 5 шардов каждого вида из набора 2	Bonus Initiate
+geometry.ach.shardBonusB02	Неофит пяти стихий	Собери по 15 шардов каждого вида из набора 2	Собрано по 15 шардов каждого вида из набора 2	Bonus Novice
+geometry.ach.shardBonusB03	Адепт пяти стихий	Собери по 35 шардов каждого вида из набора 2	Собрано по 35 шардов каждого вида из набора 2	Bonus Adept
+geometry.ach.shardBonusB04	Мудрец пяти стихий	Собери по 65 шардов каждого вида из набора 2	Собрано по 65 шардов каждого вида из набора 2	Bonus Sage
+geometry.ach.shardBonusB05	Воплощение пяти стихий	Собери по 100 шардов каждого вида из набора 2	Собрано по 100 шардов каждого вида из набора 2	Bonus Paragon
+geometry.ach.path01.00	Патч огня	Открой патч огня	Патч огня открыт	Path of Fire
+geometry.ach.path01.01	Послушник пламени	Достигни 1-го ранга в патче огня	Достигнут 1-й ранг в патче огня	Flame Initiate
+geometry.ach.path01.02	Адепт огня	Достигни 2-го ранга в патче огня	Достигнут 2-й ранг в патче огня	Blaze Adept
+geometry.ach.path01.03	Поджигатель	Достигни 3-го ранга в патче огня	Достигнут 3-й ранг в патче огня	Firestarter
+geometry.ach.path01.04	Факелоносец	Достигни 4-го ранга в патче огня	Достигнут 4-й ранг в патче огня	Torch Bearer
+geometry.ach.path01.05	Укротитель пламени	Достигни 5-го ранга в патче огня	Достигнут 5-й ранг в патче огня	Flame Wielder
+geometry.ach.path01.06	Дирижёр огня	Достигни 6-го ранга в патче огня	Достигнут 6-й ранг в патче огня	Fire Conductor
+geometry.ach.path01.07	Творец пекла	Достигни 7-го ранга в патче огня	Достигнут 7-й ранг в патче огня	Inferno Crafter
+geometry.ach.path01.08	Заклинатель пламени	Достигни 8-го ранга в патче огня	Достигнут 8-й ранг в патче огня	Flame Enchanter
+geometry.ach.path01.09	Заклинатель огненных бурь	Достигни 9-го ранга в патче огня	Достигнут 9-й ранг в патче огня	Firestorm Summoner
+geometry.ach.path01.10	Мастер пламени	Достигни 10-го ранга в патче огня	Достигнут 10-й ранг в патче огня	Flame Master
+geometry.ach.path02.00	Патч льда	Открой патч льда	Патч льда открыт	Path of Ice
+geometry.ach.path02.01	Неофит стужи	Достигни 1-го ранга в патче льда	Достигнут 1-й ранг в патче льда	Frost Novice
+geometry.ach.path02.02	Ученик льда	Достигни 2-го ранга в патче льда	Достигнут 2-й ранг в патче льда	Ice Apprentice
+geometry.ach.path02.03	Снежный следопыт	Достигни 3-го ранга в патче льда	Достигнут 3-й ранг в патче льда	Snow Tracker
+geometry.ach.path02.04	Зимний скиталец	Достигни 4-го ранга в патче льда	Достигнут 4-й ранг в патче льда	Winter Wanderer
+geometry.ach.path02.05	Кузнец мороза	Достигни 5-го ранга в патче льда	Достигнут 5-й ранг в патче льда	Frost Forger
+geometry.ach.path02.06	Штурман метелей	Достигни 6-го ранга в патче льда	Достигнут 6-й ранг в патче льда	Blizzard Navigator
+geometry.ach.path02.07	Вестник града	Достигни 7-го ранга в патче льда	Достигнут 7-й ранг в патче льда	Hailstorm Harbinger
+geometry.ach.path02.08	Страж лютой стужи	Достигни 8-го ранга в патче льда	Достигнут 8-й ранг в патче льда	Frostbite Guardian
+geometry.ach.path02.09	Покоритель Арктики	Достигни 9-го ранга в патче льда	Достигнут 9-й ранг в патче льда	Arctic Conqueror
+geometry.ach.path02.10	Мастер вечных льдов	Достигни 10-го ранга в патче льда	Достигнут 10-й ранг в патче льда	Icebound Master
+geometry.ach.path03.00	Патч яда	Открой патч яда	Патч яда открыт	Path of Poison
+geometry.ach.path03.01	Ученик отравителя	Достигни 1-го ранга в патче яда	Достигнут 1-й ранг в патче яда	Venom Apprentice
+geometry.ach.path03.02	Разносчик яда	Достигни 2-го ранга в патче яда	Достигнут 2-й ранг в патче яда	Toxin Courier
+geometry.ach.path03.03	Искатель мора	Достигни 3-го ранга в патче яда	Достигнут 3-й ранг в патче яда	Pestilence Seeker
+geometry.ach.path03.04	Ядовитый странник	Достигни 4-го ранга в патче яда	Достигнут 4-й ранг в патче яда	Noxious Nomad
+geometry.ach.path03.05	Первооткрыватель ядов	Достигни 5-го ранга в патче яда	Достигнут 5-й ранг в патче яда	Poison Pioneer
+geometry.ach.path03.06	Чумной гений	Достигни 6-го ранга в патче яда	Достигнут 6-й ранг в патче яда	Plague Prodigy
+geometry.ach.path03.07	Ядовитый авангард	Достигни 7-го ранга в патче яда	Достигнут 7-й ранг в патче яда	Venom Vanguard
+geometry.ach.path03.08	Токсичный тиран	Достигни 8-го ранга в патче яда	Достигнут 8-й ранг в патче яда	Toxic Tyrant
+geometry.ach.path03.09	Владыка чумы	Достигни 9-го ранга в патче яда	Достигнут 9-й ранг в патче яда	Plague Overlord
+geometry.ach.path03.10	Мастер отравы	Достигни 10-го ранга в патче яда	Достигнут 10-й ранг в патче яда	Venomous Master
+geometry.ach.path04.00	Патч тени	Открой патч тени	Патч тени открыт	Path of Shadow
+geometry.ach.path04.01	Послушник тени	Достигни 1-го ранга в патче тени	Достигнут 1-й ранг в патче тени	Shadow Initiate
+geometry.ach.path04.02	Ученик мрака	Достигни 2-го ранга в патче тени	Достигнут 2-й ранг в патче тени	Obscure Apprentice
+geometry.ach.path04.03	Странник сумерек	Достигни 3-го ранга в патче тени	Достигнут 3-й ранг в патче тени	Twilight Treader
+geometry.ach.path04.04	Таинственная тень	Достигни 4-го ранга в патче тени	Достигнут 4-й ранг в патче тени	Mystic Shade
+geometry.ach.path04.05	Ночной кочевник	Достигни 5-го ранга в патче тени	Достигнут 5-й ранг в патче тени	Nocturnal Nomad
+geometry.ach.path04.06	Скиталец за завесой	Достигни 6-го ранга в патче тени	Достигнут 6-й ранг в патче тени	Veil Wanderer
+geometry.ach.path04.07	Посланник эфира	Достигни 7-го ранга в патче тени	Достигнут 7-й ранг в патче тени	Ethereal Emissary
+geometry.ach.path04.08	Штурман ночи	Достигни 8-го ранга в патче тени	Достигнут 8-й ранг в патче тени	Nightfall Navigator
+geometry.ach.path04.09	Владыка теней	Достигни 9-го ранга в патче тени	Достигнут 9-й ранг в патче тени	Shadow Sovereign
+geometry.ach.path04.10	Мастер тьмы	Достигни 10-го ранга в патче тени	Достигнут 10-й ранг в патче тени	Darkness Master
+geometry.ach.path05.00	Патч лавы	Открой патч лавы	Патч лавы открыт	Path of Lava
+geometry.ach.path05.01	Искатель углей	Достигни 1-го ранга в патче лавы	Достигнут 1-й ранг в патче лавы	Cinder Seeker
+geometry.ach.path05.02	Крушитель земной коры	Достигни 2-го ранга в патче лавы	Достигнут 2-й ранг в патче лавы	Crust Breaker
+geometry.ach.path05.03	Лавоход	Достигни 3-го ранга в патче лавы	Достигнут 3-й ранг в патче лавы	Lava Walker
+geometry.ach.path05.04	Мудрец серных недр	Достигни 4-го ранга в патче лавы	Достигнут 4-й ранг в патче лавы	Sulfur Sage
+geometry.ach.path05.05	Зодчий серных мостов	Достигни 5-го ранга в патче лавы	Достигнут 5-й ранг в патче лавы	Brimstone Bridger
+geometry.ach.path05.06	Раскалённый разбойник	Достигни 6-го ранга в патче лавы	Достигнут 6-й ранг в патче лавы	Molten Marauder
+geometry.ach.path05.07	Вулканический авангард	Достигни 7-го ранга в патче лавы	Достигнут 7-й ранг в патче лавы	Volcanic Vanguard
+geometry.ach.path05.08	Восставший из пепла	Достигни 8-го ранга в патче лавы	Достигнут 8-й ранг в патче лавы	Ash Ascendant
+geometry.ach.path05.09	Монарх магмы	Достигни 9-го ранга в патче лавы	Достигнут 9-й ранг в патче лавы	Magma Monarch
+geometry.ach.path05.10	Мастер вулканов	Достигни 10-го ранга в патче лавы	Достигнут 10-й ранг в патче лавы	Volcano Master
+geometry.ach.path06.00	Патч земли	Открой патч земли	Патч земли открыт	Path of Earth
+geometry.ach.path06.01	Юный натуралист	Достигни 1-го ранга в патче земли	Достигнут 1-й ранг в патче земли	Nature's Novice
+geometry.ach.path06.02	Заклинатель ростков	Достигни 2-го ранга в патче земли	Достигнут 2-й ранг в патче земли	Sprout Whisperer
+geometry.ach.path06.03	Мудрец молодой рощи	Достигни 3-го ранга в патче земли	Достигнут 3-й ранг в патче земли	Sapling Sage
+geometry.ach.path06.04	Укротитель земли	Достигни 4-го ранга в патче земли	Достигнут 4-й ранг в патче земли	Terra Tamer
+geometry.ach.path06.05	Вестник разнотравья	Достигни 5-го ранга в патче земли	Достигнут 5-й ранг в патче земли	Herbal Harbinger
+geometry.ach.path06.06	Лесной дозорный	Достигни 6-го ранга в патче земли	Достигнут 6-й ранг в патче земли	Woodland Warden
+geometry.ach.path06.07	Страж рощи	Достигни 7-го ранга в патче земли	Достигнут 7-й ранг в патче земли	Grove Guardian
+geometry.ach.path06.08	Гроза равнин	Достигни 8-го ранга в патче земли	Достигнут 8-й ранг в патче земли	Terrain Tempest
+geometry.ach.path06.09	Старейшина земли	Достигни 9-го ранга в патче земли	Достигнут 9-й ранг в патче земли	Earthbound Elder
+geometry.ach.path06.10	Мастер стихий	Достигни 10-го ранга в патче земли	Достигнут 10-й ранг в патче земли	Elemental Master
+geometry.ach.path07.00	Патч крови	Открой патч крови	Патч крови открыт	Path of Blood
+geometry.ach.path07.01	Багровый послушник	Достигни 1-го ранга в патче крови	Достигнут 1-й ранг в патче крови	Crimson Initiate
+geometry.ach.path07.02	Неофит крови	Достигни 2-го ранга в патче крови	Достигнут 2-й ранг в патче крови	Blood Novice
+geometry.ach.path07.03	Искатель багрянца	Достигни 3-го ранга в патче крови	Достигнут 3-й ранг в патче крови	Scarlet Seeker
+geometry.ach.path07.04	Алый следопыт	Достигни 4-го ранга в патче крови	Достигнут 4-й ранг в патче крови	Rouge Ranger
+geometry.ach.path07.05	Барон знатной крови	Достигни 5-го ранга в патче крови	Достигнут 5-й ранг в патче крови	Bloodline Baron
+geometry.ach.path07.06	Покоритель вен	Достигни 6-го ранга в патче крови	Достигнут 6-й ранг в патче крови	Vein Vanquisher
+geometry.ach.path07.07	Вампирский авангард	Достигни 7-го ранга в патче крови	Достигнут 7-й ранг в патче крови	Vampiric Vanguard
+geometry.ach.path07.08	Багровый король	Достигни 8-го ранга в патче крови	Достигнут 8-й ранг в патче крови	Crimson King
+geometry.ach.path07.09	Вечный император	Достигни 9-го ранга в патче крови	Достигнут 9-й ранг в патче крови	Eternal Emperor
+geometry.ach.path07.10	Мастер патча крови	Достигни 10-го ранга в патче крови	Достигнут 10-й ранг в патче крови	Path of Blood Master
+geometry.ach.path08.00	Патч металла	Открой патч металла	Патч металла открыт	Path of Metal
+geometry.ach.path08.01	Железный послушник	Достигни 1-го ранга в патче металла	Достигнут 1-й ранг в патче металла	Iron Initiate
+geometry.ach.path08.02	Медный кадет	Достигни 2-го ранга в патче металла	Достигнут 2-й ранг в патче металла	Copper Cadet
+geometry.ach.path08.03	Искатель серебра	Достигни 3-го ранга в патче металла	Достигнут 3-й ранг в патче металла	Silver Seeker
+geometry.ach.path08.04	Литой крестоносец	Достигни 4-го ранга в патче металла	Достигнут 4-й ранг в патче металла	Cast Crusader
+geometry.ach.path08.05	Бронзовый барон	Достигни 5-го ранга в патче металла	Достигнут 5-й ранг в патче металла	Bronze Baron
+geometry.ach.path08.06	Маэстро металла	Достигни 6-го ранга в патче металла	Достигнут 6-й ранг в патче металла	Metalwork Maestro
+geometry.ach.path08.07	Наследник стали	Достигни 7-го ранга в патче металла	Достигнут 7-й ранг в патче металла	Steel Scion
+geometry.ach.path08.08	Титановый титан	Достигни 8-го ранга в патче металла	Достигнут 8-й ранг в патче металла	Titanium Titan
+geometry.ach.path08.09	Мифриловый монарх	Достигни 9-го ранга в патче металла	Достигнут 9-й ранг в патче металла	Mithril Monarch
+geometry.ach.path08.10	Мастер патча металла	Достигни 10-го ранга в патче металла	Достигнут 10-й ранг в патче металла	Path of Metal Master
+geometry.ach.path09.00	Патч света	Открой патч света	Патч света открыт	Path of Light
+geometry.ach.path09.01	Ученик светил	Достигни 1-го ранга в патче света	Достигнут 1-й ранг в патче света	Luminary Learner
+geometry.ach.path09.02	Искатель сияния	Достигни 2-го ранга в патче света	Достигнут 2-й ранг в патче света	Shine Seeker
+geometry.ach.path09.03	Солнечный мечтатель	Достигни 3-го ранга в патче света	Достигнут 3-й ранг в патче света	Daylight Dreamer
+geometry.ach.path09.04	Сияющий мудрец	Достигни 4-го ранга в патче света	Достигнут 4-й ранг в патче света	Shimmering Sage
+geometry.ach.path09.05	Небесный вестник	Достигни 5-го ранга в патче света	Достигнут 5-й ранг в патче света	Heavenly Herald
+geometry.ach.path09.06	Звёздный чемпион	Достигни 6-го ранга в патче света	Достигнут 6-й ранг в патче света	Celestial Champion
+geometry.ach.path09.07	Архонт зари	Достигни 7-го ранга в патче света	Достигнут 7-й ранг в патче света	Aurora Archon
+geometry.ach.path09.08	Лучезарный лорд	Достигни 8-го ранга в патче света	Достигнут 8-й ранг в патче света	Luminous Lord
+geometry.ach.path09.09	Вестник священной зари	Достигни 9-го ранга в патче света	Достигнут 9-й ранг в патче света	Divine Dawnbringer
+geometry.ach.path09.10	Мастер патча света	Достигни 10-го ранга в патче света	Достигнут 10-й ранг в патче света	Path of Light Master
+geometry.ach.path10.00	Патч душ	Открой патч душ	Патч душ открыт	Path of Souls
+geometry.ach.path10.01	Послушник эфира	Достигни 1-го ранга в патче душ	Достигнут 1-й ранг в патче душ	Ethereal Initiate
+geometry.ach.path10.02	Призрачный ученик	Достигни 2-го ранга в патче душ	Достигнут 2-й ранг в патче душ	Spectral Student
+geometry.ach.path10.03	Искатель душ	Достигни 3-го ранга в патче душ	Достигнут 3-й ранг в патче душ	Soul Seeker
+geometry.ach.path10.04	Знаток духов	Достигни 4-го ранга в патче душ	Достигнут 4-й ранг в патче душ	Spirit Scholar
+geometry.ach.path10.05	Судья бездны	Достигни 5-го ранга в патче душ	Достигнут 5-й ранг в патче душ	Abyssal Arbitrator
+geometry.ach.path10.06	Рыцарь преисподней	Достигни 6-го ранга в патче душ	Достигнут 6-й ранг в патче душ	Nether Knight
+geometry.ach.path10.07	Защитник призраков	Достигни 7-го ранга в патче душ	Достигнут 7-й ранг в патче душ	Phantom Protector
+geometry.ach.path10.08	Страж духов	Достигни 8-го ранга в патче душ	Достигнут 8-й ранг в патче душ	Spiritual Sentinel
+geometry.ach.path10.09	Повелитель душ	Достигни 9-го ранга в патче душ	Достигнут 9-й ранг в патче душ	Soul Commander
+geometry.ach.path10.10	Мастер патча душ	Достигни 10-го ранга в патче душ	Достигнут 10-й ранг в патче душ	Path of Souls Master
