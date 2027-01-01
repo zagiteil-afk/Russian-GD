@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.mp3 binary
+*.fnt text eol=lf
+*.tsv text eol=lf
